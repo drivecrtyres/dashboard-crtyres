@@ -1,0 +1,12 @@
+{
+  "total_municipios": 14136,
+  "por_estado": {
+    "DF": 12,
+    "ES": 936,
+    "GO": 2952,
+    "MG": 10236
+  },
+  "populacao_total": 410970924,
+  "pib_total": 12884057585447.998,
+  "mesorregioes": 17
+}

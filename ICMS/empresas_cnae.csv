@@ -1,0 +1,5886 @@
+codigo_ibge;cnae_fiscal;mesorregiao
+3100104;4520;Triângulo Mineiro/Alto Paranaíba
+3100104;4530;Triângulo Mineiro/Alto Paranaíba
+3100104;4711;Triângulo Mineiro/Alto Paranaíba
+3100104;0111;Triângulo Mineiro/Alto Paranaíba
+3100104;0115;Triângulo Mineiro/Alto Paranaíba
+3100203;4520;Central Mineira
+3100203;4530;Central Mineira
+3100203;4711;Central Mineira
+3100203;0111;Central Mineira
+3100203;0115;Central Mineira
+3100302;4520;Zona da Mata
+3100302;4530;Zona da Mata
+3100302;4711;Zona da Mata
+3100302;0111;Zona da Mata
+3100302;0115;Zona da Mata
+3100401;4520;Zona da Mata
+3100401;4530;Zona da Mata
+3100401;4711;Zona da Mata
+3100401;0111;Zona da Mata
+3100401;0115;Zona da Mata
+3100500;4520;Vale do Rio Doce
+3100500;4530;Vale do Rio Doce
+3100500;4711;Vale do Rio Doce
+3100500;0111;Vale do Rio Doce
+3100500;0115;Vale do Rio Doce
+3100609;4520;Vale do Rio Doce
+3100609;4530;Vale do Rio Doce
+3100609;4711;Vale do Rio Doce
+3100609;0111;Vale do Rio Doce
+3100609;0115;Vale do Rio Doce
+3100708;4520;Triângulo Mineiro/Alto Paranaíba
+3100708;4530;Triângulo Mineiro/Alto Paranaíba
+3100708;4711;Triângulo Mineiro/Alto Paranaíba
+3100708;0111;Triângulo Mineiro/Alto Paranaíba
+3100708;0115;Triângulo Mineiro/Alto Paranaíba
+3100807;4520;Oeste de Minas
+3100807;4530;Oeste de Minas
+3100807;4711;Oeste de Minas
+3100807;0111;Oeste de Minas
+3100807;0115;Oeste de Minas
+3100906;4520;Vale do Mucuri
+3100906;4530;Vale do Mucuri
+3100906;4711;Vale do Mucuri
+3100906;0111;Vale do Mucuri
+3100906;0115;Vale do Mucuri
+3101003;4520;Norte de Minas
+3101003;4530;Norte de Minas
+3101003;4711;Norte de Minas
+3101003;0111;Norte de Minas
+3101003;0115;Norte de Minas
+3101102;4520;Vale do Rio Doce
+3101102;4530;Vale do Rio Doce
+3101102;4711;Vale do Rio Doce
+3101102;0111;Vale do Rio Doce
+3101102;0115;Vale do Rio Doce
+3101201;4520;Sul/Sudoeste de Minas
+3101201;4530;Sul/Sudoeste de Minas
+3101201;4711;Sul/Sudoeste de Minas
+3101201;0111;Sul/Sudoeste de Minas
+3101201;0115;Sul/Sudoeste de Minas
+3101300;4520;Sul/Sudoeste de Minas
+3101300;4530;Sul/Sudoeste de Minas
+3101300;4711;Sul/Sudoeste de Minas
+3101300;0111;Sul/Sudoeste de Minas
+3101300;0115;Sul/Sudoeste de Minas
+3101409;4520;Sul/Sudoeste de Minas
+3101409;4530;Sul/Sudoeste de Minas
+3101409;4711;Sul/Sudoeste de Minas
+3101409;0111;Sul/Sudoeste de Minas
+3101409;0115;Sul/Sudoeste de Minas
+3101508;4520;Zona da Mata
+3101508;4530;Zona da Mata
+3101508;4711;Zona da Mata
+3101508;0111;Zona da Mata
+3101508;0115;Zona da Mata
+3101607;4520;Sul/Sudoeste de Minas
+3101607;4530;Sul/Sudoeste de Minas
+3101607;4711;Sul/Sudoeste de Minas
+3101607;0111;Sul/Sudoeste de Minas
+3101607;0115;Sul/Sudoeste de Minas
+3101631;4520;Campo das Vertentes
+3101631;4530;Campo das Vertentes
+3101631;4711;Campo das Vertentes
+3101631;0111;Campo das Vertentes
+3101631;0115;Campo das Vertentes
+3101706;4520;Jequitinhonha
+3101706;4530;Jequitinhonha
+3101706;4711;Jequitinhonha
+3101706;0111;Jequitinhonha
+3101706;0115;Jequitinhonha
+3101805;4520;Vale do Rio Doce
+3101805;4530;Vale do Rio Doce
+3101805;4711;Vale do Rio Doce
+3101805;0111;Vale do Rio Doce
+3101805;0115;Vale do Rio Doce
+3101904;4520;Sul/Sudoeste de Minas
+3101904;4530;Sul/Sudoeste de Minas
+3101904;4711;Sul/Sudoeste de Minas
+3101904;0111;Sul/Sudoeste de Minas
+3101904;0115;Sul/Sudoeste de Minas
+3102001;4520;Sul/Sudoeste de Minas
+3102001;4530;Sul/Sudoeste de Minas
+3102001;4711;Sul/Sudoeste de Minas
+3102001;0111;Sul/Sudoeste de Minas
+3102001;0115;Sul/Sudoeste de Minas
+3102050;4520;Zona da Mata
+3102050;4530;Zona da Mata
+3102050;4711;Zona da Mata
+3102050;0111;Zona da Mata
+3102050;0115;Zona da Mata
+3102100;4520;Zona da Mata
+3102100;4530;Zona da Mata
+3102100;4711;Zona da Mata
+3102100;0111;Zona da Mata
+3102100;0115;Zona da Mata
+3102209;4520;Vale do Rio Doce
+3102209;4530;Vale do Rio Doce
+3102209;4711;Vale do Rio Doce
+3102209;0111;Vale do Rio Doce
+3102209;0115;Vale do Rio Doce
+3102308;4520;Metropolitana de Belo Horizonte
+3102308;4530;Metropolitana de Belo Horizonte
+3102308;4711;Metropolitana de Belo Horizonte
+3102308;0111;Metropolitana de Belo Horizonte
+3102308;0115;Metropolitana de Belo Horizonte
+3102407;4520;Metropolitana de Belo Horizonte
+3102407;4530;Metropolitana de Belo Horizonte
+3102407;4711;Metropolitana de Belo Horizonte
+3102407;0111;Metropolitana de Belo Horizonte
+3102407;0115;Metropolitana de Belo Horizonte
+3102506;4520;Zona da Mata
+3102506;4530;Zona da Mata
+3102506;4711;Zona da Mata
+3102506;0111;Zona da Mata
+3102506;0115;Zona da Mata
+3102605;4520;Sul/Sudoeste de Minas
+3102605;4530;Sul/Sudoeste de Minas
+3102605;4711;Sul/Sudoeste de Minas
+3102605;0111;Sul/Sudoeste de Minas
+3102605;0115;Sul/Sudoeste de Minas
+3102704;4520;Jequitinhonha
+3102704;4530;Jequitinhonha
+3102704;4711;Jequitinhonha
+3102704;0111;Jequitinhonha
+3102704;0115;Jequitinhonha
+3102803;4520;Sul/Sudoeste de Minas
+3102803;4530;Sul/Sudoeste de Minas
+3102803;4711;Sul/Sudoeste de Minas
+3102803;0111;Sul/Sudoeste de Minas
+3102803;0115;Sul/Sudoeste de Minas
+3102852;4520;Jequitinhonha
+3102852;4530;Jequitinhonha
+3102852;4711;Jequitinhonha
+3102852;0111;Jequitinhonha
+3102852;0115;Jequitinhonha
+3102902;4520;Campo das Vertentes
+3102902;4530;Campo das Vertentes
+3102902;4711;Campo das Vertentes
+3102902;0111;Campo das Vertentes
+3102902;0115;Campo das Vertentes
+3103009;4520;Vale do Rio Doce
+3103009;4530;Vale do Rio Doce
+3103009;4711;Vale do Rio Doce
+3103009;0111;Vale do Rio Doce
+3103009;0115;Vale do Rio Doce
+3103108;4520;Zona da Mata
+3103108;4530;Zona da Mata
+3103108;4711;Zona da Mata
+3103108;0111;Zona da Mata
+3103108;0115;Zona da Mata
+3103207;4520;Metropolitana de Belo Horizonte
+3103207;4530;Metropolitana de Belo Horizonte
+3103207;4711;Metropolitana de Belo Horizonte
+3103207;0111;Metropolitana de Belo Horizonte
+3103207;0115;Metropolitana de Belo Horizonte
+3103306;4520;Zona da Mata
+3103306;4530;Zona da Mata
+3103306;4711;Zona da Mata
+3103306;0111;Zona da Mata
+3103306;0115;Zona da Mata
+3103405;4520;Jequitinhonha
+3103405;4530;Jequitinhonha
+3103405;4711;Jequitinhonha
+3103405;0111;Jequitinhonha
+3103405;0115;Jequitinhonha
+3103504;4520;Triângulo Mineiro/Alto Paranaíba
+3103504;4530;Triângulo Mineiro/Alto Paranaíba
+3103504;4711;Triângulo Mineiro/Alto Paranaíba
+3103504;0111;Triângulo Mineiro/Alto Paranaíba
+3103504;0115;Triângulo Mineiro/Alto Paranaíba
+3103603;4520;Sul/Sudoeste de Minas
+3103603;4530;Sul/Sudoeste de Minas
+3103603;4711;Sul/Sudoeste de Minas
+3103603;0111;Sul/Sudoeste de Minas
+3103603;0115;Sul/Sudoeste de Minas
+3103702;4520;Zona da Mata
+3103702;4530;Zona da Mata
+3103702;4711;Zona da Mata
+3103702;0111;Zona da Mata
+3103702;0115;Zona da Mata
+3103751;4520;Triângulo Mineiro/Alto Paranaíba
+3103751;4530;Triângulo Mineiro/Alto Paranaíba
+3103751;4711;Triângulo Mineiro/Alto Paranaíba
+3103751;0111;Triângulo Mineiro/Alto Paranaíba
+3103751;0115;Triângulo Mineiro/Alto Paranaíba
+3103801;4520;Triângulo Mineiro/Alto Paranaíba
+3103801;4530;Triângulo Mineiro/Alto Paranaíba
+3103801;4711;Triângulo Mineiro/Alto Paranaíba
+3103801;0111;Triângulo Mineiro/Alto Paranaíba
+3103801;0115;Triângulo Mineiro/Alto Paranaíba
+3103900;4520;Central Mineira
+3103900;4530;Central Mineira
+3103900;4711;Central Mineira
+3103900;0111;Central Mineira
+3103900;0115;Central Mineira
+3104007;4520;Triângulo Mineiro/Alto Paranaíba
+3104007;4530;Triângulo Mineiro/Alto Paranaíba
+3104007;4711;Triângulo Mineiro/Alto Paranaíba
+3104007;0111;Triângulo Mineiro/Alto Paranaíba
+3104007;0115;Triângulo Mineiro/Alto Paranaíba
+3104106;4520;Sul/Sudoeste de Minas
+3104106;4530;Sul/Sudoeste de Minas
+3104106;4711;Sul/Sudoeste de Minas
+3104106;0111;Sul/Sudoeste de Minas
+3104106;0115;Sul/Sudoeste de Minas
+3104205;4520;Oeste de Minas
+3104205;4530;Oeste de Minas
+3104205;4711;Oeste de Minas
+3104205;0111;Oeste de Minas
+3104205;0115;Oeste de Minas
+3104304;4520;Sul/Sudoeste de Minas
+3104304;4530;Sul/Sudoeste de Minas
+3104304;4711;Sul/Sudoeste de Minas
+3104304;0111;Sul/Sudoeste de Minas
+3104304;0115;Sul/Sudoeste de Minas
+3104403;4520;Zona da Mata
+3104403;4530;Zona da Mata
+3104403;4711;Zona da Mata
+3104403;0111;Zona da Mata
+3104403;0115;Zona da Mata
+3104452;4520;Jequitinhonha
+3104452;4530;Jequitinhonha
+3104452;4711;Jequitinhonha
+3104452;0111;Jequitinhonha
+3104452;0115;Jequitinhonha
+3104502;4520;Noroeste de Minas
+3104502;4530;Noroeste de Minas
+3104502;4711;Noroeste de Minas
+3104502;0111;Noroeste de Minas
+3104502;0115;Noroeste de Minas
+3104601;4520;Zona da Mata
+3104601;4530;Zona da Mata
+3104601;4711;Zona da Mata
+3104601;0111;Zona da Mata
+3104601;0115;Zona da Mata
+3104700;4520;Vale do Mucuri
+3104700;4530;Vale do Mucuri
+3104700;4711;Vale do Mucuri
+3104700;0111;Vale do Mucuri
+3104700;0115;Vale do Mucuri
+3104809;4520;Central Mineira
+3104809;4530;Central Mineira
+3104809;4711;Central Mineira
+3104809;0111;Central Mineira
+3104809;0115;Central Mineira
+3104908;4520;Sul/Sudoeste de Minas
+3104908;4530;Sul/Sudoeste de Minas
+3104908;4711;Sul/Sudoeste de Minas
+3104908;0111;Sul/Sudoeste de Minas
+3104908;0115;Sul/Sudoeste de Minas
+3105004;4520;Metropolitana de Belo Horizonte
+3105004;4530;Metropolitana de Belo Horizonte
+3105004;4711;Metropolitana de Belo Horizonte
+3105004;0111;Metropolitana de Belo Horizonte
+3105004;0115;Metropolitana de Belo Horizonte
+3105103;4520;Oeste de Minas
+3105103;4530;Oeste de Minas
+3105103;4711;Oeste de Minas
+3105103;0111;Oeste de Minas
+3105103;0115;Oeste de Minas
+3105202;4520;Jequitinhonha
+3105202;4530;Jequitinhonha
+3105202;4711;Jequitinhonha
+3105202;0111;Jequitinhonha
+3105202;0115;Jequitinhonha
+3105301;4520;Sul/Sudoeste de Minas
+3105301;4530;Sul/Sudoeste de Minas
+3105301;4711;Sul/Sudoeste de Minas
+3105301;0111;Sul/Sudoeste de Minas
+3105301;0115;Sul/Sudoeste de Minas
+3105400;4520;Metropolitana de Belo Horizonte
+3105400;4530;Metropolitana de Belo Horizonte
+3105400;4711;Metropolitana de Belo Horizonte
+3105400;0111;Metropolitana de Belo Horizonte
+3105400;0115;Metropolitana de Belo Horizonte
+3105509;4520;Zona da Mata
+3105509;4530;Zona da Mata
+3105509;4711;Zona da Mata
+3105509;0111;Zona da Mata
+3105509;0115;Zona da Mata
+3105608;4520;Campo das Vertentes
+3105608;4530;Campo das Vertentes
+3105608;4711;Campo das Vertentes
+3105608;0111;Campo das Vertentes
+3105608;0115;Campo das Vertentes
+3105707;4520;Zona da Mata
+3105707;4530;Zona da Mata
+3105707;4711;Zona da Mata
+3105707;0111;Zona da Mata
+3105707;0115;Zona da Mata
+3105905;4520;Campo das Vertentes
+3105905;4530;Campo das Vertentes
+3105905;4711;Campo das Vertentes
+3105905;0111;Campo das Vertentes
+3105905;0115;Campo das Vertentes
+3106002;4520;Metropolitana de Belo Horizonte
+3106002;4530;Metropolitana de Belo Horizonte
+3106002;4711;Metropolitana de Belo Horizonte
+3106002;0111;Metropolitana de Belo Horizonte
+3106002;0115;Metropolitana de Belo Horizonte
+3106101;4520;Zona da Mata
+3106101;4530;Zona da Mata
+3106101;4711;Zona da Mata
+3106101;0111;Zona da Mata
+3106101;0115;Zona da Mata
+3106200;4520;Metropolitana de Belo Horizonte
+3106200;4530;Metropolitana de Belo Horizonte
+3106200;4711;Metropolitana de Belo Horizonte
+3106200;0111;Metropolitana de Belo Horizonte
+3106200;0115;Metropolitana de Belo Horizonte
+3106309;4520;Vale do Rio Doce
+3106309;4530;Vale do Rio Doce
+3106309;4711;Vale do Rio Doce
+3106309;0111;Vale do Rio Doce
+3106309;0115;Vale do Rio Doce
+3106408;4520;Metropolitana de Belo Horizonte
+3106408;4530;Metropolitana de Belo Horizonte
+3106408;4711;Metropolitana de Belo Horizonte
+3106408;0111;Metropolitana de Belo Horizonte
+3106408;0115;Metropolitana de Belo Horizonte
+3106507;4520;Jequitinhonha
+3106507;4530;Jequitinhonha
+3106507;4711;Jequitinhonha
+3106507;0111;Jequitinhonha
+3106507;0115;Jequitinhonha
+3106606;4520;Vale do Mucuri
+3106606;4530;Vale do Mucuri
+3106606;4711;Vale do Mucuri
+3106606;0111;Vale do Mucuri
+3106606;0115;Vale do Mucuri
+3106655;4520;Norte de Minas
+3106655;4530;Norte de Minas
+3106655;4711;Norte de Minas
+3106655;0111;Norte de Minas
+3106655;0115;Norte de Minas
+3106705;4520;Metropolitana de Belo Horizonte
+3106705;4530;Metropolitana de Belo Horizonte
+3106705;4711;Metropolitana de Belo Horizonte
+3106705;0111;Metropolitana de Belo Horizonte
+3106705;0115;Metropolitana de Belo Horizonte
+3106804;4520;Zona da Mata
+3106804;4530;Zona da Mata
+3106804;4711;Zona da Mata
+3106804;0111;Zona da Mata
+3106804;0115;Zona da Mata
+3106903;4520;Zona da Mata
+3106903;4530;Zona da Mata
+3106903;4711;Zona da Mata
+3106903;0111;Zona da Mata
+3106903;0115;Zona da Mata
+3107000;4520;Central Mineira
+3107000;4530;Central Mineira
+3107000;4711;Central Mineira
+3107000;0111;Central Mineira
+3107000;0115;Central Mineira
+3107109;4520;Sul/Sudoeste de Minas
+3107109;4530;Sul/Sudoeste de Minas
+3107109;4711;Sul/Sudoeste de Minas
+3107109;0111;Sul/Sudoeste de Minas
+3107109;0115;Sul/Sudoeste de Minas
+3107208;4520;Sul/Sudoeste de Minas
+3107208;4530;Sul/Sudoeste de Minas
+3107208;4711;Sul/Sudoeste de Minas
+3107208;0111;Sul/Sudoeste de Minas
+3107208;0115;Sul/Sudoeste de Minas
+3107307;4520;Norte de Minas
+3107307;4530;Norte de Minas
+3107307;4711;Norte de Minas
+3107307;0111;Norte de Minas
+3107307;0115;Norte de Minas
+3107406;4520;Central Mineira
+3107406;4530;Central Mineira
+3107406;4711;Central Mineira
+3107406;0111;Central Mineira
+3107406;0115;Central Mineira
+3107505;4520;Sul/Sudoeste de Minas
+3107505;4530;Sul/Sudoeste de Minas
+3107505;4711;Sul/Sudoeste de Minas
+3107505;0111;Sul/Sudoeste de Minas
+3107505;0115;Sul/Sudoeste de Minas
+3107604;4520;Sul/Sudoeste de Minas
+3107604;4530;Sul/Sudoeste de Minas
+3107604;4711;Sul/Sudoeste de Minas
+3107604;0111;Sul/Sudoeste de Minas
+3107604;0115;Sul/Sudoeste de Minas
+3107703;4520;Metropolitana de Belo Horizonte
+3107703;4530;Metropolitana de Belo Horizonte
+3107703;4711;Metropolitana de Belo Horizonte
+3107703;0111;Metropolitana de Belo Horizonte
+3107703;0115;Metropolitana de Belo Horizonte
+3107802;4520;Vale do Rio Doce
+3107802;4530;Vale do Rio Doce
+3107802;4711;Vale do Rio Doce
+3107802;0111;Vale do Rio Doce
+3107802;0115;Vale do Rio Doce
+3107901;4520;Sul/Sudoeste de Minas
+3107901;4530;Sul/Sudoeste de Minas
+3107901;4711;Sul/Sudoeste de Minas
+3107901;0111;Sul/Sudoeste de Minas
+3107901;0115;Sul/Sudoeste de Minas
+3108008;4520;Oeste de Minas
+3108008;4530;Oeste de Minas
+3108008;4711;Oeste de Minas
+3108008;0111;Oeste de Minas
+3108008;0115;Oeste de Minas
+3108107;4520;Metropolitana de Belo Horizonte
+3108107;4530;Metropolitana de Belo Horizonte
+3108107;4711;Metropolitana de Belo Horizonte
+3108107;0111;Metropolitana de Belo Horizonte
+3108107;0115;Metropolitana de Belo Horizonte
+3108206;4520;Noroeste de Minas
+3108206;4530;Noroeste de Minas
+3108206;4711;Noroeste de Minas
+3108206;0111;Noroeste de Minas
+3108206;0115;Noroeste de Minas
+3108255;4520;Norte de Minas
+3108255;4530;Norte de Minas
+3108255;4711;Norte de Minas
+3108255;0111;Norte de Minas
+3108255;0115;Norte de Minas
+3108305;4520;Sul/Sudoeste de Minas
+3108305;4530;Sul/Sudoeste de Minas
+3108305;4711;Sul/Sudoeste de Minas
+3108305;0111;Sul/Sudoeste de Minas
+3108305;0115;Sul/Sudoeste de Minas
+3108404;4520;Sul/Sudoeste de Minas
+3108404;4530;Sul/Sudoeste de Minas
+3108404;4711;Sul/Sudoeste de Minas
+3108404;0111;Sul/Sudoeste de Minas
+3108404;0115;Sul/Sudoeste de Minas
+3108503;4520;Norte de Minas
+3108503;4530;Norte de Minas
+3108503;4711;Norte de Minas
+3108503;0111;Norte de Minas
+3108503;0115;Norte de Minas
+3108552;4520;Noroeste de Minas
+3108552;4530;Noroeste de Minas
+3108552;4711;Noroeste de Minas
+3108552;0111;Noroeste de Minas
+3108552;0115;Noroeste de Minas
+3108602;4520;Norte de Minas
+3108602;4530;Norte de Minas
+3108602;4711;Norte de Minas
+3108602;0111;Norte de Minas
+3108602;0115;Norte de Minas
+3108701;4520;Zona da Mata
+3108701;4530;Zona da Mata
+3108701;4711;Zona da Mata
+3108701;0111;Zona da Mata
+3108701;0115;Zona da Mata
+3108800;4520;Vale do Rio Doce
+3108800;4530;Vale do Rio Doce
+3108800;4711;Vale do Rio Doce
+3108800;0111;Vale do Rio Doce
+3108800;0115;Vale do Rio Doce
+3108909;4520;Sul/Sudoeste de Minas
+3108909;4530;Sul/Sudoeste de Minas
+3108909;4711;Sul/Sudoeste de Minas
+3108909;0111;Sul/Sudoeste de Minas
+3108909;0115;Sul/Sudoeste de Minas
+3109006;4520;Metropolitana de Belo Horizonte
+3109006;4530;Metropolitana de Belo Horizonte
+3109006;4711;Metropolitana de Belo Horizonte
+3109006;0111;Metropolitana de Belo Horizonte
+3109006;0115;Metropolitana de Belo Horizonte
+3109105;4520;Sul/Sudoeste de Minas
+3109105;4530;Sul/Sudoeste de Minas
+3109105;4711;Sul/Sudoeste de Minas
+3109105;0111;Sul/Sudoeste de Minas
+3109105;0115;Sul/Sudoeste de Minas
+3109204;4520;Central Mineira
+3109204;4530;Central Mineira
+3109204;4711;Central Mineira
+3109204;0111;Central Mineira
+3109204;0115;Central Mineira
+3109253;4520;Vale do Rio Doce
+3109253;4530;Vale do Rio Doce
+3109253;4711;Vale do Rio Doce
+3109253;0111;Vale do Rio Doce
+3109253;0115;Vale do Rio Doce
+3109303;4520;Noroeste de Minas
+3109303;4530;Noroeste de Minas
+3109303;4711;Noroeste de Minas
+3109303;0111;Noroeste de Minas
+3109303;0115;Noroeste de Minas
+3109402;4520;Norte de Minas
+3109402;4530;Norte de Minas
+3109402;4711;Norte de Minas
+3109402;0111;Norte de Minas
+3109402;0115;Norte de Minas
+3109451;4520;Noroeste de Minas
+3109451;4530;Noroeste de Minas
+3109451;4711;Noroeste de Minas
+3109451;0111;Noroeste de Minas
+3109451;0115;Noroeste de Minas
+3109501;4520;Sul/Sudoeste de Minas
+3109501;4530;Sul/Sudoeste de Minas
+3109501;4711;Sul/Sudoeste de Minas
+3109501;0111;Sul/Sudoeste de Minas
+3109501;0115;Sul/Sudoeste de Minas
+3109600;4520;Metropolitana de Belo Horizonte
+3109600;4530;Metropolitana de Belo Horizonte
+3109600;4711;Metropolitana de Belo Horizonte
+3109600;0111;Metropolitana de Belo Horizonte
+3109600;0115;Metropolitana de Belo Horizonte
+3109709;4520;Sul/Sudoeste de Minas
+3109709;4530;Sul/Sudoeste de Minas
+3109709;4711;Sul/Sudoeste de Minas
+3109709;0111;Sul/Sudoeste de Minas
+3109709;0115;Sul/Sudoeste de Minas
+3109808;4520;Triângulo Mineiro/Alto Paranaíba
+3109808;4530;Triângulo Mineiro/Alto Paranaíba
+3109808;4711;Triângulo Mineiro/Alto Paranaíba
+3109808;0111;Triângulo Mineiro/Alto Paranaíba
+3109808;0115;Triângulo Mineiro/Alto Paranaíba
+3109907;4520;Metropolitana de Belo Horizonte
+3109907;4530;Metropolitana de Belo Horizonte
+3109907;4711;Metropolitana de Belo Horizonte
+3109907;0111;Metropolitana de Belo Horizonte
+3109907;0115;Metropolitana de Belo Horizonte
+3110004;4520;Metropolitana de Belo Horizonte
+3110004;4530;Metropolitana de Belo Horizonte
+3110004;4711;Metropolitana de Belo Horizonte
+3110004;0111;Metropolitana de Belo Horizonte
+3110004;0115;Metropolitana de Belo Horizonte
+3110103;4520;Zona da Mata
+3110103;4530;Zona da Mata
+3110103;4711;Zona da Mata
+3110103;0111;Zona da Mata
+3110103;0115;Zona da Mata
+3110202;4520;Zona da Mata
+3110202;4530;Zona da Mata
+3110202;4711;Zona da Mata
+3110202;0111;Zona da Mata
+3110202;0115;Zona da Mata
+3110301;4520;Sul/Sudoeste de Minas
+3110301;4530;Sul/Sudoeste de Minas
+3110301;4711;Sul/Sudoeste de Minas
+3110301;0111;Sul/Sudoeste de Minas
+3110301;0115;Sul/Sudoeste de Minas
+3110400;4520;Oeste de Minas
+3110400;4530;Oeste de Minas
+3110400;4711;Oeste de Minas
+3110400;0111;Oeste de Minas
+3110400;0115;Oeste de Minas
+3110509;4520;Sul/Sudoeste de Minas
+3110509;4530;Sul/Sudoeste de Minas
+3110509;4711;Sul/Sudoeste de Minas
+3110509;0111;Sul/Sudoeste de Minas
+3110509;0115;Sul/Sudoeste de Minas
+3110608;4520;Sul/Sudoeste de Minas
+3110608;4530;Sul/Sudoeste de Minas
+3110608;4711;Sul/Sudoeste de Minas
+3110608;0111;Sul/Sudoeste de Minas
+3110608;0115;Sul/Sudoeste de Minas
+3110707;4520;Sul/Sudoeste de Minas
+3110707;4530;Sul/Sudoeste de Minas
+3110707;4711;Sul/Sudoeste de Minas
+3110707;0111;Sul/Sudoeste de Minas
+3110707;0115;Sul/Sudoeste de Minas
+3110806;4520;Vale do Rio Doce
+3110806;4530;Vale do Rio Doce
+3110806;4711;Vale do Rio Doce
+3110806;0111;Vale do Rio Doce
+3110806;0115;Vale do Rio Doce
+3110905;4520;Sul/Sudoeste de Minas
+3110905;4530;Sul/Sudoeste de Minas
+3110905;4711;Sul/Sudoeste de Minas
+3110905;0111;Sul/Sudoeste de Minas
+3110905;0115;Sul/Sudoeste de Minas
+3111002;4520;Sul/Sudoeste de Minas
+3111002;4530;Sul/Sudoeste de Minas
+3111002;4711;Sul/Sudoeste de Minas
+3111002;0111;Sul/Sudoeste de Minas
+3111002;0115;Sul/Sudoeste de Minas
+3111101;4520;Triângulo Mineiro/Alto Paranaíba
+3111101;4530;Triângulo Mineiro/Alto Paranaíba
+3111101;4711;Triângulo Mineiro/Alto Paranaíba
+3111101;0111;Triângulo Mineiro/Alto Paranaíba
+3111101;0115;Triângulo Mineiro/Alto Paranaíba
+3111150;4520;Norte de Minas
+3111150;4530;Norte de Minas
+3111150;4711;Norte de Minas
+3111150;0111;Norte de Minas
+3111150;0115;Norte de Minas
+3111200;4520;Oeste de Minas
+3111200;4530;Oeste de Minas
+3111200;4711;Oeste de Minas
+3111200;0111;Oeste de Minas
+3111200;0115;Oeste de Minas
+3111309;4520;Sul/Sudoeste de Minas
+3111309;4530;Sul/Sudoeste de Minas
+3111309;4711;Sul/Sudoeste de Minas
+3111309;0111;Sul/Sudoeste de Minas
+3111309;0115;Sul/Sudoeste de Minas
+3111408;4520;Triângulo Mineiro/Alto Paranaíba
+3111408;4530;Triângulo Mineiro/Alto Paranaíba
+3111408;4711;Triângulo Mineiro/Alto Paranaíba
+3111408;0111;Triângulo Mineiro/Alto Paranaíba
+3111408;0115;Triângulo Mineiro/Alto Paranaíba
+3111507;4520;Triângulo Mineiro/Alto Paranaíba
+3111507;4530;Triângulo Mineiro/Alto Paranaíba
+3111507;4711;Triângulo Mineiro/Alto Paranaíba
+3111507;0111;Triângulo Mineiro/Alto Paranaíba
+3111507;0115;Triângulo Mineiro/Alto Paranaíba
+3111606;4520;Sul/Sudoeste de Minas
+3111606;4530;Sul/Sudoeste de Minas
+3111606;4711;Sul/Sudoeste de Minas
+3111606;0111;Sul/Sudoeste de Minas
+3111606;0115;Sul/Sudoeste de Minas
+3111705;4520;Zona da Mata
+3111705;4530;Zona da Mata
+3111705;4711;Zona da Mata
+3111705;0111;Zona da Mata
+3111705;0115;Zona da Mata
+3111804;4520;Triângulo Mineiro/Alto Paranaíba
+3111804;4530;Triângulo Mineiro/Alto Paranaíba
+3111804;4711;Triângulo Mineiro/Alto Paranaíba
+3111804;0111;Triângulo Mineiro/Alto Paranaíba
+3111804;0115;Triângulo Mineiro/Alto Paranaíba
+3111903;4520;Oeste de Minas
+3111903;4530;Oeste de Minas
+3111903;4711;Oeste de Minas
+3111903;0111;Oeste de Minas
+3111903;0115;Oeste de Minas
+3112000;4520;Oeste de Minas
+3112000;4530;Oeste de Minas
+3112000;4711;Oeste de Minas
+3112000;0111;Oeste de Minas
+3112000;0115;Oeste de Minas
+3112059;4520;Vale do Rio Doce
+3112059;4530;Vale do Rio Doce
+3112059;4711;Vale do Rio Doce
+3112059;0111;Vale do Rio Doce
+3112059;0115;Vale do Rio Doce
+3112109;4520;Zona da Mata
+3112109;4530;Zona da Mata
+3112109;4711;Zona da Mata
+3112109;0111;Zona da Mata
+3112109;0115;Zona da Mata
+3112208;4520;Campo das Vertentes
+3112208;4530;Campo das Vertentes
+3112208;4711;Campo das Vertentes
+3112208;0111;Campo das Vertentes
+3112208;0115;Campo das Vertentes
+3112307;4520;Jequitinhonha
+3112307;4530;Jequitinhonha
+3112307;4711;Jequitinhonha
+3112307;0111;Jequitinhonha
+3112307;0115;Jequitinhonha
+3112406;4520;Sul/Sudoeste de Minas
+3112406;4530;Sul/Sudoeste de Minas
+3112406;4711;Sul/Sudoeste de Minas
+3112406;0111;Sul/Sudoeste de Minas
+3112406;0115;Sul/Sudoeste de Minas
+3112505;4520;Metropolitana de Belo Horizonte
+3112505;4530;Metropolitana de Belo Horizonte
+3112505;4711;Metropolitana de Belo Horizonte
+3112505;0111;Metropolitana de Belo Horizonte
+3112505;0115;Metropolitana de Belo Horizonte
+3112604;4520;Triângulo Mineiro/Alto Paranaíba
+3112604;4530;Triângulo Mineiro/Alto Paranaíba
+3112604;4711;Triângulo Mineiro/Alto Paranaíba
+3112604;0111;Triângulo Mineiro/Alto Paranaíba
+3112604;0115;Triângulo Mineiro/Alto Paranaíba
+3112653;4520;Vale do Rio Doce
+3112653;4530;Vale do Rio Doce
+3112653;4711;Vale do Rio Doce
+3112653;0111;Vale do Rio Doce
+3112653;0115;Vale do Rio Doce
+3112703;4520;Norte de Minas
+3112703;4530;Norte de Minas
+3112703;4711;Norte de Minas
+3112703;0111;Norte de Minas
+3112703;0115;Norte de Minas
+3112802;4520;Sul/Sudoeste de Minas
+3112802;4530;Sul/Sudoeste de Minas
+3112802;4711;Sul/Sudoeste de Minas
+3112802;0111;Sul/Sudoeste de Minas
+3112802;0115;Sul/Sudoeste de Minas
+3112901;4520;Zona da Mata
+3112901;4530;Zona da Mata
+3112901;4711;Zona da Mata
+3112901;0111;Zona da Mata
+3112901;0115;Zona da Mata
+3113008;4520;Jequitinhonha
+3113008;4530;Jequitinhonha
+3113008;4711;Jequitinhonha
+3113008;0111;Jequitinhonha
+3113008;0115;Jequitinhonha
+3113107;4520;Campo das Vertentes
+3113107;4530;Campo das Vertentes
+3113107;4711;Campo das Vertentes
+3113107;0111;Campo das Vertentes
+3113107;0115;Campo das Vertentes
+3113206;4520;Campo das Vertentes
+3113206;4530;Campo das Vertentes
+3113206;4711;Campo das Vertentes
+3113206;0111;Campo das Vertentes
+3113206;0115;Campo das Vertentes
+3113305;4520;Zona da Mata
+3113305;4530;Zona da Mata
+3113305;4711;Zona da Mata
+3113305;0111;Zona da Mata
+3113305;0115;Zona da Mata
+3113404;4520;Vale do Rio Doce
+3113404;4530;Vale do Rio Doce
+3113404;4711;Vale do Rio Doce
+3113404;0111;Vale do Rio Doce
+3113404;0115;Vale do Rio Doce
+3113503;4520;Jequitinhonha
+3113503;4530;Jequitinhonha
+3113503;4711;Jequitinhonha
+3113503;0111;Jequitinhonha
+3113503;0115;Jequitinhonha
+3113602;4520;Sul/Sudoeste de Minas
+3113602;4530;Sul/Sudoeste de Minas
+3113602;4711;Sul/Sudoeste de Minas
+3113602;0111;Sul/Sudoeste de Minas
+3113602;0115;Sul/Sudoeste de Minas
+3113701;4520;Vale do Mucuri
+3113701;4530;Vale do Mucuri
+3113701;4711;Vale do Mucuri
+3113701;0111;Vale do Mucuri
+3113701;0115;Vale do Mucuri
+3113800;4520;Vale do Rio Doce
+3113800;4530;Vale do Rio Doce
+3113800;4711;Vale do Rio Doce
+3113800;0111;Vale do Rio Doce
+3113800;0115;Vale do Rio Doce
+3113909;4520;Sul/Sudoeste de Minas
+3113909;4530;Sul/Sudoeste de Minas
+3113909;4711;Sul/Sudoeste de Minas
+3113909;0111;Sul/Sudoeste de Minas
+3113909;0115;Sul/Sudoeste de Minas
+3114006;4520;Oeste de Minas
+3114006;4530;Oeste de Minas
+3114006;4711;Oeste de Minas
+3114006;0111;Oeste de Minas
+3114006;0115;Oeste de Minas
+3114105;4520;Sul/Sudoeste de Minas
+3114105;4530;Sul/Sudoeste de Minas
+3114105;4711;Sul/Sudoeste de Minas
+3114105;0111;Sul/Sudoeste de Minas
+3114105;0115;Sul/Sudoeste de Minas
+3114204;4520;Oeste de Minas
+3114204;4530;Oeste de Minas
+3114204;4711;Oeste de Minas
+3114204;0111;Oeste de Minas
+3114204;0115;Oeste de Minas
+3114303;4520;Triângulo Mineiro/Alto Paranaíba
+3114303;4530;Triângulo Mineiro/Alto Paranaíba
+3114303;4711;Triângulo Mineiro/Alto Paranaíba
+3114303;0111;Triângulo Mineiro/Alto Paranaíba
+3114303;0115;Triângulo Mineiro/Alto Paranaíba
+3114402;4520;Sul/Sudoeste de Minas
+3114402;4530;Sul/Sudoeste de Minas
+3114402;4711;Sul/Sudoeste de Minas
+3114402;0111;Sul/Sudoeste de Minas
+3114402;0115;Sul/Sudoeste de Minas
+3114501;4520;Oeste de Minas
+3114501;4530;Oeste de Minas
+3114501;4711;Oeste de Minas
+3114501;0111;Oeste de Minas
+3114501;0115;Oeste de Minas
+3114550;4520;Triângulo Mineiro/Alto Paranaíba
+3114550;4530;Triângulo Mineiro/Alto Paranaíba
+3114550;4711;Triângulo Mineiro/Alto Paranaíba
+3114550;0111;Triângulo Mineiro/Alto Paranaíba
+3114550;0115;Triângulo Mineiro/Alto Paranaíba
+3114600;4520;Campo das Vertentes
+3114600;4530;Campo das Vertentes
+3114600;4711;Campo das Vertentes
+3114600;0111;Campo das Vertentes
+3114600;0115;Campo das Vertentes
+3114709;4520;Sul/Sudoeste de Minas
+3114709;4530;Sul/Sudoeste de Minas
+3114709;4711;Sul/Sudoeste de Minas
+3114709;0111;Sul/Sudoeste de Minas
+3114709;0115;Sul/Sudoeste de Minas
+3114808;4520;Sul/Sudoeste de Minas
+3114808;4530;Sul/Sudoeste de Minas
+3114808;4711;Sul/Sudoeste de Minas
+3114808;0111;Sul/Sudoeste de Minas
+3114808;0115;Sul/Sudoeste de Minas
+3114907;4520;Metropolitana de Belo Horizonte
+3114907;4530;Metropolitana de Belo Horizonte
+3114907;4711;Metropolitana de Belo Horizonte
+3114907;0111;Metropolitana de Belo Horizonte
+3114907;0115;Metropolitana de Belo Horizonte
+3115003;4520;Triângulo Mineiro/Alto Paranaíba
+3115003;4530;Triângulo Mineiro/Alto Paranaíba
+3115003;4711;Triângulo Mineiro/Alto Paranaíba
+3115003;0111;Triângulo Mineiro/Alto Paranaíba
+3115003;0115;Triângulo Mineiro/Alto Paranaíba
+3115102;4520;Sul/Sudoeste de Minas
+3115102;4530;Sul/Sudoeste de Minas
+3115102;4711;Sul/Sudoeste de Minas
+3115102;0111;Sul/Sudoeste de Minas
+3115102;0115;Sul/Sudoeste de Minas
+3115201;4520;Campo das Vertentes
+3115201;4530;Campo das Vertentes
+3115201;4711;Campo das Vertentes
+3115201;0111;Campo das Vertentes
+3115201;0115;Campo das Vertentes
+3115300;4520;Zona da Mata
+3115300;4530;Zona da Mata
+3115300;4711;Zona da Mata
+3115300;0111;Zona da Mata
+3115300;0115;Zona da Mata
+3115359;4520;Metropolitana de Belo Horizonte
+3115359;4530;Metropolitana de Belo Horizonte
+3115359;4711;Metropolitana de Belo Horizonte
+3115359;0111;Metropolitana de Belo Horizonte
+3115359;0115;Metropolitana de Belo Horizonte
+3115409;4520;Metropolitana de Belo Horizonte
+3115409;4530;Metropolitana de Belo Horizonte
+3115409;4711;Metropolitana de Belo Horizonte
+3115409;0111;Metropolitana de Belo Horizonte
+3115409;0115;Metropolitana de Belo Horizonte
+3115458;4520;Vale do Mucuri
+3115458;4530;Vale do Mucuri
+3115458;4711;Vale do Mucuri
+3115458;0111;Vale do Mucuri
+3115458;0115;Vale do Mucuri
+3115474;4520;Norte de Minas
+3115474;4530;Norte de Minas
+3115474;4711;Norte de Minas
+3115474;0111;Norte de Minas
+3115474;0115;Norte de Minas
+3115508;4520;Sul/Sudoeste de Minas
+3115508;4530;Sul/Sudoeste de Minas
+3115508;4711;Sul/Sudoeste de Minas
+3115508;0111;Sul/Sudoeste de Minas
+3115508;0115;Sul/Sudoeste de Minas
+3115607;4520;Central Mineira
+3115607;4530;Central Mineira
+3115607;4711;Central Mineira
+3115607;0111;Central Mineira
+3115607;0115;Central Mineira
+3115706;4520;Vale do Rio Doce
+3115706;4530;Vale do Rio Doce
+3115706;4711;Vale do Rio Doce
+3115706;0111;Vale do Rio Doce
+3115706;0115;Vale do Rio Doce
+3115805;4520;Triângulo Mineiro/Alto Paranaíba
+3115805;4530;Triângulo Mineiro/Alto Paranaíba
+3115805;4711;Triângulo Mineiro/Alto Paranaíba
+3115805;0111;Triângulo Mineiro/Alto Paranaíba
+3115805;0115;Triângulo Mineiro/Alto Paranaíba
+3115904;4520;Zona da Mata
+3115904;4530;Zona da Mata
+3115904;4711;Zona da Mata
+3115904;0111;Zona da Mata
+3115904;0115;Zona da Mata
+3116001;4520;Zona da Mata
+3116001;4530;Zona da Mata
+3116001;4711;Zona da Mata
+3116001;0111;Zona da Mata
+3116001;0115;Zona da Mata
+3116100;4520;Jequitinhonha
+3116100;4530;Jequitinhonha
+3116100;4711;Jequitinhonha
+3116100;0111;Jequitinhonha
+3116100;0115;Jequitinhonha
+3116159;4520;Norte de Minas
+3116159;4530;Norte de Minas
+3116159;4711;Norte de Minas
+3116159;0111;Norte de Minas
+3116159;0115;Norte de Minas
+3116209;4520;Zona da Mata
+3116209;4530;Zona da Mata
+3116209;4711;Zona da Mata
+3116209;0111;Zona da Mata
+3116209;0115;Zona da Mata
+3116308;4520;Zona da Mata
+3116308;4530;Zona da Mata
+3116308;4711;Zona da Mata
+3116308;0111;Zona da Mata
+3116308;0115;Zona da Mata
+3116407;4520;Sul/Sudoeste de Minas
+3116407;4530;Sul/Sudoeste de Minas
+3116407;4711;Sul/Sudoeste de Minas
+3116407;0111;Sul/Sudoeste de Minas
+3116407;0115;Sul/Sudoeste de Minas
+3116506;4520;Norte de Minas
+3116506;4530;Norte de Minas
+3116506;4711;Norte de Minas
+3116506;0111;Norte de Minas
+3116506;0115;Norte de Minas
+3116605;4520;Oeste de Minas
+3116605;4530;Oeste de Minas
+3116605;4711;Oeste de Minas
+3116605;0111;Oeste de Minas
+3116605;0115;Oeste de Minas
+3116704;4520;Zona da Mata
+3116704;4530;Zona da Mata
+3116704;4711;Zona da Mata
+3116704;0111;Zona da Mata
+3116704;0115;Zona da Mata
+3116803;4520;Vale do Rio Doce
+3116803;4530;Vale do Rio Doce
+3116803;4711;Vale do Rio Doce
+3116803;0111;Vale do Rio Doce
+3116803;0115;Vale do Rio Doce
+3116902;4520;Triângulo Mineiro/Alto Paranaíba
+3116902;4530;Triângulo Mineiro/Alto Paranaíba
+3116902;4711;Triângulo Mineiro/Alto Paranaíba
+3116902;0111;Triângulo Mineiro/Alto Paranaíba
+3116902;0115;Triângulo Mineiro/Alto Paranaíba
+3117009;4520;Jequitinhonha
+3117009;4530;Jequitinhonha
+3117009;4711;Jequitinhonha
+3117009;0111;Jequitinhonha
+3117009;0115;Jequitinhonha
+3117108;4520;Sul/Sudoeste de Minas
+3117108;4530;Sul/Sudoeste de Minas
+3117108;4711;Sul/Sudoeste de Minas
+3117108;0111;Sul/Sudoeste de Minas
+3117108;0115;Sul/Sudoeste de Minas
+3117207;4520;Sul/Sudoeste de Minas
+3117207;4530;Sul/Sudoeste de Minas
+3117207;4711;Sul/Sudoeste de Minas
+3117207;0111;Sul/Sudoeste de Minas
+3117207;0115;Sul/Sudoeste de Minas
+3117306;4520;Triângulo Mineiro/Alto Paranaíba
+3117306;4530;Triângulo Mineiro/Alto Paranaíba
+3117306;4711;Triângulo Mineiro/Alto Paranaíba
+3117306;0111;Triângulo Mineiro/Alto Paranaíba
+3117306;0115;Triângulo Mineiro/Alto Paranaíba
+3117405;4520;Vale do Rio Doce
+3117405;4530;Vale do Rio Doce
+3117405;4711;Vale do Rio Doce
+3117405;0111;Vale do Rio Doce
+3117405;0115;Vale do Rio Doce
+3117504;4520;Metropolitana de Belo Horizonte
+3117504;4530;Metropolitana de Belo Horizonte
+3117504;4711;Metropolitana de Belo Horizonte
+3117504;0111;Metropolitana de Belo Horizonte
+3117504;0115;Metropolitana de Belo Horizonte
+3117603;4520;Oeste de Minas
+3117603;4530;Oeste de Minas
+3117603;4711;Oeste de Minas
+3117603;0111;Oeste de Minas
+3117603;0115;Oeste de Minas
+3117702;4520;Sul/Sudoeste de Minas
+3117702;4530;Sul/Sudoeste de Minas
+3117702;4711;Sul/Sudoeste de Minas
+3117702;0111;Sul/Sudoeste de Minas
+3117702;0115;Sul/Sudoeste de Minas
+3117801;4520;Sul/Sudoeste de Minas
+3117801;4530;Sul/Sudoeste de Minas
+3117801;4711;Sul/Sudoeste de Minas
+3117801;0111;Sul/Sudoeste de Minas
+3117801;0115;Sul/Sudoeste de Minas
+3117836;4520;Norte de Minas
+3117836;4530;Norte de Minas
+3117836;4711;Norte de Minas
+3117836;0111;Norte de Minas
+3117836;0115;Norte de Minas
+3117876;4520;Metropolitana de Belo Horizonte
+3117876;4530;Metropolitana de Belo Horizonte
+3117876;4711;Metropolitana de Belo Horizonte
+3117876;0111;Metropolitana de Belo Horizonte
+3117876;0115;Metropolitana de Belo Horizonte
+3117900;4520;Sul/Sudoeste de Minas
+3117900;4530;Sul/Sudoeste de Minas
+3117900;4711;Sul/Sudoeste de Minas
+3117900;0111;Sul/Sudoeste de Minas
+3117900;0115;Sul/Sudoeste de Minas
+3118007;4520;Metropolitana de Belo Horizonte
+3118007;4530;Metropolitana de Belo Horizonte
+3118007;4711;Metropolitana de Belo Horizonte
+3118007;0111;Metropolitana de Belo Horizonte
+3118007;0115;Metropolitana de Belo Horizonte
+3118106;4520;Metropolitana de Belo Horizonte
+3118106;4530;Metropolitana de Belo Horizonte
+3118106;4711;Metropolitana de Belo Horizonte
+3118106;0111;Metropolitana de Belo Horizonte
+3118106;0115;Metropolitana de Belo Horizonte
+3118205;4520;Triângulo Mineiro/Alto Paranaíba
+3118205;4530;Triângulo Mineiro/Alto Paranaíba
+3118205;4711;Triângulo Mineiro/Alto Paranaíba
+3118205;0111;Triângulo Mineiro/Alto Paranaíba
+3118205;0115;Triângulo Mineiro/Alto Paranaíba
+3118304;4520;Metropolitana de Belo Horizonte
+3118304;4530;Metropolitana de Belo Horizonte
+3118304;4711;Metropolitana de Belo Horizonte
+3118304;0111;Metropolitana de Belo Horizonte
+3118304;0115;Metropolitana de Belo Horizonte
+3118403;4520;Vale do Rio Doce
+3118403;4530;Vale do Rio Doce
+3118403;4711;Vale do Rio Doce
+3118403;0111;Vale do Rio Doce
+3118403;0115;Vale do Rio Doce
+3118502;4520;Sul/Sudoeste de Minas
+3118502;4530;Sul/Sudoeste de Minas
+3118502;4711;Sul/Sudoeste de Minas
+3118502;0111;Sul/Sudoeste de Minas
+3118502;0115;Sul/Sudoeste de Minas
+3118601;4520;Metropolitana de Belo Horizonte
+3118601;4530;Metropolitana de Belo Horizonte
+3118601;4711;Metropolitana de Belo Horizonte
+3118601;0111;Metropolitana de Belo Horizonte
+3118601;0115;Metropolitana de Belo Horizonte
+3118700;4520;Sul/Sudoeste de Minas
+3118700;4530;Sul/Sudoeste de Minas
+3118700;4711;Sul/Sudoeste de Minas
+3118700;0111;Sul/Sudoeste de Minas
+3118700;0115;Sul/Sudoeste de Minas
+3118809;4520;Norte de Minas
+3118809;4530;Norte de Minas
+3118809;4711;Norte de Minas
+3118809;0111;Norte de Minas
+3118809;0115;Norte de Minas
+3118908;4520;Metropolitana de Belo Horizonte
+3118908;4530;Metropolitana de Belo Horizonte
+3118908;4711;Metropolitana de Belo Horizonte
+3118908;0111;Metropolitana de Belo Horizonte
+3118908;0115;Metropolitana de Belo Horizonte
+3119005;4520;Sul/Sudoeste de Minas
+3119005;4530;Sul/Sudoeste de Minas
+3119005;4711;Sul/Sudoeste de Minas
+3119005;0111;Sul/Sudoeste de Minas
+3119005;0115;Sul/Sudoeste de Minas
+3119104;4520;Central Mineira
+3119104;4530;Central Mineira
+3119104;4711;Central Mineira
+3119104;0111;Central Mineira
+3119104;0115;Central Mineira
+3119203;4520;Vale do Rio Doce
+3119203;4530;Vale do Rio Doce
+3119203;4711;Vale do Rio Doce
+3119203;0111;Vale do Rio Doce
+3119203;0115;Vale do Rio Doce
+3119302;4520;Triângulo Mineiro/Alto Paranaíba
+3119302;4530;Triângulo Mineiro/Alto Paranaíba
+3119302;4711;Triângulo Mineiro/Alto Paranaíba
+3119302;0111;Triângulo Mineiro/Alto Paranaíba
+3119302;0115;Triângulo Mineiro/Alto Paranaíba
+3119401;4520;Vale do Rio Doce
+3119401;4530;Vale do Rio Doce
+3119401;4711;Vale do Rio Doce
+3119401;0111;Vale do Rio Doce
+3119401;0115;Vale do Rio Doce
+3119500;4520;Jequitinhonha
+3119500;4530;Jequitinhonha
+3119500;4711;Jequitinhonha
+3119500;0111;Jequitinhonha
+3119500;0115;Jequitinhonha
+3119609;4520;Zona da Mata
+3119609;4530;Zona da Mata
+3119609;4711;Zona da Mata
+3119609;0111;Zona da Mata
+3119609;0115;Zona da Mata
+3119708;4520;Campo das Vertentes
+3119708;4530;Campo das Vertentes
+3119708;4711;Campo das Vertentes
+3119708;0111;Campo das Vertentes
+3119708;0115;Campo das Vertentes
+3119807;4520;Oeste de Minas
+3119807;4530;Oeste de Minas
+3119807;4711;Oeste de Minas
+3119807;0111;Oeste de Minas
+3119807;0115;Oeste de Minas
+3119906;4520;Sul/Sudoeste de Minas
+3119906;4530;Sul/Sudoeste de Minas
+3119906;4711;Sul/Sudoeste de Minas
+3119906;0111;Sul/Sudoeste de Minas
+3119906;0115;Sul/Sudoeste de Minas
+3119955;4520;Oeste de Minas
+3119955;4530;Oeste de Minas
+3119955;4711;Oeste de Minas
+3119955;0111;Oeste de Minas
+3119955;0115;Oeste de Minas
+3120003;4520;Vale do Rio Doce
+3120003;4530;Vale do Rio Doce
+3120003;4711;Vale do Rio Doce
+3120003;0111;Vale do Rio Doce
+3120003;0115;Vale do Rio Doce
+3120102;4520;Jequitinhonha
+3120102;4530;Jequitinhonha
+3120102;4711;Jequitinhonha
+3120102;0111;Jequitinhonha
+3120102;0115;Jequitinhonha
+3120151;4520;Vale do Mucuri
+3120151;4530;Vale do Mucuri
+3120151;4711;Vale do Mucuri
+3120151;0111;Vale do Mucuri
+3120151;0115;Vale do Mucuri
+3120201;4520;Oeste de Minas
+3120201;4530;Oeste de Minas
+3120201;4711;Oeste de Minas
+3120201;0111;Oeste de Minas
+3120201;0115;Oeste de Minas
+3120300;4520;Norte de Minas
+3120300;4530;Norte de Minas
+3120300;4711;Norte de Minas
+3120300;0111;Norte de Minas
+3120300;0115;Norte de Minas
+3120409;4520;Metropolitana de Belo Horizonte
+3120409;4530;Metropolitana de Belo Horizonte
+3120409;4711;Metropolitana de Belo Horizonte
+3120409;0111;Metropolitana de Belo Horizonte
+3120409;0115;Metropolitana de Belo Horizonte
+3120508;4520;Sul/Sudoeste de Minas
+3120508;4530;Sul/Sudoeste de Minas
+3120508;4711;Sul/Sudoeste de Minas
+3120508;0111;Sul/Sudoeste de Minas
+3120508;0115;Sul/Sudoeste de Minas
+3120607;4520;Metropolitana de Belo Horizonte
+3120607;4530;Metropolitana de Belo Horizonte
+3120607;4711;Metropolitana de Belo Horizonte
+3120607;0111;Metropolitana de Belo Horizonte
+3120607;0115;Metropolitana de Belo Horizonte
+3120706;4520;Triângulo Mineiro/Alto Paranaíba
+3120706;4530;Triângulo Mineiro/Alto Paranaíba
+3120706;4711;Triângulo Mineiro/Alto Paranaíba
+3120706;0111;Triângulo Mineiro/Alto Paranaíba
+3120706;0115;Triângulo Mineiro/Alto Paranaíba
+3120805;4520;Sul/Sudoeste de Minas
+3120805;4530;Sul/Sudoeste de Minas
+3120805;4711;Sul/Sudoeste de Minas
+3120805;0111;Sul/Sudoeste de Minas
+3120805;0115;Sul/Sudoeste de Minas
+3120839;4520;Vale do Rio Doce
+3120839;4530;Vale do Rio Doce
+3120839;4711;Vale do Rio Doce
+3120839;0111;Vale do Rio Doce
+3120839;0115;Vale do Rio Doce
+3120870;4520;Norte de Minas
+3120870;4530;Norte de Minas
+3120870;4711;Norte de Minas
+3120870;0111;Norte de Minas
+3120870;0115;Norte de Minas
+3120904;4520;Central Mineira
+3120904;4530;Central Mineira
+3120904;4711;Central Mineira
+3120904;0111;Central Mineira
+3120904;0115;Central Mineira
+3121001;4520;Jequitinhonha
+3121001;4530;Jequitinhonha
+3121001;4711;Jequitinhonha
+3121001;0111;Jequitinhonha
+3121001;0115;Jequitinhonha
+3121100;4520;Sul/Sudoeste de Minas
+3121100;4530;Sul/Sudoeste de Minas
+3121100;4711;Sul/Sudoeste de Minas
+3121100;0111;Sul/Sudoeste de Minas
+3121100;0115;Sul/Sudoeste de Minas
+3121209;4520;Sul/Sudoeste de Minas
+3121209;4530;Sul/Sudoeste de Minas
+3121209;4711;Sul/Sudoeste de Minas
+3121209;0111;Sul/Sudoeste de Minas
+3121209;0115;Sul/Sudoeste de Minas
+3121258;4520;Triângulo Mineiro/Alto Paranaíba
+3121258;4530;Triângulo Mineiro/Alto Paranaíba
+3121258;4711;Triângulo Mineiro/Alto Paranaíba
+3121258;0111;Triângulo Mineiro/Alto Paranaíba
+3121258;0115;Triângulo Mineiro/Alto Paranaíba
+3121308;4520;Zona da Mata
+3121308;4530;Zona da Mata
+3121308;4711;Zona da Mata
+3121308;0111;Zona da Mata
+3121308;0115;Zona da Mata
+3121407;4520;Metropolitana de Belo Horizonte
+3121407;4530;Metropolitana de Belo Horizonte
+3121407;4711;Metropolitana de Belo Horizonte
+3121407;0111;Metropolitana de Belo Horizonte
+3121407;0115;Metropolitana de Belo Horizonte
+3121506;4520;Campo das Vertentes
+3121506;4530;Campo das Vertentes
+3121506;4711;Campo das Vertentes
+3121506;0111;Campo das Vertentes
+3121506;0115;Campo das Vertentes
+3121605;4520;Jequitinhonha
+3121605;4530;Jequitinhonha
+3121605;4711;Jequitinhonha
+3121605;0111;Jequitinhonha
+3121605;0115;Jequitinhonha
+3121704;4520;Metropolitana de Belo Horizonte
+3121704;4530;Metropolitana de Belo Horizonte
+3121704;4711;Metropolitana de Belo Horizonte
+3121704;0111;Metropolitana de Belo Horizonte
+3121704;0115;Metropolitana de Belo Horizonte
+3121803;4520;Metropolitana de Belo Horizonte
+3121803;4530;Metropolitana de Belo Horizonte
+3121803;4711;Metropolitana de Belo Horizonte
+3121803;0111;Metropolitana de Belo Horizonte
+3121803;0115;Metropolitana de Belo Horizonte
+3121902;4520;Zona da Mata
+3121902;4530;Zona da Mata
+3121902;4711;Zona da Mata
+3121902;0111;Zona da Mata
+3121902;0115;Zona da Mata
+3122009;4520;Zona da Mata
+3122009;4530;Zona da Mata
+3122009;4711;Zona da Mata
+3122009;0111;Zona da Mata
+3122009;0115;Zona da Mata
+3122108;4520;Vale do Rio Doce
+3122108;4530;Vale do Rio Doce
+3122108;4711;Vale do Rio Doce
+3122108;0111;Vale do Rio Doce
+3122108;0115;Vale do Rio Doce
+3122207;4520;Vale do Rio Doce
+3122207;4530;Vale do Rio Doce
+3122207;4711;Vale do Rio Doce
+3122207;0111;Vale do Rio Doce
+3122207;0115;Vale do Rio Doce
+3122306;4520;Oeste de Minas
+3122306;4530;Oeste de Minas
+3122306;4711;Oeste de Minas
+3122306;0111;Oeste de Minas
+3122306;0115;Oeste de Minas
+3122355;4520;Norte de Minas
+3122355;4530;Norte de Minas
+3122355;4711;Norte de Minas
+3122355;0111;Norte de Minas
+3122355;0115;Norte de Minas
+3122405;4520;Sul/Sudoeste de Minas
+3122405;4530;Sul/Sudoeste de Minas
+3122405;4711;Sul/Sudoeste de Minas
+3122405;0111;Sul/Sudoeste de Minas
+3122405;0115;Sul/Sudoeste de Minas
+3122454;4520;Jequitinhonha
+3122454;4530;Jequitinhonha
+3122454;4711;Jequitinhonha
+3122454;0111;Jequitinhonha
+3122454;0115;Jequitinhonha
+3122470;4520;Noroeste de Minas
+3122470;4530;Noroeste de Minas
+3122470;4711;Noroeste de Minas
+3122470;0111;Noroeste de Minas
+3122470;0115;Noroeste de Minas
+3122504;4520;Vale do Rio Doce
+3122504;4530;Vale do Rio Doce
+3122504;4711;Vale do Rio Doce
+3122504;0111;Vale do Rio Doce
+3122504;0115;Vale do Rio Doce
+3122603;4520;Metropolitana de Belo Horizonte
+3122603;4530;Metropolitana de Belo Horizonte
+3122603;4711;Metropolitana de Belo Horizonte
+3122603;0111;Metropolitana de Belo Horizonte
+3122603;0115;Metropolitana de Belo Horizonte
+3122702;4520;Zona da Mata
+3122702;4530;Zona da Mata
+3122702;4711;Zona da Mata
+3122702;0111;Zona da Mata
+3122702;0115;Zona da Mata
+3122801;4520;Sul/Sudoeste de Minas
+3122801;4530;Sul/Sudoeste de Minas
+3122801;4711;Sul/Sudoeste de Minas
+3122801;0111;Sul/Sudoeste de Minas
+3122801;0115;Sul/Sudoeste de Minas
+3122900;4520;Zona da Mata
+3122900;4530;Zona da Mata
+3122900;4711;Zona da Mata
+3122900;0111;Zona da Mata
+3122900;0115;Zona da Mata
+3123007;4520;Campo das Vertentes
+3123007;4530;Campo das Vertentes
+3123007;4711;Campo das Vertentes
+3123007;0111;Campo das Vertentes
+3123007;0115;Campo das Vertentes
+3123106;4520;Vale do Rio Doce
+3123106;4530;Vale do Rio Doce
+3123106;4711;Vale do Rio Doce
+3123106;0111;Vale do Rio Doce
+3123106;0115;Vale do Rio Doce
+3123205;4520;Central Mineira
+3123205;4530;Central Mineira
+3123205;4711;Central Mineira
+3123205;0111;Central Mineira
+3123205;0115;Central Mineira
+3123304;4520;Zona da Mata
+3123304;4530;Zona da Mata
+3123304;4711;Zona da Mata
+3123304;0111;Zona da Mata
+3123304;0115;Zona da Mata
+3123403;4520;Oeste de Minas
+3123403;4530;Oeste de Minas
+3123403;4711;Oeste de Minas
+3123403;0111;Oeste de Minas
+3123403;0115;Oeste de Minas
+3123502;4520;Triângulo Mineiro/Alto Paranaíba
+3123502;4530;Triângulo Mineiro/Alto Paranaíba
+3123502;4711;Triângulo Mineiro/Alto Paranaíba
+3123502;0111;Triângulo Mineiro/Alto Paranaíba
+3123502;0115;Triângulo Mineiro/Alto Paranaíba
+3123528;4520;Zona da Mata
+3123528;4530;Zona da Mata
+3123528;4711;Zona da Mata
+3123528;0111;Zona da Mata
+3123528;0115;Zona da Mata
+3123601;4520;Sul/Sudoeste de Minas
+3123601;4530;Sul/Sudoeste de Minas
+3123601;4711;Sul/Sudoeste de Minas
+3123601;0111;Sul/Sudoeste de Minas
+3123601;0115;Sul/Sudoeste de Minas
+3123700;4520;Vale do Rio Doce
+3123700;4530;Vale do Rio Doce
+3123700;4711;Vale do Rio Doce
+3123700;0111;Vale do Rio Doce
+3123700;0115;Vale do Rio Doce
+3123809;4520;Norte de Minas
+3123809;4530;Norte de Minas
+3123809;4711;Norte de Minas
+3123809;0111;Norte de Minas
+3123809;0115;Norte de Minas
+3123858;4520;Vale do Rio Doce
+3123858;4530;Vale do Rio Doce
+3123858;4711;Vale do Rio Doce
+3123858;0111;Vale do Rio Doce
+3123858;0115;Vale do Rio Doce
+3123908;4520;Metropolitana de Belo Horizonte
+3123908;4530;Metropolitana de Belo Horizonte
+3123908;4711;Metropolitana de Belo Horizonte
+3123908;0111;Metropolitana de Belo Horizonte
+3123908;0115;Metropolitana de Belo Horizonte
+3124005;4520;Zona da Mata
+3124005;4530;Zona da Mata
+3124005;4711;Zona da Mata
+3124005;0111;Zona da Mata
+3124005;0115;Zona da Mata
+3124104;4520;Metropolitana de Belo Horizonte
+3124104;4530;Metropolitana de Belo Horizonte
+3124104;4711;Metropolitana de Belo Horizonte
+3124104;0111;Metropolitana de Belo Horizonte
+3124104;0115;Metropolitana de Belo Horizonte
+3124203;4520;Zona da Mata
+3124203;4530;Zona da Mata
+3124203;4711;Zona da Mata
+3124203;0111;Zona da Mata
+3124203;0115;Zona da Mata
+3124302;4520;Norte de Minas
+3124302;4530;Norte de Minas
+3124302;4711;Norte de Minas
+3124302;0111;Norte de Minas
+3124302;0115;Norte de Minas
+3124401;4520;Sul/Sudoeste de Minas
+3124401;4530;Sul/Sudoeste de Minas
+3124401;4711;Sul/Sudoeste de Minas
+3124401;0111;Sul/Sudoeste de Minas
+3124401;0115;Sul/Sudoeste de Minas
+3124500;4520;Sul/Sudoeste de Minas
+3124500;4530;Sul/Sudoeste de Minas
+3124500;4711;Sul/Sudoeste de Minas
+3124500;0111;Sul/Sudoeste de Minas
+3124500;0115;Sul/Sudoeste de Minas
+3124609;4520;Zona da Mata
+3124609;4530;Zona da Mata
+3124609;4711;Zona da Mata
+3124609;0111;Zona da Mata
+3124609;0115;Zona da Mata
+3124708;4520;Central Mineira
+3124708;4530;Central Mineira
+3124708;4711;Central Mineira
+3124708;0111;Central Mineira
+3124708;0115;Central Mineira
+3124807;4520;Triângulo Mineiro/Alto Paranaíba
+3124807;4530;Triângulo Mineiro/Alto Paranaíba
+3124807;4711;Triângulo Mineiro/Alto Paranaíba
+3124807;0111;Triângulo Mineiro/Alto Paranaíba
+3124807;0115;Triângulo Mineiro/Alto Paranaíba
+3124906;4520;Zona da Mata
+3124906;4530;Zona da Mata
+3124906;4711;Zona da Mata
+3124906;0111;Zona da Mata
+3124906;0115;Zona da Mata
+3125002;4520;Zona da Mata
+3125002;4530;Zona da Mata
+3125002;4711;Zona da Mata
+3125002;0111;Zona da Mata
+3125002;0115;Zona da Mata
+3125101;4520;Sul/Sudoeste de Minas
+3125101;4530;Sul/Sudoeste de Minas
+3125101;4711;Sul/Sudoeste de Minas
+3125101;0111;Sul/Sudoeste de Minas
+3125101;0115;Sul/Sudoeste de Minas
+3125200;4520;Sul/Sudoeste de Minas
+3125200;4530;Sul/Sudoeste de Minas
+3125200;4711;Sul/Sudoeste de Minas
+3125200;0111;Sul/Sudoeste de Minas
+3125200;0115;Sul/Sudoeste de Minas
+3125309;4520;Zona da Mata
+3125309;4530;Zona da Mata
+3125309;4711;Zona da Mata
+3125309;0111;Zona da Mata
+3125309;0115;Zona da Mata
+3125408;4520;Jequitinhonha
+3125408;4530;Jequitinhonha
+3125408;4711;Jequitinhonha
+3125408;0111;Jequitinhonha
+3125408;0115;Jequitinhonha
+3125507;4520;Jequitinhonha
+3125507;4530;Jequitinhonha
+3125507;4711;Jequitinhonha
+3125507;0111;Jequitinhonha
+3125507;0115;Jequitinhonha
+3125606;4520;Jequitinhonha
+3125606;4530;Jequitinhonha
+3125606;4711;Jequitinhonha
+3125606;0111;Jequitinhonha
+3125606;0115;Jequitinhonha
+3125705;4520;Central Mineira
+3125705;4530;Central Mineira
+3125705;4711;Central Mineira
+3125705;0111;Central Mineira
+3125705;0115;Central Mineira
+3125804;4520;Vale do Rio Doce
+3125804;4530;Vale do Rio Doce
+3125804;4711;Vale do Rio Doce
+3125804;0111;Vale do Rio Doce
+3125804;0115;Vale do Rio Doce
+3125903;4520;Metropolitana de Belo Horizonte
+3125903;4530;Metropolitana de Belo Horizonte
+3125903;4711;Metropolitana de Belo Horizonte
+3125903;0111;Metropolitana de Belo Horizonte
+3125903;0115;Metropolitana de Belo Horizonte
+3125952;4520;Zona da Mata
+3125952;4530;Zona da Mata
+3125952;4711;Zona da Mata
+3125952;0111;Zona da Mata
+3125952;0115;Zona da Mata
+3126000;4520;Metropolitana de Belo Horizonte
+3126000;4530;Metropolitana de Belo Horizonte
+3126000;4711;Metropolitana de Belo Horizonte
+3126000;0111;Metropolitana de Belo Horizonte
+3126000;0115;Metropolitana de Belo Horizonte
+3126109;4520;Oeste de Minas
+3126109;4530;Oeste de Minas
+3126109;4711;Oeste de Minas
+3126109;0111;Oeste de Minas
+3126109;0115;Oeste de Minas
+3126208;4520;Noroeste de Minas
+3126208;4530;Noroeste de Minas
+3126208;4711;Noroeste de Minas
+3126208;0111;Noroeste de Minas
+3126208;0115;Noroeste de Minas
+3126307;4520;Sul/Sudoeste de Minas
+3126307;4530;Sul/Sudoeste de Minas
+3126307;4711;Sul/Sudoeste de Minas
+3126307;0111;Sul/Sudoeste de Minas
+3126307;0115;Sul/Sudoeste de Minas
+3126406;4520;Metropolitana de Belo Horizonte
+3126406;4530;Metropolitana de Belo Horizonte
+3126406;4711;Metropolitana de Belo Horizonte
+3126406;0111;Metropolitana de Belo Horizonte
+3126406;0115;Metropolitana de Belo Horizonte
+3126505;4520;Jequitinhonha
+3126505;4530;Jequitinhonha
+3126505;4711;Jequitinhonha
+3126505;0111;Jequitinhonha
+3126505;0115;Jequitinhonha
+3126604;4520;Norte de Minas
+3126604;4530;Norte de Minas
+3126604;4711;Norte de Minas
+3126604;0111;Norte de Minas
+3126604;0115;Norte de Minas
+3126703;4520;Norte de Minas
+3126703;4530;Norte de Minas
+3126703;4711;Norte de Minas
+3126703;0111;Norte de Minas
+3126703;0115;Norte de Minas
+3126752;4520;Vale do Mucuri
+3126752;4530;Vale do Mucuri
+3126752;4711;Vale do Mucuri
+3126752;0111;Vale do Mucuri
+3126752;0115;Vale do Mucuri
+3126802;4520;Vale do Mucuri
+3126802;4530;Vale do Mucuri
+3126802;4711;Vale do Mucuri
+3126802;0111;Vale do Mucuri
+3126802;0115;Vale do Mucuri
+3126901;4520;Vale do Rio Doce
+3126901;4530;Vale do Rio Doce
+3126901;4711;Vale do Rio Doce
+3126901;0111;Vale do Rio Doce
+3126901;0115;Vale do Rio Doce
+3126950;4520;Vale do Rio Doce
+3126950;4530;Vale do Rio Doce
+3126950;4711;Vale do Rio Doce
+3126950;0111;Vale do Rio Doce
+3126950;0115;Vale do Rio Doce
+3127008;4520;Triângulo Mineiro/Alto Paranaíba
+3127008;4530;Triângulo Mineiro/Alto Paranaíba
+3127008;4711;Triângulo Mineiro/Alto Paranaíba
+3127008;0111;Triângulo Mineiro/Alto Paranaíba
+3127008;0115;Triângulo Mineiro/Alto Paranaíba
+3127057;4520;Vale do Mucuri
+3127057;4530;Vale do Mucuri
+3127057;4711;Vale do Mucuri
+3127057;0111;Vale do Mucuri
+3127057;0115;Vale do Mucuri
+3127073;4520;Norte de Minas
+3127073;4530;Norte de Minas
+3127073;4711;Norte de Minas
+3127073;0111;Norte de Minas
+3127073;0115;Norte de Minas
+3127107;4520;Triângulo Mineiro/Alto Paranaíba
+3127107;4530;Triângulo Mineiro/Alto Paranaíba
+3127107;4711;Triângulo Mineiro/Alto Paranaíba
+3127107;0111;Triângulo Mineiro/Alto Paranaíba
+3127107;0115;Triângulo Mineiro/Alto Paranaíba
+3127206;4520;Metropolitana de Belo Horizonte
+3127206;4530;Metropolitana de Belo Horizonte
+3127206;4711;Metropolitana de Belo Horizonte
+3127206;0111;Metropolitana de Belo Horizonte
+3127206;0115;Metropolitana de Belo Horizonte
+3127305;4520;Vale do Rio Doce
+3127305;4530;Vale do Rio Doce
+3127305;4711;Vale do Rio Doce
+3127305;0111;Vale do Rio Doce
+3127305;0115;Vale do Rio Doce
+3127339;4520;Norte de Minas
+3127339;4530;Norte de Minas
+3127339;4711;Norte de Minas
+3127339;0111;Norte de Minas
+3127339;0115;Norte de Minas
+3127354;4520;Norte de Minas
+3127354;4530;Norte de Minas
+3127354;4711;Norte de Minas
+3127354;0111;Norte de Minas
+3127354;0115;Norte de Minas
+3127370;4520;Vale do Rio Doce
+3127370;4530;Vale do Rio Doce
+3127370;4711;Vale do Rio Doce
+3127370;0111;Vale do Rio Doce
+3127370;0115;Vale do Rio Doce
+3127388;4520;Zona da Mata
+3127388;4530;Zona da Mata
+3127388;4711;Zona da Mata
+3127388;0111;Zona da Mata
+3127388;0115;Zona da Mata
+3127404;4520;Sul/Sudoeste de Minas
+3127404;4530;Sul/Sudoeste de Minas
+3127404;4711;Sul/Sudoeste de Minas
+3127404;0111;Sul/Sudoeste de Minas
+3127404;0115;Sul/Sudoeste de Minas
+3127503;4520;Vale do Rio Doce
+3127503;4530;Vale do Rio Doce
+3127503;4711;Vale do Rio Doce
+3127503;0111;Vale do Rio Doce
+3127503;0115;Vale do Rio Doce
+3127602;4520;Jequitinhonha
+3127602;4530;Jequitinhonha
+3127602;4711;Jequitinhonha
+3127602;0111;Jequitinhonha
+3127602;0115;Jequitinhonha
+3127701;4520;Vale do Rio Doce
+3127701;4530;Vale do Rio Doce
+3127701;4711;Vale do Rio Doce
+3127701;0111;Vale do Rio Doce
+3127701;0115;Vale do Rio Doce
+3127800;4520;Norte de Minas
+3127800;4530;Norte de Minas
+3127800;4711;Norte de Minas
+3127800;0111;Norte de Minas
+3127800;0115;Norte de Minas
+3127909;4520;Triângulo Mineiro/Alto Paranaíba
+3127909;4530;Triângulo Mineiro/Alto Paranaíba
+3127909;4711;Triângulo Mineiro/Alto Paranaíba
+3127909;0111;Triângulo Mineiro/Alto Paranaíba
+3127909;0115;Triângulo Mineiro/Alto Paranaíba
+3128006;4520;Vale do Rio Doce
+3128006;4530;Vale do Rio Doce
+3128006;4711;Vale do Rio Doce
+3128006;0111;Vale do Rio Doce
+3128006;0115;Vale do Rio Doce
+3128105;4520;Sul/Sudoeste de Minas
+3128105;4530;Sul/Sudoeste de Minas
+3128105;4711;Sul/Sudoeste de Minas
+3128105;0111;Sul/Sudoeste de Minas
+3128105;0115;Sul/Sudoeste de Minas
+3128204;4520;Zona da Mata
+3128204;4530;Zona da Mata
+3128204;4711;Zona da Mata
+3128204;0111;Zona da Mata
+3128204;0115;Zona da Mata
+3128253;4520;Norte de Minas
+3128253;4530;Norte de Minas
+3128253;4711;Norte de Minas
+3128253;0111;Norte de Minas
+3128253;0115;Norte de Minas
+3128303;4520;Sul/Sudoeste de Minas
+3128303;4530;Sul/Sudoeste de Minas
+3128303;4711;Sul/Sudoeste de Minas
+3128303;0111;Sul/Sudoeste de Minas
+3128303;0115;Sul/Sudoeste de Minas
+3128402;4520;Zona da Mata
+3128402;4530;Zona da Mata
+3128402;4711;Zona da Mata
+3128402;0111;Zona da Mata
+3128402;0115;Zona da Mata
+3128501;4520;Zona da Mata
+3128501;4530;Zona da Mata
+3128501;4711;Zona da Mata
+3128501;0111;Zona da Mata
+3128501;0115;Zona da Mata
+3128600;4520;Noroeste de Minas
+3128600;4530;Noroeste de Minas
+3128600;4711;Noroeste de Minas
+3128600;0111;Noroeste de Minas
+3128600;0115;Noroeste de Minas
+3128709;4520;Sul/Sudoeste de Minas
+3128709;4530;Sul/Sudoeste de Minas
+3128709;4711;Sul/Sudoeste de Minas
+3128709;0111;Sul/Sudoeste de Minas
+3128709;0115;Sul/Sudoeste de Minas
+3128808;4520;Zona da Mata
+3128808;4530;Zona da Mata
+3128808;4711;Zona da Mata
+3128808;0111;Zona da Mata
+3128808;0115;Zona da Mata
+3128907;4520;Triângulo Mineiro/Alto Paranaíba
+3128907;4530;Triângulo Mineiro/Alto Paranaíba
+3128907;4711;Triângulo Mineiro/Alto Paranaíba
+3128907;0111;Triângulo Mineiro/Alto Paranaíba
+3128907;0115;Triângulo Mineiro/Alto Paranaíba
+3129004;4520;Zona da Mata
+3129004;4530;Zona da Mata
+3129004;4711;Zona da Mata
+3129004;0111;Zona da Mata
+3129004;0115;Zona da Mata
+3129103;4520;Triângulo Mineiro/Alto Paranaíba
+3129103;4530;Triângulo Mineiro/Alto Paranaíba
+3129103;4711;Triângulo Mineiro/Alto Paranaíba
+3129103;0111;Triângulo Mineiro/Alto Paranaíba
+3129103;0115;Triângulo Mineiro/Alto Paranaíba
+3129202;4520;Sul/Sudoeste de Minas
+3129202;4530;Sul/Sudoeste de Minas
+3129202;4711;Sul/Sudoeste de Minas
+3129202;0111;Sul/Sudoeste de Minas
+3129202;0115;Sul/Sudoeste de Minas
+3129301;4520;Vale do Rio Doce
+3129301;4530;Vale do Rio Doce
+3129301;4711;Vale do Rio Doce
+3129301;0111;Vale do Rio Doce
+3129301;0115;Vale do Rio Doce
+3129400;4520;Campo das Vertentes
+3129400;4530;Campo das Vertentes
+3129400;4711;Campo das Vertentes
+3129400;0111;Campo das Vertentes
+3129400;0115;Campo das Vertentes
+3129509;4520;Triângulo Mineiro/Alto Paranaíba
+3129509;4530;Triângulo Mineiro/Alto Paranaíba
+3129509;4711;Triângulo Mineiro/Alto Paranaíba
+3129509;0111;Triângulo Mineiro/Alto Paranaíba
+3129509;0115;Triângulo Mineiro/Alto Paranaíba
+3129608;4520;Norte de Minas
+3129608;4530;Norte de Minas
+3129608;4711;Norte de Minas
+3129608;0111;Norte de Minas
+3129608;0115;Norte de Minas
+3129657;4520;Norte de Minas
+3129657;4530;Norte de Minas
+3129657;4711;Norte de Minas
+3129657;0111;Norte de Minas
+3129657;0115;Norte de Minas
+3129707;4520;Sul/Sudoeste de Minas
+3129707;4530;Sul/Sudoeste de Minas
+3129707;4711;Sul/Sudoeste de Minas
+3129707;0111;Sul/Sudoeste de Minas
+3129707;0115;Sul/Sudoeste de Minas
+3129806;4520;Metropolitana de Belo Horizonte
+3129806;4530;Metropolitana de Belo Horizonte
+3129806;4711;Metropolitana de Belo Horizonte
+3129806;0111;Metropolitana de Belo Horizonte
+3129806;0115;Metropolitana de Belo Horizonte
+3129905;4520;Sul/Sudoeste de Minas
+3129905;4530;Sul/Sudoeste de Minas
+3129905;4711;Sul/Sudoeste de Minas
+3129905;0111;Sul/Sudoeste de Minas
+3129905;0115;Sul/Sudoeste de Minas
+3130002;4520;Oeste de Minas
+3130002;4530;Oeste de Minas
+3130002;4711;Oeste de Minas
+3130002;0111;Oeste de Minas
+3130002;0115;Oeste de Minas
+3130051;4520;Norte de Minas
+3130051;4530;Norte de Minas
+3130051;4711;Norte de Minas
+3130051;0111;Norte de Minas
+3130051;0115;Norte de Minas
+3130101;4520;Metropolitana de Belo Horizonte
+3130101;4530;Metropolitana de Belo Horizonte
+3130101;4711;Metropolitana de Belo Horizonte
+3130101;0111;Metropolitana de Belo Horizonte
+3130101;0115;Metropolitana de Belo Horizonte
+3130200;4520;Oeste de Minas
+3130200;4530;Oeste de Minas
+3130200;4711;Oeste de Minas
+3130200;0111;Oeste de Minas
+3130200;0115;Oeste de Minas
+3130309;4520;Oeste de Minas
+3130309;4530;Oeste de Minas
+3130309;4711;Oeste de Minas
+3130309;0111;Oeste de Minas
+3130309;0115;Oeste de Minas
+3130408;4520;Campo das Vertentes
+3130408;4530;Campo das Vertentes
+3130408;4711;Campo das Vertentes
+3130408;0111;Campo das Vertentes
+3130408;0115;Campo das Vertentes
+3130507;4520;Sul/Sudoeste de Minas
+3130507;4530;Sul/Sudoeste de Minas
+3130507;4711;Sul/Sudoeste de Minas
+3130507;0111;Sul/Sudoeste de Minas
+3130507;0115;Sul/Sudoeste de Minas
+3130556;4520;Vale do Rio Doce
+3130556;4530;Vale do Rio Doce
+3130556;4711;Vale do Rio Doce
+3130556;0111;Vale do Rio Doce
+3130556;0115;Vale do Rio Doce
+3130606;4520;Sul/Sudoeste de Minas
+3130606;4530;Sul/Sudoeste de Minas
+3130606;4711;Sul/Sudoeste de Minas
+3130606;0111;Sul/Sudoeste de Minas
+3130606;0115;Sul/Sudoeste de Minas
+3130655;4520;Norte de Minas
+3130655;4530;Norte de Minas
+3130655;4711;Norte de Minas
+3130655;0111;Norte de Minas
+3130655;0115;Norte de Minas
+3130705;4520;Triângulo Mineiro/Alto Paranaíba
+3130705;4530;Triângulo Mineiro/Alto Paranaíba
+3130705;4711;Triângulo Mineiro/Alto Paranaíba
+3130705;0111;Triângulo Mineiro/Alto Paranaíba
+3130705;0115;Triângulo Mineiro/Alto Paranaíba
+3130804;4520;Campo das Vertentes
+3130804;4530;Campo das Vertentes
+3130804;4711;Campo das Vertentes
+3130804;0111;Campo das Vertentes
+3130804;0115;Campo das Vertentes
+3130903;4520;Vale do Rio Doce
+3130903;4530;Vale do Rio Doce
+3130903;4711;Vale do Rio Doce
+3130903;0111;Vale do Rio Doce
+3130903;0115;Vale do Rio Doce
+3131000;4520;Metropolitana de Belo Horizonte
+3131000;4530;Metropolitana de Belo Horizonte
+3131000;4711;Metropolitana de Belo Horizonte
+3131000;0111;Metropolitana de Belo Horizonte
+3131000;0115;Metropolitana de Belo Horizonte
+3131109;4520;Central Mineira
+3131109;4530;Central Mineira
+3131109;4711;Central Mineira
+3131109;0111;Central Mineira
+3131109;0115;Central Mineira
+3131158;4520;Vale do Rio Doce
+3131158;4530;Vale do Rio Doce
+3131158;4711;Vale do Rio Doce
+3131158;0111;Vale do Rio Doce
+3131158;0115;Vale do Rio Doce
+3131208;4520;Vale do Rio Doce
+3131208;4530;Vale do Rio Doce
+3131208;4711;Vale do Rio Doce
+3131208;0111;Vale do Rio Doce
+3131208;0115;Vale do Rio Doce
+3131307;4520;Vale do Rio Doce
+3131307;4530;Vale do Rio Doce
+3131307;4711;Vale do Rio Doce
+3131307;0111;Vale do Rio Doce
+3131307;0115;Vale do Rio Doce
+3131406;4520;Triângulo Mineiro/Alto Paranaíba
+3131406;4530;Triângulo Mineiro/Alto Paranaíba
+3131406;4711;Triângulo Mineiro/Alto Paranaíba
+3131406;0111;Triângulo Mineiro/Alto Paranaíba
+3131406;0115;Triângulo Mineiro/Alto Paranaíba
+3131505;4520;Sul/Sudoeste de Minas
+3131505;4530;Sul/Sudoeste de Minas
+3131505;4711;Sul/Sudoeste de Minas
+3131505;0111;Sul/Sudoeste de Minas
+3131505;0115;Sul/Sudoeste de Minas
+3131604;4520;Triângulo Mineiro/Alto Paranaíba
+3131604;4530;Triângulo Mineiro/Alto Paranaíba
+3131604;4711;Triângulo Mineiro/Alto Paranaíba
+3131604;0111;Triângulo Mineiro/Alto Paranaíba
+3131604;0115;Triângulo Mineiro/Alto Paranaíba
+3131703;4520;Metropolitana de Belo Horizonte
+3131703;4530;Metropolitana de Belo Horizonte
+3131703;4711;Metropolitana de Belo Horizonte
+3131703;0111;Metropolitana de Belo Horizonte
+3131703;0115;Metropolitana de Belo Horizonte
+3131802;4520;Vale do Rio Doce
+3131802;4530;Vale do Rio Doce
+3131802;4711;Vale do Rio Doce
+3131802;0111;Vale do Rio Doce
+3131802;0115;Vale do Rio Doce
+3131901;4520;Metropolitana de Belo Horizonte
+3131901;4530;Metropolitana de Belo Horizonte
+3131901;4711;Metropolitana de Belo Horizonte
+3131901;0111;Metropolitana de Belo Horizonte
+3131901;0115;Metropolitana de Belo Horizonte
+3132008;4520;Norte de Minas
+3132008;4530;Norte de Minas
+3132008;4711;Norte de Minas
+3132008;0111;Norte de Minas
+3132008;0115;Norte de Minas
+3132107;4520;Norte de Minas
+3132107;4530;Norte de Minas
+3132107;4711;Norte de Minas
+3132107;0111;Norte de Minas
+3132107;0115;Norte de Minas
+3132206;4520;Metropolitana de Belo Horizonte
+3132206;4530;Metropolitana de Belo Horizonte
+3132206;4711;Metropolitana de Belo Horizonte
+3132206;0111;Metropolitana de Belo Horizonte
+3132206;0115;Metropolitana de Belo Horizonte
+3132305;4520;Vale do Mucuri
+3132305;4530;Vale do Mucuri
+3132305;4711;Vale do Mucuri
+3132305;0111;Vale do Mucuri
+3132305;0115;Vale do Mucuri
+3132404;4520;Sul/Sudoeste de Minas
+3132404;4530;Sul/Sudoeste de Minas
+3132404;4711;Sul/Sudoeste de Minas
+3132404;0111;Sul/Sudoeste de Minas
+3132404;0115;Sul/Sudoeste de Minas
+3132503;4520;Jequitinhonha
+3132503;4530;Jequitinhonha
+3132503;4711;Jequitinhonha
+3132503;0111;Jequitinhonha
+3132503;0115;Jequitinhonha
+3132602;4520;Zona da Mata
+3132602;4530;Zona da Mata
+3132602;4711;Zona da Mata
+3132602;0111;Zona da Mata
+3132602;0115;Zona da Mata
+3132701;4520;Vale do Rio Doce
+3132701;4530;Vale do Rio Doce
+3132701;4711;Vale do Rio Doce
+3132701;0111;Vale do Rio Doce
+3132701;0115;Vale do Rio Doce
+3132800;4520;Metropolitana de Belo Horizonte
+3132800;4530;Metropolitana de Belo Horizonte
+3132800;4711;Metropolitana de Belo Horizonte
+3132800;0111;Metropolitana de Belo Horizonte
+3132800;0115;Metropolitana de Belo Horizonte
+3132909;4520;Sul/Sudoeste de Minas
+3132909;4530;Sul/Sudoeste de Minas
+3132909;4711;Sul/Sudoeste de Minas
+3132909;0111;Sul/Sudoeste de Minas
+3132909;0115;Sul/Sudoeste de Minas
+3133006;4520;Sul/Sudoeste de Minas
+3133006;4530;Sul/Sudoeste de Minas
+3133006;4711;Sul/Sudoeste de Minas
+3133006;0111;Sul/Sudoeste de Minas
+3133006;0115;Sul/Sudoeste de Minas
+3133105;4520;Sul/Sudoeste de Minas
+3133105;4530;Sul/Sudoeste de Minas
+3133105;4711;Sul/Sudoeste de Minas
+3133105;0111;Sul/Sudoeste de Minas
+3133105;0115;Sul/Sudoeste de Minas
+3133204;4520;Vale do Rio Doce
+3133204;4530;Vale do Rio Doce
+3133204;4711;Vale do Rio Doce
+3133204;0111;Vale do Rio Doce
+3133204;0115;Vale do Rio Doce
+3133303;4520;Jequitinhonha
+3133303;4530;Jequitinhonha
+3133303;4711;Jequitinhonha
+3133303;0111;Jequitinhonha
+3133303;0115;Jequitinhonha
+3133402;4520;Triângulo Mineiro/Alto Paranaíba
+3133402;4530;Triângulo Mineiro/Alto Paranaíba
+3133402;4711;Triângulo Mineiro/Alto Paranaíba
+3133402;0111;Triângulo Mineiro/Alto Paranaíba
+3133402;0115;Triângulo Mineiro/Alto Paranaíba
+3133501;4520;Oeste de Minas
+3133501;4530;Oeste de Minas
+3133501;4711;Oeste de Minas
+3133501;0111;Oeste de Minas
+3133501;0115;Oeste de Minas
+3133600;4520;Sul/Sudoeste de Minas
+3133600;4530;Sul/Sudoeste de Minas
+3133600;4711;Sul/Sudoeste de Minas
+3133600;0111;Sul/Sudoeste de Minas
+3133600;0115;Sul/Sudoeste de Minas
+3133709;4520;Metropolitana de Belo Horizonte
+3133709;4530;Metropolitana de Belo Horizonte
+3133709;4711;Metropolitana de Belo Horizonte
+3133709;0111;Metropolitana de Belo Horizonte
+3133709;0115;Metropolitana de Belo Horizonte
+3133758;4520;Sul/Sudoeste de Minas
+3133758;4530;Sul/Sudoeste de Minas
+3133758;4711;Sul/Sudoeste de Minas
+3133758;0111;Sul/Sudoeste de Minas
+3133758;0115;Sul/Sudoeste de Minas
+3133808;4520;Oeste de Minas
+3133808;4530;Oeste de Minas
+3133808;4711;Oeste de Minas
+3133808;0111;Oeste de Minas
+3133808;0115;Oeste de Minas
+3133907;4520;Metropolitana de Belo Horizonte
+3133907;4530;Metropolitana de Belo Horizonte
+3133907;4711;Metropolitana de Belo Horizonte
+3133907;0111;Metropolitana de Belo Horizonte
+3133907;0115;Metropolitana de Belo Horizonte
+3134004;4520;Jequitinhonha
+3134004;4530;Jequitinhonha
+3134004;4711;Jequitinhonha
+3134004;0111;Jequitinhonha
+3134004;0115;Jequitinhonha
+3134103;4520;Vale do Rio Doce
+3134103;4530;Vale do Rio Doce
+3134103;4711;Vale do Rio Doce
+3134103;0111;Vale do Rio Doce
+3134103;0115;Vale do Rio Doce
+3134202;4520;Triângulo Mineiro/Alto Paranaíba
+3134202;4530;Triângulo Mineiro/Alto Paranaíba
+3134202;4711;Triângulo Mineiro/Alto Paranaíba
+3134202;0111;Triângulo Mineiro/Alto Paranaíba
+3134202;0115;Triângulo Mineiro/Alto Paranaíba
+3134301;4520;Campo das Vertentes
+3134301;4530;Campo das Vertentes
+3134301;4711;Campo das Vertentes
+3134301;0111;Campo das Vertentes
+3134301;0115;Campo das Vertentes
+3134400;4520;Triângulo Mineiro/Alto Paranaíba
+3134400;4530;Triângulo Mineiro/Alto Paranaíba
+3134400;4711;Triângulo Mineiro/Alto Paranaíba
+3134400;0111;Triângulo Mineiro/Alto Paranaíba
+3134400;0115;Triângulo Mineiro/Alto Paranaíba
+3134509;4520;Campo das Vertentes
+3134509;4530;Campo das Vertentes
+3134509;4711;Campo das Vertentes
+3134509;0111;Campo das Vertentes
+3134509;0115;Campo das Vertentes
+3134608;4520;Metropolitana de Belo Horizonte
+3134608;4530;Metropolitana de Belo Horizonte
+3134608;4711;Metropolitana de Belo Horizonte
+3134608;0111;Metropolitana de Belo Horizonte
+3134608;0115;Metropolitana de Belo Horizonte
+3134707;4520;Jequitinhonha
+3134707;4530;Jequitinhonha
+3134707;4711;Jequitinhonha
+3134707;0111;Jequitinhonha
+3134707;0115;Jequitinhonha
+3134806;4520;Sul/Sudoeste de Minas
+3134806;4530;Sul/Sudoeste de Minas
+3134806;4711;Sul/Sudoeste de Minas
+3134806;0111;Sul/Sudoeste de Minas
+3134806;0115;Sul/Sudoeste de Minas
+3134905;4520;Sul/Sudoeste de Minas
+3134905;4530;Sul/Sudoeste de Minas
+3134905;4711;Sul/Sudoeste de Minas
+3134905;0111;Sul/Sudoeste de Minas
+3134905;0115;Sul/Sudoeste de Minas
+3135001;4520;Vale do Rio Doce
+3135001;4530;Vale do Rio Doce
+3135001;4711;Vale do Rio Doce
+3135001;0111;Vale do Rio Doce
+3135001;0115;Vale do Rio Doce
+3135050;4520;Norte de Minas
+3135050;4530;Norte de Minas
+3135050;4711;Norte de Minas
+3135050;0111;Norte de Minas
+3135050;0115;Norte de Minas
+3135076;4520;Vale do Rio Doce
+3135076;4530;Vale do Rio Doce
+3135076;4711;Vale do Rio Doce
+3135076;0111;Vale do Rio Doce
+3135076;0115;Vale do Rio Doce
+3135100;4520;Norte de Minas
+3135100;4530;Norte de Minas
+3135100;4711;Norte de Minas
+3135100;0111;Norte de Minas
+3135100;0115;Norte de Minas
+3135209;4520;Norte de Minas
+3135209;4530;Norte de Minas
+3135209;4711;Norte de Minas
+3135209;0111;Norte de Minas
+3135209;0115;Norte de Minas
+3135308;4520;Central Mineira
+3135308;4530;Central Mineira
+3135308;4711;Central Mineira
+3135308;0111;Central Mineira
+3135308;0115;Central Mineira
+3135357;4520;Norte de Minas
+3135357;4530;Norte de Minas
+3135357;4711;Norte de Minas
+3135357;0111;Norte de Minas
+3135357;0115;Norte de Minas
+3135407;4520;Metropolitana de Belo Horizonte
+3135407;4530;Metropolitana de Belo Horizonte
+3135407;4711;Metropolitana de Belo Horizonte
+3135407;0111;Metropolitana de Belo Horizonte
+3135407;0115;Metropolitana de Belo Horizonte
+3135456;4520;Jequitinhonha
+3135456;4530;Jequitinhonha
+3135456;4711;Jequitinhonha
+3135456;0111;Jequitinhonha
+3135456;0115;Jequitinhonha
+3135506;4520;Zona da Mata
+3135506;4530;Zona da Mata
+3135506;4711;Zona da Mata
+3135506;0111;Zona da Mata
+3135506;0115;Zona da Mata
+3135605;4520;Norte de Minas
+3135605;4530;Norte de Minas
+3135605;4711;Norte de Minas
+3135605;0111;Norte de Minas
+3135605;0115;Norte de Minas
+3135704;4520;Metropolitana de Belo Horizonte
+3135704;4530;Metropolitana de Belo Horizonte
+3135704;4711;Metropolitana de Belo Horizonte
+3135704;0111;Metropolitana de Belo Horizonte
+3135704;0115;Metropolitana de Belo Horizonte
+3135803;4520;Jequitinhonha
+3135803;4530;Jequitinhonha
+3135803;4711;Jequitinhonha
+3135803;0111;Jequitinhonha
+3135803;0115;Jequitinhonha
+3135902;4520;Sul/Sudoeste de Minas
+3135902;4530;Sul/Sudoeste de Minas
+3135902;4711;Sul/Sudoeste de Minas
+3135902;0111;Sul/Sudoeste de Minas
+3135902;0115;Sul/Sudoeste de Minas
+3136009;4520;Jequitinhonha
+3136009;4530;Jequitinhonha
+3136009;4711;Jequitinhonha
+3136009;0111;Jequitinhonha
+3136009;0115;Jequitinhonha
+3136108;4520;Vale do Rio Doce
+3136108;4530;Vale do Rio Doce
+3136108;4711;Vale do Rio Doce
+3136108;0111;Vale do Rio Doce
+3136108;0115;Vale do Rio Doce
+3136207;4520;Metropolitana de Belo Horizonte
+3136207;4530;Metropolitana de Belo Horizonte
+3136207;4711;Metropolitana de Belo Horizonte
+3136207;0111;Metropolitana de Belo Horizonte
+3136207;0115;Metropolitana de Belo Horizonte
+3136306;4520;Noroeste de Minas
+3136306;4530;Noroeste de Minas
+3136306;4711;Noroeste de Minas
+3136306;0111;Noroeste de Minas
+3136306;0115;Noroeste de Minas
+3136405;4520;Central Mineira
+3136405;4530;Central Mineira
+3136405;4711;Central Mineira
+3136405;0111;Central Mineira
+3136405;0115;Central Mineira
+3136504;4520;Jequitinhonha
+3136504;4530;Jequitinhonha
+3136504;4711;Jequitinhonha
+3136504;0111;Jequitinhonha
+3136504;0115;Jequitinhonha
+3136520;4520;Jequitinhonha
+3136520;4530;Jequitinhonha
+3136520;4711;Jequitinhonha
+3136520;0111;Jequitinhonha
+3136520;0115;Jequitinhonha
+3136553;4520;Vale do Rio Doce
+3136553;4530;Vale do Rio Doce
+3136553;4711;Vale do Rio Doce
+3136553;0111;Vale do Rio Doce
+3136553;0115;Vale do Rio Doce
+3136579;4520;Norte de Minas
+3136579;4530;Norte de Minas
+3136579;4711;Norte de Minas
+3136579;0111;Norte de Minas
+3136579;0115;Norte de Minas
+3136603;4520;Metropolitana de Belo Horizonte
+3136603;4530;Metropolitana de Belo Horizonte
+3136603;4711;Metropolitana de Belo Horizonte
+3136603;0111;Metropolitana de Belo Horizonte
+3136603;0115;Metropolitana de Belo Horizonte
+3136652;4520;Metropolitana de Belo Horizonte
+3136652;4530;Metropolitana de Belo Horizonte
+3136652;4711;Metropolitana de Belo Horizonte
+3136652;0111;Metropolitana de Belo Horizonte
+3136652;0115;Metropolitana de Belo Horizonte
+3136702;4520;Zona da Mata
+3136702;4530;Zona da Mata
+3136702;4711;Zona da Mata
+3136702;0111;Zona da Mata
+3136702;0115;Zona da Mata
+3136801;4520;Norte de Minas
+3136801;4530;Norte de Minas
+3136801;4711;Norte de Minas
+3136801;0111;Norte de Minas
+3136801;0115;Norte de Minas
+3136900;4520;Sul/Sudoeste de Minas
+3136900;4530;Sul/Sudoeste de Minas
+3136900;4711;Sul/Sudoeste de Minas
+3136900;0111;Sul/Sudoeste de Minas
+3136900;0115;Sul/Sudoeste de Minas
+3136959;4520;Norte de Minas
+3136959;4530;Norte de Minas
+3136959;4711;Norte de Minas
+3136959;0111;Norte de Minas
+3136959;0115;Norte de Minas
+3137007;4520;Vale do Mucuri
+3137007;4530;Vale do Mucuri
+3137007;4711;Vale do Mucuri
+3137007;0111;Vale do Mucuri
+3137007;0115;Vale do Mucuri
+3137106;4520;Noroeste de Minas
+3137106;4530;Noroeste de Minas
+3137106;4711;Noroeste de Minas
+3137106;0111;Noroeste de Minas
+3137106;0115;Noroeste de Minas
+3137205;4520;Central Mineira
+3137205;4530;Central Mineira
+3137205;4711;Central Mineira
+3137205;0111;Central Mineira
+3137205;0115;Central Mineira
+3137304;4520;Norte de Minas
+3137304;4530;Norte de Minas
+3137304;4711;Norte de Minas
+3137304;0111;Norte de Minas
+3137304;0115;Norte de Minas
+3137403;4520;Campo das Vertentes
+3137403;4530;Campo das Vertentes
+3137403;4711;Campo das Vertentes
+3137403;0111;Campo das Vertentes
+3137403;0115;Campo das Vertentes
+3137502;4520;Triângulo Mineiro/Alto Paranaíba
+3137502;4530;Triângulo Mineiro/Alto Paranaíba
+3137502;4711;Triângulo Mineiro/Alto Paranaíba
+3137502;0111;Triângulo Mineiro/Alto Paranaíba
+3137502;0115;Triângulo Mineiro/Alto Paranaíba
+3137536;4520;Noroeste de Minas
+3137536;4530;Noroeste de Minas
+3137536;4711;Noroeste de Minas
+3137536;0111;Noroeste de Minas
+3137536;0115;Noroeste de Minas
+3137601;4520;Metropolitana de Belo Horizonte
+3137601;4530;Metropolitana de Belo Horizonte
+3137601;4711;Metropolitana de Belo Horizonte
+3137601;0111;Metropolitana de Belo Horizonte
+3137601;0115;Metropolitana de Belo Horizonte
+3137700;4520;Zona da Mata
+3137700;4530;Zona da Mata
+3137700;4711;Zona da Mata
+3137700;0111;Zona da Mata
+3137700;0115;Zona da Mata
+3137809;4520;Sul/Sudoeste de Minas
+3137809;4530;Sul/Sudoeste de Minas
+3137809;4711;Sul/Sudoeste de Minas
+3137809;0111;Sul/Sudoeste de Minas
+3137809;0115;Sul/Sudoeste de Minas
+3137908;4520;Zona da Mata
+3137908;4530;Zona da Mata
+3137908;4711;Zona da Mata
+3137908;0111;Zona da Mata
+3137908;0115;Zona da Mata
+3138005;4520;Zona da Mata
+3138005;4530;Zona da Mata
+3138005;4711;Zona da Mata
+3138005;0111;Zona da Mata
+3138005;0115;Zona da Mata
+3138104;4520;Norte de Minas
+3138104;4530;Norte de Minas
+3138104;4711;Norte de Minas
+3138104;0111;Norte de Minas
+3138104;0115;Norte de Minas
+3138203;4520;Campo das Vertentes
+3138203;4530;Campo das Vertentes
+3138203;4711;Campo das Vertentes
+3138203;0111;Campo das Vertentes
+3138203;0115;Campo das Vertentes
+3138302;4520;Central Mineira
+3138302;4530;Central Mineira
+3138302;4711;Central Mineira
+3138302;0111;Central Mineira
+3138302;0115;Central Mineira
+3138351;4520;Jequitinhonha
+3138351;4530;Jequitinhonha
+3138351;4711;Jequitinhonha
+3138351;0111;Jequitinhonha
+3138351;0115;Jequitinhonha
+3138401;4520;Zona da Mata
+3138401;4530;Zona da Mata
+3138401;4711;Zona da Mata
+3138401;0111;Zona da Mata
+3138401;0115;Zona da Mata
+3138500;4520;Sul/Sudoeste de Minas
+3138500;4530;Sul/Sudoeste de Minas
+3138500;4711;Sul/Sudoeste de Minas
+3138500;0111;Sul/Sudoeste de Minas
+3138500;0115;Sul/Sudoeste de Minas
+3138609;4520;Zona da Mata
+3138609;4530;Zona da Mata
+3138609;4711;Zona da Mata
+3138609;0111;Zona da Mata
+3138609;0115;Zona da Mata
+3138625;4520;Triângulo Mineiro/Alto Paranaíba
+3138625;4530;Triângulo Mineiro/Alto Paranaíba
+3138625;4711;Triângulo Mineiro/Alto Paranaíba
+3138625;0111;Triângulo Mineiro/Alto Paranaíba
+3138625;0115;Triângulo Mineiro/Alto Paranaíba
+3138658;4520;Norte de Minas
+3138658;4530;Norte de Minas
+3138658;4711;Norte de Minas
+3138658;0111;Norte de Minas
+3138658;0115;Norte de Minas
+3138674;4520;Zona da Mata
+3138674;4530;Zona da Mata
+3138674;4711;Zona da Mata
+3138674;0111;Zona da Mata
+3138674;0115;Zona da Mata
+3138682;4520;Norte de Minas
+3138682;4530;Norte de Minas
+3138682;4711;Norte de Minas
+3138682;0111;Norte de Minas
+3138682;0115;Norte de Minas
+3138708;4520;Campo das Vertentes
+3138708;4530;Campo das Vertentes
+3138708;4711;Campo das Vertentes
+3138708;0111;Campo das Vertentes
+3138708;0115;Campo das Vertentes
+3138807;4520;Central Mineira
+3138807;4530;Central Mineira
+3138807;4711;Central Mineira
+3138807;0111;Central Mineira
+3138807;0115;Central Mineira
+3138906;4520;Vale do Mucuri
+3138906;4530;Vale do Mucuri
+3138906;4711;Vale do Mucuri
+3138906;0111;Vale do Mucuri
+3138906;0115;Vale do Mucuri
+3139003;4520;Sul/Sudoeste de Minas
+3139003;4530;Sul/Sudoeste de Minas
+3139003;4711;Sul/Sudoeste de Minas
+3139003;0111;Sul/Sudoeste de Minas
+3139003;0115;Sul/Sudoeste de Minas
+3139102;4520;Campo das Vertentes
+3139102;4530;Campo das Vertentes
+3139102;4711;Campo das Vertentes
+3139102;0111;Campo das Vertentes
+3139102;0115;Campo das Vertentes
+3139201;4520;Vale do Mucuri
+3139201;4530;Vale do Mucuri
+3139201;4711;Vale do Mucuri
+3139201;0111;Vale do Mucuri
+3139201;0115;Vale do Mucuri
+3139250;4520;Norte de Minas
+3139250;4530;Norte de Minas
+3139250;4711;Norte de Minas
+3139250;0111;Norte de Minas
+3139250;0115;Norte de Minas
+3139300;4520;Norte de Minas
+3139300;4530;Norte de Minas
+3139300;4711;Norte de Minas
+3139300;0111;Norte de Minas
+3139300;0115;Norte de Minas
+3139409;4520;Zona da Mata
+3139409;4530;Zona da Mata
+3139409;4711;Zona da Mata
+3139409;0111;Zona da Mata
+3139409;0115;Zona da Mata
+3139508;4520;Zona da Mata
+3139508;4530;Zona da Mata
+3139508;4711;Zona da Mata
+3139508;0111;Zona da Mata
+3139508;0115;Zona da Mata
+3139607;4520;Vale do Rio Doce
+3139607;4530;Vale do Rio Doce
+3139607;4711;Vale do Rio Doce
+3139607;0111;Vale do Rio Doce
+3139607;0115;Vale do Rio Doce
+3139706;4520;Metropolitana de Belo Horizonte
+3139706;4530;Metropolitana de Belo Horizonte
+3139706;4711;Metropolitana de Belo Horizonte
+3139706;0111;Metropolitana de Belo Horizonte
+3139706;0115;Metropolitana de Belo Horizonte
+3139805;4520;Zona da Mata
+3139805;4530;Zona da Mata
+3139805;4711;Zona da Mata
+3139805;0111;Zona da Mata
+3139805;0115;Zona da Mata
+3139904;4520;Sul/Sudoeste de Minas
+3139904;4530;Sul/Sudoeste de Minas
+3139904;4711;Sul/Sudoeste de Minas
+3139904;0111;Sul/Sudoeste de Minas
+3139904;0115;Sul/Sudoeste de Minas
+3140001;4520;Metropolitana de Belo Horizonte
+3140001;4530;Metropolitana de Belo Horizonte
+3140001;4711;Metropolitana de Belo Horizonte
+3140001;0111;Metropolitana de Belo Horizonte
+3140001;0115;Metropolitana de Belo Horizonte
+3140100;4520;Vale do Rio Doce
+3140100;4530;Vale do Rio Doce
+3140100;4711;Vale do Rio Doce
+3140100;0111;Vale do Rio Doce
+3140100;0115;Vale do Rio Doce
+3140159;4520;Metropolitana de Belo Horizonte
+3140159;4530;Metropolitana de Belo Horizonte
+3140159;4711;Metropolitana de Belo Horizonte
+3140159;0111;Metropolitana de Belo Horizonte
+3140159;0115;Metropolitana de Belo Horizonte
+3140209;4520;Zona da Mata
+3140209;4530;Zona da Mata
+3140209;4711;Zona da Mata
+3140209;0111;Zona da Mata
+3140209;0115;Zona da Mata
+3140308;4520;Vale do Rio Doce
+3140308;4530;Vale do Rio Doce
+3140308;4711;Vale do Rio Doce
+3140308;0111;Vale do Rio Doce
+3140308;0115;Vale do Rio Doce
+3140407;4520;Sul/Sudoeste de Minas
+3140407;4530;Sul/Sudoeste de Minas
+3140407;4711;Sul/Sudoeste de Minas
+3140407;0111;Sul/Sudoeste de Minas
+3140407;0115;Sul/Sudoeste de Minas
+3140506;4520;Central Mineira
+3140506;4530;Central Mineira
+3140506;4711;Central Mineira
+3140506;0111;Central Mineira
+3140506;0115;Central Mineira
+3140530;4520;Zona da Mata
+3140530;4530;Zona da Mata
+3140530;4711;Zona da Mata
+3140530;0111;Zona da Mata
+3140530;0115;Zona da Mata
+3140555;4520;Jequitinhonha
+3140555;4530;Jequitinhonha
+3140555;4711;Jequitinhonha
+3140555;0111;Jequitinhonha
+3140555;0115;Jequitinhonha
+3140605;4520;Vale do Rio Doce
+3140605;4530;Vale do Rio Doce
+3140605;4711;Vale do Rio Doce
+3140605;0111;Vale do Rio Doce
+3140605;0115;Vale do Rio Doce
+3140704;4520;Metropolitana de Belo Horizonte
+3140704;4530;Metropolitana de Belo Horizonte
+3140704;4711;Metropolitana de Belo Horizonte
+3140704;0111;Metropolitana de Belo Horizonte
+3140704;0115;Metropolitana de Belo Horizonte
+3140803;4520;Zona da Mata
+3140803;4530;Zona da Mata
+3140803;4711;Zona da Mata
+3140803;0111;Zona da Mata
+3140803;0115;Zona da Mata
+3140852;4520;Norte de Minas
+3140852;4530;Norte de Minas
+3140852;4711;Norte de Minas
+3140852;0111;Norte de Minas
+3140852;0115;Norte de Minas
+3140902;4520;Zona da Mata
+3140902;4530;Zona da Mata
+3140902;4711;Zona da Mata
+3140902;0111;Zona da Mata
+3140902;0115;Zona da Mata
+3141009;4520;Norte de Minas
+3141009;4530;Norte de Minas
+3141009;4711;Norte de Minas
+3141009;0111;Norte de Minas
+3141009;0115;Norte de Minas
+3141108;4520;Metropolitana de Belo Horizonte
+3141108;4530;Metropolitana de Belo Horizonte
+3141108;4711;Metropolitana de Belo Horizonte
+3141108;0111;Metropolitana de Belo Horizonte
+3141108;0115;Metropolitana de Belo Horizonte
+3141207;4520;Triângulo Mineiro/Alto Paranaíba
+3141207;4530;Triângulo Mineiro/Alto Paranaíba
+3141207;4711;Triângulo Mineiro/Alto Paranaíba
+3141207;0111;Triângulo Mineiro/Alto Paranaíba
+3141207;0115;Triângulo Mineiro/Alto Paranaíba
+3141306;4520;Oeste de Minas
+3141306;4530;Oeste de Minas
+3141306;4711;Oeste de Minas
+3141306;0111;Oeste de Minas
+3141306;0115;Oeste de Minas
+3141405;4520;Jequitinhonha
+3141405;4530;Jequitinhonha
+3141405;4711;Jequitinhonha
+3141405;0111;Jequitinhonha
+3141405;0115;Jequitinhonha
+3141504;4520;Vale do Rio Doce
+3141504;4530;Vale do Rio Doce
+3141504;4711;Vale do Rio Doce
+3141504;0111;Vale do Rio Doce
+3141504;0115;Vale do Rio Doce
+3141603;4520;Zona da Mata
+3141603;4530;Zona da Mata
+3141603;4711;Zona da Mata
+3141603;0111;Zona da Mata
+3141603;0115;Zona da Mata
+3141702;4520;Vale do Rio Doce
+3141702;4530;Vale do Rio Doce
+3141702;4711;Vale do Rio Doce
+3141702;0111;Vale do Rio Doce
+3141702;0115;Vale do Rio Doce
+3141801;4520;Jequitinhonha
+3141801;4530;Jequitinhonha
+3141801;4711;Jequitinhonha
+3141801;0111;Jequitinhonha
+3141801;0115;Jequitinhonha
+3141900;4520;Sul/Sudoeste de Minas
+3141900;4530;Sul/Sudoeste de Minas
+3141900;4711;Sul/Sudoeste de Minas
+3141900;0111;Sul/Sudoeste de Minas
+3141900;0115;Sul/Sudoeste de Minas
+3142007;4520;Norte de Minas
+3142007;4530;Norte de Minas
+3142007;4711;Norte de Minas
+3142007;0111;Norte de Minas
+3142007;0115;Norte de Minas
+3142106;4520;Zona da Mata
+3142106;4530;Zona da Mata
+3142106;4711;Zona da Mata
+3142106;0111;Zona da Mata
+3142106;0115;Zona da Mata
+3142205;4520;Zona da Mata
+3142205;4530;Zona da Mata
+3142205;4711;Zona da Mata
+3142205;0111;Zona da Mata
+3142205;0115;Zona da Mata
+3142254;4520;Norte de Minas
+3142254;4530;Norte de Minas
+3142254;4711;Norte de Minas
+3142254;0111;Norte de Minas
+3142254;0115;Norte de Minas
+3142304;4520;Metropolitana de Belo Horizonte
+3142304;4530;Metropolitana de Belo Horizonte
+3142304;4711;Metropolitana de Belo Horizonte
+3142304;0111;Metropolitana de Belo Horizonte
+3142304;0115;Metropolitana de Belo Horizonte
+3142403;4520;Central Mineira
+3142403;4530;Central Mineira
+3142403;4711;Central Mineira
+3142403;0111;Central Mineira
+3142403;0115;Central Mineira
+3142502;4520;Central Mineira
+3142502;4530;Central Mineira
+3142502;4711;Central Mineira
+3142502;0111;Central Mineira
+3142502;0115;Central Mineira
+3142601;4520;Sul/Sudoeste de Minas
+3142601;4530;Sul/Sudoeste de Minas
+3142601;4711;Sul/Sudoeste de Minas
+3142601;0111;Sul/Sudoeste de Minas
+3142601;0115;Sul/Sudoeste de Minas
+3142700;4520;Norte de Minas
+3142700;4530;Norte de Minas
+3142700;4711;Norte de Minas
+3142700;0111;Norte de Minas
+3142700;0115;Norte de Minas
+3142809;4520;Triângulo Mineiro/Alto Paranaíba
+3142809;4530;Triângulo Mineiro/Alto Paranaíba
+3142809;4711;Triângulo Mineiro/Alto Paranaíba
+3142809;0111;Triângulo Mineiro/Alto Paranaíba
+3142809;0115;Triângulo Mineiro/Alto Paranaíba
+3142908;4520;Norte de Minas
+3142908;4530;Norte de Minas
+3142908;4711;Norte de Minas
+3142908;0111;Norte de Minas
+3142908;0115;Norte de Minas
+3143005;4520;Sul/Sudoeste de Minas
+3143005;4530;Sul/Sudoeste de Minas
+3143005;4711;Sul/Sudoeste de Minas
+3143005;0111;Sul/Sudoeste de Minas
+3143005;0115;Sul/Sudoeste de Minas
+3143104;4520;Triângulo Mineiro/Alto Paranaíba
+3143104;4530;Triângulo Mineiro/Alto Paranaíba
+3143104;4711;Triângulo Mineiro/Alto Paranaíba
+3143104;0111;Triângulo Mineiro/Alto Paranaíba
+3143104;0115;Triângulo Mineiro/Alto Paranaíba
+3143153;4520;Jequitinhonha
+3143153;4530;Jequitinhonha
+3143153;4711;Jequitinhonha
+3143153;0111;Jequitinhonha
+3143153;0115;Jequitinhonha
+3143203;4520;Sul/Sudoeste de Minas
+3143203;4530;Sul/Sudoeste de Minas
+3143203;4711;Sul/Sudoeste de Minas
+3143203;0111;Sul/Sudoeste de Minas
+3143203;0115;Sul/Sudoeste de Minas
+3143302;4520;Norte de Minas
+3143302;4530;Norte de Minas
+3143302;4711;Norte de Minas
+3143302;0111;Norte de Minas
+3143302;0115;Norte de Minas
+3143401;4520;Sul/Sudoeste de Minas
+3143401;4530;Sul/Sudoeste de Minas
+3143401;4711;Sul/Sudoeste de Minas
+3143401;0111;Sul/Sudoeste de Minas
+3143401;0115;Sul/Sudoeste de Minas
+3143450;4520;Norte de Minas
+3143450;4530;Norte de Minas
+3143450;4711;Norte de Minas
+3143450;0111;Norte de Minas
+3143450;0115;Norte de Minas
+3143500;4520;Central Mineira
+3143500;4530;Central Mineira
+3143500;4711;Central Mineira
+3143500;0111;Central Mineira
+3143500;0115;Central Mineira
+3143609;4520;Central Mineira
+3143609;4530;Central Mineira
+3143609;4711;Central Mineira
+3143609;0111;Central Mineira
+3143609;0115;Central Mineira
+3143708;4520;Metropolitana de Belo Horizonte
+3143708;4530;Metropolitana de Belo Horizonte
+3143708;4711;Metropolitana de Belo Horizonte
+3143708;0111;Metropolitana de Belo Horizonte
+3143708;0115;Metropolitana de Belo Horizonte
+3143807;4520;Sul/Sudoeste de Minas
+3143807;4530;Sul/Sudoeste de Minas
+3143807;4711;Sul/Sudoeste de Minas
+3143807;0111;Sul/Sudoeste de Minas
+3143807;0115;Sul/Sudoeste de Minas
+3143906;4520;Zona da Mata
+3143906;4530;Zona da Mata
+3143906;4711;Zona da Mata
+3143906;0111;Zona da Mata
+3143906;0115;Zona da Mata
+3144003;4520;Vale do Rio Doce
+3144003;4530;Vale do Rio Doce
+3144003;4711;Vale do Rio Doce
+3144003;0111;Vale do Rio Doce
+3144003;0115;Vale do Rio Doce
+3144102;4520;Sul/Sudoeste de Minas
+3144102;4530;Sul/Sudoeste de Minas
+3144102;4711;Sul/Sudoeste de Minas
+3144102;0111;Sul/Sudoeste de Minas
+3144102;0115;Sul/Sudoeste de Minas
+3144201;4520;Vale do Rio Doce
+3144201;4530;Vale do Rio Doce
+3144201;4711;Vale do Rio Doce
+3144201;0111;Vale do Rio Doce
+3144201;0115;Vale do Rio Doce
+3144300;4520;Vale do Mucuri
+3144300;4530;Vale do Mucuri
+3144300;4711;Vale do Mucuri
+3144300;0111;Vale do Mucuri
+3144300;0115;Vale do Mucuri
+3144359;4520;Vale do Rio Doce
+3144359;4530;Vale do Rio Doce
+3144359;4711;Vale do Rio Doce
+3144359;0111;Vale do Rio Doce
+3144359;0115;Vale do Rio Doce
+3144375;4520;Noroeste de Minas
+3144375;4530;Noroeste de Minas
+3144375;4711;Noroeste de Minas
+3144375;0111;Noroeste de Minas
+3144375;0115;Noroeste de Minas
+3144409;4520;Sul/Sudoeste de Minas
+3144409;4530;Sul/Sudoeste de Minas
+3144409;4711;Sul/Sudoeste de Minas
+3144409;0111;Sul/Sudoeste de Minas
+3144409;0115;Sul/Sudoeste de Minas
+3144508;4520;Campo das Vertentes
+3144508;4530;Campo das Vertentes
+3144508;4711;Campo das Vertentes
+3144508;0111;Campo das Vertentes
+3144508;0115;Campo das Vertentes
+3144607;4520;Campo das Vertentes
+3144607;4530;Campo das Vertentes
+3144607;4711;Campo das Vertentes
+3144607;0111;Campo das Vertentes
+3144607;0115;Campo das Vertentes
+3144656;4520;Norte de Minas
+3144656;4530;Norte de Minas
+3144656;4711;Norte de Minas
+3144656;0111;Norte de Minas
+3144656;0115;Norte de Minas
+3144672;4520;Vale do Rio Doce
+3144672;4530;Vale do Rio Doce
+3144672;4711;Vale do Rio Doce
+3144672;0111;Vale do Rio Doce
+3144672;0115;Vale do Rio Doce
+3144706;4520;Metropolitana de Belo Horizonte
+3144706;4530;Metropolitana de Belo Horizonte
+3144706;4711;Metropolitana de Belo Horizonte
+3144706;0111;Metropolitana de Belo Horizonte
+3144706;0115;Metropolitana de Belo Horizonte
+3144805;4520;Metropolitana de Belo Horizonte
+3144805;4530;Metropolitana de Belo Horizonte
+3144805;4711;Metropolitana de Belo Horizonte
+3144805;0111;Metropolitana de Belo Horizonte
+3144805;0115;Metropolitana de Belo Horizonte
+3144904;4520;Vale do Rio Doce
+3144904;4530;Vale do Rio Doce
+3144904;4711;Vale do Rio Doce
+3144904;0111;Vale do Rio Doce
+3144904;0115;Vale do Rio Doce
+3145000;4520;Triângulo Mineiro/Alto Paranaíba
+3145000;4530;Triângulo Mineiro/Alto Paranaíba
+3145000;4711;Triângulo Mineiro/Alto Paranaíba
+3145000;0111;Triângulo Mineiro/Alto Paranaíba
+3145000;0115;Triângulo Mineiro/Alto Paranaíba
+3145059;4520;Norte de Minas
+3145059;4530;Norte de Minas
+3145059;4711;Norte de Minas
+3145059;0111;Norte de Minas
+3145059;0115;Norte de Minas
+3145109;4520;Sul/Sudoeste de Minas
+3145109;4530;Sul/Sudoeste de Minas
+3145109;4711;Sul/Sudoeste de Minas
+3145109;0111;Sul/Sudoeste de Minas
+3145109;0115;Sul/Sudoeste de Minas
+3145208;4520;Oeste de Minas
+3145208;4530;Oeste de Minas
+3145208;4711;Oeste de Minas
+3145208;0111;Oeste de Minas
+3145208;0115;Oeste de Minas
+3145307;4520;Jequitinhonha
+3145307;4530;Jequitinhonha
+3145307;4711;Jequitinhonha
+3145307;0111;Jequitinhonha
+3145307;0115;Jequitinhonha
+3145356;4520;Vale do Mucuri
+3145356;4530;Vale do Mucuri
+3145356;4711;Vale do Mucuri
+3145356;0111;Vale do Mucuri
+3145356;0115;Vale do Mucuri
+3145372;4520;Norte de Minas
+3145372;4530;Norte de Minas
+3145372;4711;Norte de Minas
+3145372;0111;Norte de Minas
+3145372;0115;Norte de Minas
+3145406;4520;Zona da Mata
+3145406;4530;Zona da Mata
+3145406;4711;Zona da Mata
+3145406;0111;Zona da Mata
+3145406;0115;Zona da Mata
+3145455;4520;Norte de Minas
+3145455;4530;Norte de Minas
+3145455;4711;Norte de Minas
+3145455;0111;Norte de Minas
+3145455;0115;Norte de Minas
+3145505;4520;Sul/Sudoeste de Minas
+3145505;4530;Sul/Sudoeste de Minas
+3145505;4711;Sul/Sudoeste de Minas
+3145505;0111;Sul/Sudoeste de Minas
+3145505;0115;Sul/Sudoeste de Minas
+3145604;4520;Oeste de Minas
+3145604;4530;Oeste de Minas
+3145604;4711;Oeste de Minas
+3145604;0111;Oeste de Minas
+3145604;0115;Oeste de Minas
+3145703;4520;Zona da Mata
+3145703;4530;Zona da Mata
+3145703;4711;Zona da Mata
+3145703;0111;Zona da Mata
+3145703;0115;Zona da Mata
+3145802;4520;Metropolitana de Belo Horizonte
+3145802;4530;Metropolitana de Belo Horizonte
+3145802;4711;Metropolitana de Belo Horizonte
+3145802;0111;Metropolitana de Belo Horizonte
+3145802;0115;Metropolitana de Belo Horizonte
+3145851;4520;Zona da Mata
+3145851;4530;Zona da Mata
+3145851;4711;Zona da Mata
+3145851;0111;Zona da Mata
+3145851;0115;Zona da Mata
+3145877;4520;Zona da Mata
+3145877;4530;Zona da Mata
+3145877;4711;Zona da Mata
+3145877;0111;Zona da Mata
+3145877;0115;Zona da Mata
+3145901;4520;Metropolitana de Belo Horizonte
+3145901;4530;Metropolitana de Belo Horizonte
+3145901;4711;Metropolitana de Belo Horizonte
+3145901;0111;Metropolitana de Belo Horizonte
+3145901;0115;Metropolitana de Belo Horizonte
+3146008;4520;Sul/Sudoeste de Minas
+3146008;4530;Sul/Sudoeste de Minas
+3146008;4711;Sul/Sudoeste de Minas
+3146008;0111;Sul/Sudoeste de Minas
+3146008;0115;Sul/Sudoeste de Minas
+3146107;4520;Metropolitana de Belo Horizonte
+3146107;4530;Metropolitana de Belo Horizonte
+3146107;4711;Metropolitana de Belo Horizonte
+3146107;0111;Metropolitana de Belo Horizonte
+3146107;0115;Metropolitana de Belo Horizonte
+3146206;4520;Vale do Mucuri
+3146206;4530;Vale do Mucuri
+3146206;4711;Vale do Mucuri
+3146206;0111;Vale do Mucuri
+3146206;0115;Vale do Mucuri
+3146255;4520;Norte de Minas
+3146255;4530;Norte de Minas
+3146255;4711;Norte de Minas
+3146255;0111;Norte de Minas
+3146255;0115;Norte de Minas
+3146305;4520;Jequitinhonha
+3146305;4530;Jequitinhonha
+3146305;4711;Jequitinhonha
+3146305;0111;Jequitinhonha
+3146305;0115;Jequitinhonha
+3146404;4520;Central Mineira
+3146404;4530;Central Mineira
+3146404;4711;Central Mineira
+3146404;0111;Central Mineira
+3146404;0115;Central Mineira
+3146503;4520;Oeste de Minas
+3146503;4530;Oeste de Minas
+3146503;4711;Oeste de Minas
+3146503;0111;Oeste de Minas
+3146503;0115;Oeste de Minas
+3146552;4520;Norte de Minas
+3146552;4530;Norte de Minas
+3146552;4711;Norte de Minas
+3146552;0111;Norte de Minas
+3146552;0115;Norte de Minas
+3146602;4520;Zona da Mata
+3146602;4530;Zona da Mata
+3146602;4711;Zona da Mata
+3146602;0111;Zona da Mata
+3146602;0115;Zona da Mata
+3146701;4520;Zona da Mata
+3146701;4530;Zona da Mata
+3146701;4711;Zona da Mata
+3146701;0111;Zona da Mata
+3146701;0115;Zona da Mata
+3146750;4520;Jequitinhonha
+3146750;4530;Jequitinhonha
+3146750;4711;Jequitinhonha
+3146750;0111;Jequitinhonha
+3146750;0115;Jequitinhonha
+3146909;4520;Metropolitana de Belo Horizonte
+3146909;4530;Metropolitana de Belo Horizonte
+3146909;4711;Metropolitana de Belo Horizonte
+3146909;0111;Metropolitana de Belo Horizonte
+3146909;0115;Metropolitana de Belo Horizonte
+3147006;4520;Noroeste de Minas
+3147006;4530;Noroeste de Minas
+3147006;4711;Noroeste de Minas
+3147006;0111;Noroeste de Minas
+3147006;0115;Noroeste de Minas
+3147105;4520;Metropolitana de Belo Horizonte
+3147105;4530;Metropolitana de Belo Horizonte
+3147105;4711;Metropolitana de Belo Horizonte
+3147105;0111;Metropolitana de Belo Horizonte
+3147105;0115;Metropolitana de Belo Horizonte
+3147204;4520;Sul/Sudoeste de Minas
+3147204;4530;Sul/Sudoeste de Minas
+3147204;4711;Sul/Sudoeste de Minas
+3147204;0111;Sul/Sudoeste de Minas
+3147204;0115;Sul/Sudoeste de Minas
+3147303;4520;Sul/Sudoeste de Minas
+3147303;4530;Sul/Sudoeste de Minas
+3147303;4711;Sul/Sudoeste de Minas
+3147303;0111;Sul/Sudoeste de Minas
+3147303;0115;Sul/Sudoeste de Minas
+3147402;4520;Metropolitana de Belo Horizonte
+3147402;4530;Metropolitana de Belo Horizonte
+3147402;4711;Metropolitana de Belo Horizonte
+3147402;0111;Metropolitana de Belo Horizonte
+3147402;0115;Metropolitana de Belo Horizonte
+3147501;4520;Metropolitana de Belo Horizonte
+3147501;4530;Metropolitana de Belo Horizonte
+3147501;4711;Metropolitana de Belo Horizonte
+3147501;0111;Metropolitana de Belo Horizonte
+3147501;0115;Metropolitana de Belo Horizonte
+3147600;4520;Sul/Sudoeste de Minas
+3147600;4530;Sul/Sudoeste de Minas
+3147600;4711;Sul/Sudoeste de Minas
+3147600;0111;Sul/Sudoeste de Minas
+3147600;0115;Sul/Sudoeste de Minas
+3147709;4520;Oeste de Minas
+3147709;4530;Oeste de Minas
+3147709;4711;Oeste de Minas
+3147709;0111;Oeste de Minas
+3147709;0115;Oeste de Minas
+3147808;4520;Sul/Sudoeste de Minas
+3147808;4530;Sul/Sudoeste de Minas
+3147808;4711;Sul/Sudoeste de Minas
+3147808;0111;Sul/Sudoeste de Minas
+3147808;0115;Sul/Sudoeste de Minas
+3147907;4520;Sul/Sudoeste de Minas
+3147907;4530;Sul/Sudoeste de Minas
+3147907;4711;Sul/Sudoeste de Minas
+3147907;0111;Sul/Sudoeste de Minas
+3147907;0115;Sul/Sudoeste de Minas
+3147956;4520;Norte de Minas
+3147956;4530;Norte de Minas
+3147956;4711;Norte de Minas
+3147956;0111;Norte de Minas
+3147956;0115;Norte de Minas
+3148004;4520;Triângulo Mineiro/Alto Paranaíba
+3148004;4530;Triângulo Mineiro/Alto Paranaíba
+3148004;4711;Triângulo Mineiro/Alto Paranaíba
+3148004;0111;Triângulo Mineiro/Alto Paranaíba
+3148004;0115;Triângulo Mineiro/Alto Paranaíba
+3148103;4520;Triângulo Mineiro/Alto Paranaíba
+3148103;4530;Triângulo Mineiro/Alto Paranaíba
+3148103;4711;Triângulo Mineiro/Alto Paranaíba
+3148103;0111;Triângulo Mineiro/Alto Paranaíba
+3148103;0115;Triângulo Mineiro/Alto Paranaíba
+3148202;4520;Zona da Mata
+3148202;4530;Zona da Mata
+3148202;4711;Zona da Mata
+3148202;0111;Zona da Mata
+3148202;0115;Zona da Mata
+3148301;4520;Zona da Mata
+3148301;4530;Zona da Mata
+3148301;4711;Zona da Mata
+3148301;0111;Zona da Mata
+3148301;0115;Zona da Mata
+3148400;4520;Vale do Rio Doce
+3148400;4530;Vale do Rio Doce
+3148400;4711;Vale do Rio Doce
+3148400;0111;Vale do Rio Doce
+3148400;0115;Vale do Rio Doce
+3148509;4520;Vale do Mucuri
+3148509;4530;Vale do Mucuri
+3148509;4711;Vale do Mucuri
+3148509;0111;Vale do Mucuri
+3148509;0115;Vale do Mucuri
+3148608;4520;Vale do Rio Doce
+3148608;4530;Vale do Rio Doce
+3148608;4711;Vale do Rio Doce
+3148608;0111;Vale do Rio Doce
+3148608;0115;Vale do Rio Doce
+3148707;4520;Jequitinhonha
+3148707;4530;Jequitinhonha
+3148707;4711;Jequitinhonha
+3148707;0111;Jequitinhonha
+3148707;0115;Jequitinhonha
+3148756;4520;Zona da Mata
+3148756;4530;Zona da Mata
+3148756;4711;Zona da Mata
+3148756;0111;Zona da Mata
+3148756;0115;Zona da Mata
+3148806;4520;Zona da Mata
+3148806;4530;Zona da Mata
+3148806;4711;Zona da Mata
+3148806;0111;Zona da Mata
+3148806;0115;Zona da Mata
+3148905;4520;Oeste de Minas
+3148905;4530;Oeste de Minas
+3148905;4711;Oeste de Minas
+3148905;0111;Oeste de Minas
+3148905;0115;Oeste de Minas
+3149002;4520;Zona da Mata
+3149002;4530;Zona da Mata
+3149002;4711;Zona da Mata
+3149002;0111;Zona da Mata
+3149002;0115;Zona da Mata
+3149101;4520;Sul/Sudoeste de Minas
+3149101;4530;Sul/Sudoeste de Minas
+3149101;4711;Sul/Sudoeste de Minas
+3149101;0111;Sul/Sudoeste de Minas
+3149101;0115;Sul/Sudoeste de Minas
+3149150;4520;Norte de Minas
+3149150;4530;Norte de Minas
+3149150;4711;Norte de Minas
+3149150;0111;Norte de Minas
+3149150;0115;Norte de Minas
+3149200;4520;Triângulo Mineiro/Alto Paranaíba
+3149200;4530;Triângulo Mineiro/Alto Paranaíba
+3149200;4711;Triângulo Mineiro/Alto Paranaíba
+3149200;0111;Triângulo Mineiro/Alto Paranaíba
+3149200;0115;Triângulo Mineiro/Alto Paranaíba
+3149309;4520;Metropolitana de Belo Horizonte
+3149309;4530;Metropolitana de Belo Horizonte
+3149309;4711;Metropolitana de Belo Horizonte
+3149309;0111;Metropolitana de Belo Horizonte
+3149309;0115;Metropolitana de Belo Horizonte
+3149408;4520;Zona da Mata
+3149408;4530;Zona da Mata
+3149408;4711;Zona da Mata
+3149408;0111;Zona da Mata
+3149408;0115;Zona da Mata
+3149507;4520;Zona da Mata
+3149507;4530;Zona da Mata
+3149507;4711;Zona da Mata
+3149507;0111;Zona da Mata
+3149507;0115;Zona da Mata
+3149606;4520;Metropolitana de Belo Horizonte
+3149606;4530;Metropolitana de Belo Horizonte
+3149606;4711;Metropolitana de Belo Horizonte
+3149606;0111;Metropolitana de Belo Horizonte
+3149606;0115;Metropolitana de Belo Horizonte
+3149705;4520;Oeste de Minas
+3149705;4530;Oeste de Minas
+3149705;4711;Oeste de Minas
+3149705;0111;Oeste de Minas
+3149705;0115;Oeste de Minas
+3149804;4520;Triângulo Mineiro/Alto Paranaíba
+3149804;4530;Triângulo Mineiro/Alto Paranaíba
+3149804;4711;Triângulo Mineiro/Alto Paranaíba
+3149804;0111;Triângulo Mineiro/Alto Paranaíba
+3149804;0115;Triângulo Mineiro/Alto Paranaíba
+3149903;4520;Oeste de Minas
+3149903;4530;Oeste de Minas
+3149903;4711;Oeste de Minas
+3149903;0111;Oeste de Minas
+3149903;0115;Oeste de Minas
+3149952;4520;Vale do Rio Doce
+3149952;4530;Vale do Rio Doce
+3149952;4711;Vale do Rio Doce
+3149952;0111;Vale do Rio Doce
+3149952;0115;Vale do Rio Doce
+3150000;4520;Vale do Rio Doce
+3150000;4530;Vale do Rio Doce
+3150000;4711;Vale do Rio Doce
+3150000;0111;Vale do Rio Doce
+3150000;0115;Vale do Rio Doce
+3150109;4520;Zona da Mata
+3150109;4530;Zona da Mata
+3150109;4711;Zona da Mata
+3150109;0111;Zona da Mata
+3150109;0115;Zona da Mata
+3150158;4520;Vale do Rio Doce
+3150158;4530;Vale do Rio Doce
+3150158;4711;Vale do Rio Doce
+3150158;0111;Vale do Rio Doce
+3150158;0115;Vale do Rio Doce
+3150208;4520;Zona da Mata
+3150208;4530;Zona da Mata
+3150208;4711;Zona da Mata
+3150208;0111;Zona da Mata
+3150208;0115;Zona da Mata
+3150307;4520;Campo das Vertentes
+3150307;4530;Campo das Vertentes
+3150307;4711;Campo das Vertentes
+3150307;0111;Campo das Vertentes
+3150307;0115;Campo das Vertentes
+3150406;4520;Metropolitana de Belo Horizonte
+3150406;4530;Metropolitana de Belo Horizonte
+3150406;4711;Metropolitana de Belo Horizonte
+3150406;0111;Metropolitana de Belo Horizonte
+3150406;0115;Metropolitana de Belo Horizonte
+3150505;4520;Oeste de Minas
+3150505;4530;Oeste de Minas
+3150505;4711;Oeste de Minas
+3150505;0111;Oeste de Minas
+3150505;0115;Oeste de Minas
+3150539;4520;Vale do Rio Doce
+3150539;4530;Vale do Rio Doce
+3150539;4711;Vale do Rio Doce
+3150539;0111;Vale do Rio Doce
+3150539;0115;Vale do Rio Doce
+3150570;4520;Norte de Minas
+3150570;4530;Norte de Minas
+3150570;4711;Norte de Minas
+3150570;0111;Norte de Minas
+3150570;0115;Norte de Minas
+3150604;4520;Oeste de Minas
+3150604;4530;Oeste de Minas
+3150604;4711;Oeste de Minas
+3150604;0111;Oeste de Minas
+3150604;0115;Oeste de Minas
+3150703;4520;Triângulo Mineiro/Alto Paranaíba
+3150703;4530;Triângulo Mineiro/Alto Paranaíba
+3150703;4711;Triângulo Mineiro/Alto Paranaíba
+3150703;0111;Triângulo Mineiro/Alto Paranaíba
+3150703;0115;Triângulo Mineiro/Alto Paranaíba
+3150802;4520;Zona da Mata
+3150802;4530;Zona da Mata
+3150802;4711;Zona da Mata
+3150802;0111;Zona da Mata
+3150802;0115;Zona da Mata
+3150901;4520;Sul/Sudoeste de Minas
+3150901;4530;Sul/Sudoeste de Minas
+3150901;4711;Sul/Sudoeste de Minas
+3150901;0111;Sul/Sudoeste de Minas
+3150901;0115;Sul/Sudoeste de Minas
+3151008;4520;Sul/Sudoeste de Minas
+3151008;4530;Sul/Sudoeste de Minas
+3151008;4711;Sul/Sudoeste de Minas
+3151008;0111;Sul/Sudoeste de Minas
+3151008;0115;Sul/Sudoeste de Minas
+3151107;4520;Zona da Mata
+3151107;4530;Zona da Mata
+3151107;4711;Zona da Mata
+3151107;0111;Zona da Mata
+3151107;0115;Zona da Mata
+3151206;4520;Norte de Minas
+3151206;4530;Norte de Minas
+3151206;4711;Norte de Minas
+3151206;0111;Norte de Minas
+3151206;0115;Norte de Minas
+3151305;4520;Zona da Mata
+3151305;4530;Zona da Mata
+3151305;4711;Zona da Mata
+3151305;0111;Zona da Mata
+3151305;0115;Zona da Mata
+3151404;4520;Metropolitana de Belo Horizonte
+3151404;4530;Metropolitana de Belo Horizonte
+3151404;4711;Metropolitana de Belo Horizonte
+3151404;0111;Metropolitana de Belo Horizonte
+3151404;0115;Metropolitana de Belo Horizonte
+3151503;4520;Oeste de Minas
+3151503;4530;Oeste de Minas
+3151503;4711;Oeste de Minas
+3151503;0111;Oeste de Minas
+3151503;0115;Oeste de Minas
+3151602;4520;Triângulo Mineiro/Alto Paranaíba
+3151602;4530;Triângulo Mineiro/Alto Paranaíba
+3151602;4711;Triângulo Mineiro/Alto Paranaíba
+3151602;0111;Triângulo Mineiro/Alto Paranaíba
+3151602;0115;Triângulo Mineiro/Alto Paranaíba
+3151701;4520;Sul/Sudoeste de Minas
+3151701;4530;Sul/Sudoeste de Minas
+3151701;4711;Sul/Sudoeste de Minas
+3151701;0111;Sul/Sudoeste de Minas
+3151701;0115;Sul/Sudoeste de Minas
+3151800;4520;Sul/Sudoeste de Minas
+3151800;4530;Sul/Sudoeste de Minas
+3151800;4711;Sul/Sudoeste de Minas
+3151800;0111;Sul/Sudoeste de Minas
+3151800;0115;Sul/Sudoeste de Minas
+3151909;4520;Vale do Rio Doce
+3151909;4530;Vale do Rio Doce
+3151909;4711;Vale do Rio Doce
+3151909;0111;Vale do Rio Doce
+3151909;0115;Vale do Rio Doce
+3152006;4520;Central Mineira
+3152006;4530;Central Mineira
+3152006;4711;Central Mineira
+3152006;0111;Central Mineira
+3152006;0115;Central Mineira
+3152105;4520;Zona da Mata
+3152105;4530;Zona da Mata
+3152105;4711;Zona da Mata
+3152105;0111;Zona da Mata
+3152105;0115;Zona da Mata
+3152131;4520;Norte de Minas
+3152131;4530;Norte de Minas
+3152131;4711;Norte de Minas
+3152131;0111;Norte de Minas
+3152131;0115;Norte de Minas
+3152170;4520;Jequitinhonha
+3152170;4530;Jequitinhonha
+3152170;4711;Jequitinhonha
+3152170;0111;Jequitinhonha
+3152170;0115;Jequitinhonha
+3152204;4520;Norte de Minas
+3152204;4530;Norte de Minas
+3152204;4711;Norte de Minas
+3152204;0111;Norte de Minas
+3152204;0115;Norte de Minas
+3152303;4520;Zona da Mata
+3152303;4530;Zona da Mata
+3152303;4711;Zona da Mata
+3152303;0111;Zona da Mata
+3152303;0115;Zona da Mata
+3152402;4520;Vale do Mucuri
+3152402;4530;Vale do Mucuri
+3152402;4711;Vale do Mucuri
+3152402;0111;Vale do Mucuri
+3152402;0115;Vale do Mucuri
+3152501;4520;Sul/Sudoeste de Minas
+3152501;4530;Sul/Sudoeste de Minas
+3152501;4711;Sul/Sudoeste de Minas
+3152501;0111;Sul/Sudoeste de Minas
+3152501;0115;Sul/Sudoeste de Minas
+3152600;4520;Sul/Sudoeste de Minas
+3152600;4530;Sul/Sudoeste de Minas
+3152600;4711;Sul/Sudoeste de Minas
+3152600;0111;Sul/Sudoeste de Minas
+3152600;0115;Sul/Sudoeste de Minas
+3152709;4520;Campo das Vertentes
+3152709;4530;Campo das Vertentes
+3152709;4711;Campo das Vertentes
+3152709;0111;Campo das Vertentes
+3152709;0115;Campo das Vertentes
+3152808;4520;Triângulo Mineiro/Alto Paranaíba
+3152808;4530;Triângulo Mineiro/Alto Paranaíba
+3152808;4711;Triângulo Mineiro/Alto Paranaíba
+3152808;0111;Triângulo Mineiro/Alto Paranaíba
+3152808;0115;Triângulo Mineiro/Alto Paranaíba
+3152907;4520;Sul/Sudoeste de Minas
+3152907;4530;Sul/Sudoeste de Minas
+3152907;4711;Sul/Sudoeste de Minas
+3152907;0111;Sul/Sudoeste de Minas
+3152907;0115;Sul/Sudoeste de Minas
+3153004;4520;Triângulo Mineiro/Alto Paranaíba
+3153004;4530;Triângulo Mineiro/Alto Paranaíba
+3153004;4711;Triângulo Mineiro/Alto Paranaíba
+3153004;0111;Triângulo Mineiro/Alto Paranaíba
+3153004;0115;Triângulo Mineiro/Alto Paranaíba
+3153103;4520;Zona da Mata
+3153103;4530;Zona da Mata
+3153103;4711;Zona da Mata
+3153103;0111;Zona da Mata
+3153103;0115;Zona da Mata
+3153202;4520;Central Mineira
+3153202;4530;Central Mineira
+3153202;4711;Central Mineira
+3153202;0111;Central Mineira
+3153202;0115;Central Mineira
+3153301;4520;Jequitinhonha
+3153301;4530;Jequitinhonha
+3153301;4711;Jequitinhonha
+3153301;0111;Jequitinhonha
+3153301;0115;Jequitinhonha
+3153400;4520;Noroeste de Minas
+3153400;4530;Noroeste de Minas
+3153400;4711;Noroeste de Minas
+3153400;0111;Noroeste de Minas
+3153400;0115;Noroeste de Minas
+3153509;4520;Zona da Mata
+3153509;4530;Zona da Mata
+3153509;4711;Zona da Mata
+3153509;0111;Zona da Mata
+3153509;0115;Zona da Mata
+3153608;4520;Metropolitana de Belo Horizonte
+3153608;4530;Metropolitana de Belo Horizonte
+3153608;4711;Metropolitana de Belo Horizonte
+3153608;0111;Metropolitana de Belo Horizonte
+3153608;0115;Metropolitana de Belo Horizonte
+3153707;4520;Central Mineira
+3153707;4530;Central Mineira
+3153707;4711;Central Mineira
+3153707;0111;Central Mineira
+3153707;0115;Central Mineira
+3153806;4520;Metropolitana de Belo Horizonte
+3153806;4530;Metropolitana de Belo Horizonte
+3153806;4711;Metropolitana de Belo Horizonte
+3153806;0111;Metropolitana de Belo Horizonte
+3153806;0115;Metropolitana de Belo Horizonte
+3153905;4520;Metropolitana de Belo Horizonte
+3153905;4530;Metropolitana de Belo Horizonte
+3153905;4711;Metropolitana de Belo Horizonte
+3153905;0111;Metropolitana de Belo Horizonte
+3153905;0115;Metropolitana de Belo Horizonte
+3154002;4520;Zona da Mata
+3154002;4530;Zona da Mata
+3154002;4711;Zona da Mata
+3154002;0111;Zona da Mata
+3154002;0115;Zona da Mata
+3154101;4520;Zona da Mata
+3154101;4530;Zona da Mata
+3154101;4711;Zona da Mata
+3154101;0111;Zona da Mata
+3154101;0115;Zona da Mata
+3154150;4520;Zona da Mata
+3154150;4530;Zona da Mata
+3154150;4711;Zona da Mata
+3154150;0111;Zona da Mata
+3154150;0115;Zona da Mata
+3154200;4520;Campo das Vertentes
+3154200;4530;Campo das Vertentes
+3154200;4711;Campo das Vertentes
+3154200;0111;Campo das Vertentes
+3154200;0115;Campo das Vertentes
+3154309;4520;Vale do Rio Doce
+3154309;4530;Vale do Rio Doce
+3154309;4711;Vale do Rio Doce
+3154309;0111;Vale do Rio Doce
+3154309;0115;Vale do Rio Doce
+3154408;4520;Campo das Vertentes
+3154408;4530;Campo das Vertentes
+3154408;4711;Campo das Vertentes
+3154408;0111;Campo das Vertentes
+3154408;0115;Campo das Vertentes
+3154457;4520;Norte de Minas
+3154457;4530;Norte de Minas
+3154457;4711;Norte de Minas
+3154457;0111;Norte de Minas
+3154457;0115;Norte de Minas
+3154507;4520;Norte de Minas
+3154507;4530;Norte de Minas
+3154507;4711;Norte de Minas
+3154507;0111;Norte de Minas
+3154507;0115;Norte de Minas
+3154606;4520;Metropolitana de Belo Horizonte
+3154606;4530;Metropolitana de Belo Horizonte
+3154606;4711;Metropolitana de Belo Horizonte
+3154606;0111;Metropolitana de Belo Horizonte
+3154606;0115;Metropolitana de Belo Horizonte
+3154705;4520;Campo das Vertentes
+3154705;4530;Campo das Vertentes
+3154705;4711;Campo das Vertentes
+3154705;0111;Campo das Vertentes
+3154705;0115;Campo das Vertentes
+3154804;4520;Metropolitana de Belo Horizonte
+3154804;4530;Metropolitana de Belo Horizonte
+3154804;4711;Metropolitana de Belo Horizonte
+3154804;0111;Metropolitana de Belo Horizonte
+3154804;0115;Metropolitana de Belo Horizonte
+3154903;4520;Zona da Mata
+3154903;4530;Zona da Mata
+3154903;4711;Zona da Mata
+3154903;0111;Zona da Mata
+3154903;0115;Zona da Mata
+3155009;4520;Zona da Mata
+3155009;4530;Zona da Mata
+3155009;4711;Zona da Mata
+3155009;0111;Zona da Mata
+3155009;0115;Zona da Mata
+3155108;4520;Jequitinhonha
+3155108;4530;Jequitinhonha
+3155108;4711;Jequitinhonha
+3155108;0111;Jequitinhonha
+3155108;0115;Jequitinhonha
+3155207;4520;Zona da Mata
+3155207;4530;Zona da Mata
+3155207;4711;Zona da Mata
+3155207;0111;Zona da Mata
+3155207;0115;Zona da Mata
+3155306;4520;Metropolitana de Belo Horizonte
+3155306;4530;Metropolitana de Belo Horizonte
+3155306;4711;Metropolitana de Belo Horizonte
+3155306;0111;Metropolitana de Belo Horizonte
+3155306;0115;Metropolitana de Belo Horizonte
+3155405;4520;Zona da Mata
+3155405;4530;Zona da Mata
+3155405;4711;Zona da Mata
+3155405;0111;Zona da Mata
+3155405;0115;Zona da Mata
+3155504;4520;Triângulo Mineiro/Alto Paranaíba
+3155504;4530;Triângulo Mineiro/Alto Paranaíba
+3155504;4711;Triângulo Mineiro/Alto Paranaíba
+3155504;0111;Triângulo Mineiro/Alto Paranaíba
+3155504;0115;Triângulo Mineiro/Alto Paranaíba
+3155603;4520;Norte de Minas
+3155603;4530;Norte de Minas
+3155603;4711;Norte de Minas
+3155603;0111;Norte de Minas
+3155603;0115;Norte de Minas
+3155702;4520;Metropolitana de Belo Horizonte
+3155702;4530;Metropolitana de Belo Horizonte
+3155702;4711;Metropolitana de Belo Horizonte
+3155702;0111;Metropolitana de Belo Horizonte
+3155702;0115;Metropolitana de Belo Horizonte
+3155801;4520;Zona da Mata
+3155801;4530;Zona da Mata
+3155801;4711;Zona da Mata
+3155801;0111;Zona da Mata
+3155801;0115;Zona da Mata
+3155900;4520;Zona da Mata
+3155900;4530;Zona da Mata
+3155900;4711;Zona da Mata
+3155900;0111;Zona da Mata
+3155900;0115;Zona da Mata
+3156007;4520;Metropolitana de Belo Horizonte
+3156007;4530;Metropolitana de Belo Horizonte
+3156007;4711;Metropolitana de Belo Horizonte
+3156007;0111;Metropolitana de Belo Horizonte
+3156007;0115;Metropolitana de Belo Horizonte
+3156106;4520;Campo das Vertentes
+3156106;4530;Campo das Vertentes
+3156106;4711;Campo das Vertentes
+3156106;0111;Campo das Vertentes
+3156106;0115;Campo das Vertentes
+3156205;4520;Zona da Mata
+3156205;4530;Zona da Mata
+3156205;4711;Zona da Mata
+3156205;0111;Zona da Mata
+3156205;0115;Zona da Mata
+3156304;4520;Zona da Mata
+3156304;4530;Zona da Mata
+3156304;4711;Zona da Mata
+3156304;0111;Zona da Mata
+3156304;0115;Zona da Mata
+3156403;4520;Triângulo Mineiro/Alto Paranaíba
+3156403;4530;Triângulo Mineiro/Alto Paranaíba
+3156403;4711;Triângulo Mineiro/Alto Paranaíba
+3156403;0111;Triângulo Mineiro/Alto Paranaíba
+3156403;0115;Triângulo Mineiro/Alto Paranaíba
+3156452;4520;Zona da Mata
+3156452;4530;Zona da Mata
+3156452;4711;Zona da Mata
+3156452;0111;Zona da Mata
+3156452;0115;Zona da Mata
+3156502;4520;Norte de Minas
+3156502;4530;Norte de Minas
+3156502;4711;Norte de Minas
+3156502;0111;Norte de Minas
+3156502;0115;Norte de Minas
+3156601;4520;Jequitinhonha
+3156601;4530;Jequitinhonha
+3156601;4711;Jequitinhonha
+3156601;0111;Jequitinhonha
+3156601;0115;Jequitinhonha
+3156700;4520;Metropolitana de Belo Horizonte
+3156700;4530;Metropolitana de Belo Horizonte
+3156700;4711;Metropolitana de Belo Horizonte
+3156700;0111;Metropolitana de Belo Horizonte
+3156700;0115;Metropolitana de Belo Horizonte
+3156809;4520;Vale do Rio Doce
+3156809;4530;Vale do Rio Doce
+3156809;4711;Vale do Rio Doce
+3156809;0111;Vale do Rio Doce
+3156809;0115;Vale do Rio Doce
+3156908;4520;Triângulo Mineiro/Alto Paranaíba
+3156908;4530;Triângulo Mineiro/Alto Paranaíba
+3156908;4711;Triângulo Mineiro/Alto Paranaíba
+3156908;0111;Triângulo Mineiro/Alto Paranaíba
+3156908;0115;Triângulo Mineiro/Alto Paranaíba
+3157005;4520;Norte de Minas
+3157005;4530;Norte de Minas
+3157005;4711;Norte de Minas
+3157005;0111;Norte de Minas
+3157005;0115;Norte de Minas
+3157104;4520;Jequitinhonha
+3157104;4530;Jequitinhonha
+3157104;4711;Jequitinhonha
+3157104;0111;Jequitinhonha
+3157104;0115;Jequitinhonha
+3157203;4520;Metropolitana de Belo Horizonte
+3157203;4530;Metropolitana de Belo Horizonte
+3157203;4711;Metropolitana de Belo Horizonte
+3157203;0111;Metropolitana de Belo Horizonte
+3157203;0115;Metropolitana de Belo Horizonte
+3157252;4520;Vale do Rio Doce
+3157252;4530;Vale do Rio Doce
+3157252;4711;Vale do Rio Doce
+3157252;0111;Vale do Rio Doce
+3157252;0115;Vale do Rio Doce
+3157278;4520;Zona da Mata
+3157278;4530;Zona da Mata
+3157278;4711;Zona da Mata
+3157278;0111;Zona da Mata
+3157278;0115;Zona da Mata
+3157302;4520;Campo das Vertentes
+3157302;4530;Campo das Vertentes
+3157302;4711;Campo das Vertentes
+3157302;0111;Campo das Vertentes
+3157302;0115;Campo das Vertentes
+3157336;4520;Campo das Vertentes
+3157336;4530;Campo das Vertentes
+3157336;4711;Campo das Vertentes
+3157336;0111;Campo das Vertentes
+3157336;0115;Campo das Vertentes
+3157377;4520;Norte de Minas
+3157377;4530;Norte de Minas
+3157377;4711;Norte de Minas
+3157377;0111;Norte de Minas
+3157377;0115;Norte de Minas
+3157401;4520;Zona da Mata
+3157401;4530;Zona da Mata
+3157401;4711;Zona da Mata
+3157401;0111;Zona da Mata
+3157401;0115;Zona da Mata
+3157500;4520;Vale do Rio Doce
+3157500;4530;Vale do Rio Doce
+3157500;4711;Vale do Rio Doce
+3157500;0111;Vale do Rio Doce
+3157500;0115;Vale do Rio Doce
+3157609;4520;Norte de Minas
+3157609;4530;Norte de Minas
+3157609;4711;Norte de Minas
+3157609;0111;Norte de Minas
+3157609;0115;Norte de Minas
+3157658;4520;Vale do Mucuri
+3157658;4530;Vale do Mucuri
+3157658;4711;Vale do Mucuri
+3157658;0111;Vale do Mucuri
+3157658;0115;Vale do Mucuri
+3157708;4520;Triângulo Mineiro/Alto Paranaíba
+3157708;4530;Triângulo Mineiro/Alto Paranaíba
+3157708;4711;Triângulo Mineiro/Alto Paranaíba
+3157708;0111;Triângulo Mineiro/Alto Paranaíba
+3157708;0115;Triângulo Mineiro/Alto Paranaíba
+3157807;4520;Metropolitana de Belo Horizonte
+3157807;4530;Metropolitana de Belo Horizonte
+3157807;4711;Metropolitana de Belo Horizonte
+3157807;0111;Metropolitana de Belo Horizonte
+3157807;0115;Metropolitana de Belo Horizonte
+3157906;4520;Zona da Mata
+3157906;4530;Zona da Mata
+3157906;4711;Zona da Mata
+3157906;0111;Zona da Mata
+3157906;0115;Zona da Mata
+3158003;4520;Metropolitana de Belo Horizonte
+3158003;4530;Metropolitana de Belo Horizonte
+3158003;4711;Metropolitana de Belo Horizonte
+3158003;0111;Metropolitana de Belo Horizonte
+3158003;0115;Metropolitana de Belo Horizonte
+3158102;4520;Jequitinhonha
+3158102;4530;Jequitinhonha
+3158102;4711;Jequitinhonha
+3158102;0111;Jequitinhonha
+3158102;0115;Jequitinhonha
+3158201;4520;Vale do Rio Doce
+3158201;4530;Vale do Rio Doce
+3158201;4711;Vale do Rio Doce
+3158201;0111;Vale do Rio Doce
+3158201;0115;Vale do Rio Doce
+3158300;4520;Sul/Sudoeste de Minas
+3158300;4530;Sul/Sudoeste de Minas
+3158300;4711;Sul/Sudoeste de Minas
+3158300;0111;Sul/Sudoeste de Minas
+3158300;0115;Sul/Sudoeste de Minas
+3158409;4520;Zona da Mata
+3158409;4530;Zona da Mata
+3158409;4711;Zona da Mata
+3158409;0111;Zona da Mata
+3158409;0115;Zona da Mata
+3158508;4520;Metropolitana de Belo Horizonte
+3158508;4530;Metropolitana de Belo Horizonte
+3158508;4711;Metropolitana de Belo Horizonte
+3158508;0111;Metropolitana de Belo Horizonte
+3158508;0115;Metropolitana de Belo Horizonte
+3158607;4520;Zona da Mata
+3158607;4530;Zona da Mata
+3158607;4711;Zona da Mata
+3158607;0111;Zona da Mata
+3158607;0115;Zona da Mata
+3158706;4520;Campo das Vertentes
+3158706;4530;Campo das Vertentes
+3158706;4711;Campo das Vertentes
+3158706;0111;Campo das Vertentes
+3158706;0115;Campo das Vertentes
+3158805;4520;Oeste de Minas
+3158805;4530;Oeste de Minas
+3158805;4711;Oeste de Minas
+3158805;0111;Oeste de Minas
+3158805;0115;Oeste de Minas
+3158904;4520;Zona da Mata
+3158904;4530;Zona da Mata
+3158904;4711;Zona da Mata
+3158904;0111;Zona da Mata
+3158904;0115;Zona da Mata
+3158953;4520;Vale do Rio Doce
+3158953;4530;Vale do Rio Doce
+3158953;4711;Vale do Rio Doce
+3158953;0111;Vale do Rio Doce
+3158953;0115;Vale do Rio Doce
+3159001;4520;Metropolitana de Belo Horizonte
+3159001;4530;Metropolitana de Belo Horizonte
+3159001;4711;Metropolitana de Belo Horizonte
+3159001;0111;Metropolitana de Belo Horizonte
+3159001;0115;Metropolitana de Belo Horizonte
+3159100;4520;Metropolitana de Belo Horizonte
+3159100;4530;Metropolitana de Belo Horizonte
+3159100;4711;Metropolitana de Belo Horizonte
+3159100;0111;Metropolitana de Belo Horizonte
+3159100;0115;Metropolitana de Belo Horizonte
+3159209;4520;Sul/Sudoeste de Minas
+3159209;4530;Sul/Sudoeste de Minas
+3159209;4711;Sul/Sudoeste de Minas
+3159209;0111;Sul/Sudoeste de Minas
+3159209;0115;Sul/Sudoeste de Minas
+3159308;4520;Zona da Mata
+3159308;4530;Zona da Mata
+3159308;4711;Zona da Mata
+3159308;0111;Zona da Mata
+3159308;0115;Zona da Mata
+3159357;4520;Vale do Rio Doce
+3159357;4530;Vale do Rio Doce
+3159357;4711;Vale do Rio Doce
+3159357;0111;Vale do Rio Doce
+3159357;0115;Vale do Rio Doce
+3159407;4520;Zona da Mata
+3159407;4530;Zona da Mata
+3159407;4711;Zona da Mata
+3159407;0111;Zona da Mata
+3159407;0115;Zona da Mata
+3159506;4520;Vale do Rio Doce
+3159506;4530;Vale do Rio Doce
+3159506;4711;Vale do Rio Doce
+3159506;0111;Vale do Rio Doce
+3159506;0115;Vale do Rio Doce
+3159605;4520;Sul/Sudoeste de Minas
+3159605;4530;Sul/Sudoeste de Minas
+3159605;4711;Sul/Sudoeste de Minas
+3159605;0111;Sul/Sudoeste de Minas
+3159605;0115;Sul/Sudoeste de Minas
+3159704;4520;Triângulo Mineiro/Alto Paranaíba
+3159704;4530;Triângulo Mineiro/Alto Paranaíba
+3159704;4711;Triângulo Mineiro/Alto Paranaíba
+3159704;0111;Triângulo Mineiro/Alto Paranaíba
+3159704;0115;Triângulo Mineiro/Alto Paranaíba
+3159803;4520;Triângulo Mineiro/Alto Paranaíba
+3159803;4530;Triângulo Mineiro/Alto Paranaíba
+3159803;4711;Triângulo Mineiro/Alto Paranaíba
+3159803;0111;Triângulo Mineiro/Alto Paranaíba
+3159803;0115;Triângulo Mineiro/Alto Paranaíba
+3159902;4520;Oeste de Minas
+3159902;4530;Oeste de Minas
+3159902;4711;Oeste de Minas
+3159902;0111;Oeste de Minas
+3159902;0115;Oeste de Minas
+3160009;4520;Zona da Mata
+3160009;4530;Zona da Mata
+3160009;4711;Zona da Mata
+3160009;0111;Zona da Mata
+3160009;0115;Zona da Mata
+3160108;4520;Zona da Mata
+3160108;4530;Zona da Mata
+3160108;4711;Zona da Mata
+3160108;0111;Zona da Mata
+3160108;0115;Zona da Mata
+3160207;4520;Metropolitana de Belo Horizonte
+3160207;4530;Metropolitana de Belo Horizonte
+3160207;4711;Metropolitana de Belo Horizonte
+3160207;0111;Metropolitana de Belo Horizonte
+3160207;0115;Metropolitana de Belo Horizonte
+3160306;4520;Jequitinhonha
+3160306;4530;Jequitinhonha
+3160306;4711;Jequitinhonha
+3160306;0111;Jequitinhonha
+3160306;0115;Jequitinhonha
+3160405;4520;Oeste de Minas
+3160405;4530;Oeste de Minas
+3160405;4711;Oeste de Minas
+3160405;0111;Oeste de Minas
+3160405;0115;Oeste de Minas
+3160454;4520;Norte de Minas
+3160454;4530;Norte de Minas
+3160454;4711;Norte de Minas
+3160454;0111;Norte de Minas
+3160454;0115;Norte de Minas
+3160504;4520;Metropolitana de Belo Horizonte
+3160504;4530;Metropolitana de Belo Horizonte
+3160504;4711;Metropolitana de Belo Horizonte
+3160504;0111;Metropolitana de Belo Horizonte
+3160504;0115;Metropolitana de Belo Horizonte
+3160603;4520;Central Mineira
+3160603;4530;Central Mineira
+3160603;4711;Central Mineira
+3160603;0111;Central Mineira
+3160603;0115;Central Mineira
+3160702;4520;Zona da Mata
+3160702;4530;Zona da Mata
+3160702;4711;Zona da Mata
+3160702;0111;Zona da Mata
+3160702;0115;Zona da Mata
+3160801;4520;Sul/Sudoeste de Minas
+3160801;4530;Sul/Sudoeste de Minas
+3160801;4711;Sul/Sudoeste de Minas
+3160801;0111;Sul/Sudoeste de Minas
+3160801;0115;Sul/Sudoeste de Minas
+3160900;4520;Metropolitana de Belo Horizonte
+3160900;4530;Metropolitana de Belo Horizonte
+3160900;4711;Metropolitana de Belo Horizonte
+3160900;0111;Metropolitana de Belo Horizonte
+3160900;0115;Metropolitana de Belo Horizonte
+3160959;4520;Vale do Rio Doce
+3160959;4530;Vale do Rio Doce
+3160959;4711;Vale do Rio Doce
+3160959;0111;Vale do Rio Doce
+3160959;0115;Vale do Rio Doce
+3161007;4520;Metropolitana de Belo Horizonte
+3161007;4530;Metropolitana de Belo Horizonte
+3161007;4711;Metropolitana de Belo Horizonte
+3161007;0111;Metropolitana de Belo Horizonte
+3161007;0115;Metropolitana de Belo Horizonte
+3161056;4520;Vale do Rio Doce
+3161056;4530;Vale do Rio Doce
+3161056;4711;Vale do Rio Doce
+3161056;0111;Vale do Rio Doce
+3161056;0115;Vale do Rio Doce
+3161106;4520;Norte de Minas
+3161106;4530;Norte de Minas
+3161106;4711;Norte de Minas
+3161106;0111;Norte de Minas
+3161106;0115;Norte de Minas
+3161205;4520;Oeste de Minas
+3161205;4530;Oeste de Minas
+3161205;4711;Oeste de Minas
+3161205;0111;Oeste de Minas
+3161205;0115;Oeste de Minas
+3161304;4520;Triângulo Mineiro/Alto Paranaíba
+3161304;4530;Triângulo Mineiro/Alto Paranaíba
+3161304;4711;Triângulo Mineiro/Alto Paranaíba
+3161304;0111;Triângulo Mineiro/Alto Paranaíba
+3161304;0115;Triângulo Mineiro/Alto Paranaíba
+3161403;4520;Zona da Mata
+3161403;4530;Zona da Mata
+3161403;4711;Zona da Mata
+3161403;0111;Zona da Mata
+3161403;0115;Zona da Mata
+3161502;4520;Zona da Mata
+3161502;4530;Zona da Mata
+3161502;4711;Zona da Mata
+3161502;0111;Zona da Mata
+3161502;0115;Zona da Mata
+3161601;4520;Vale do Rio Doce
+3161601;4530;Vale do Rio Doce
+3161601;4711;Vale do Rio Doce
+3161601;0111;Vale do Rio Doce
+3161601;0115;Vale do Rio Doce
+3161650;4520;Vale do Rio Doce
+3161650;4530;Vale do Rio Doce
+3161650;4711;Vale do Rio Doce
+3161650;0111;Vale do Rio Doce
+3161650;0115;Vale do Rio Doce
+3161700;4520;Noroeste de Minas
+3161700;4530;Noroeste de Minas
+3161700;4711;Noroeste de Minas
+3161700;0111;Noroeste de Minas
+3161700;0115;Noroeste de Minas
+3161809;4520;Oeste de Minas
+3161809;4530;Oeste de Minas
+3161809;4711;Oeste de Minas
+3161809;0111;Oeste de Minas
+3161809;0115;Oeste de Minas
+3161908;4520;Metropolitana de Belo Horizonte
+3161908;4530;Metropolitana de Belo Horizonte
+3161908;4711;Metropolitana de Belo Horizonte
+3161908;0111;Metropolitana de Belo Horizonte
+3161908;0115;Metropolitana de Belo Horizonte
+3162005;4520;Sul/Sudoeste de Minas
+3162005;4530;Sul/Sudoeste de Minas
+3162005;4711;Sul/Sudoeste de Minas
+3162005;0111;Sul/Sudoeste de Minas
+3162005;0115;Sul/Sudoeste de Minas
+3162104;4520;Triângulo Mineiro/Alto Paranaíba
+3162104;4530;Triângulo Mineiro/Alto Paranaíba
+3162104;4711;Triângulo Mineiro/Alto Paranaíba
+3162104;0111;Triângulo Mineiro/Alto Paranaíba
+3162104;0115;Triângulo Mineiro/Alto Paranaíba
+3162203;4520;Sul/Sudoeste de Minas
+3162203;4530;Sul/Sudoeste de Minas
+3162203;4711;Sul/Sudoeste de Minas
+3162203;0111;Sul/Sudoeste de Minas
+3162203;0115;Sul/Sudoeste de Minas
+3162252;4520;Norte de Minas
+3162252;4530;Norte de Minas
+3162252;4711;Norte de Minas
+3162252;0111;Norte de Minas
+3162252;0115;Norte de Minas
+3162302;4520;Sul/Sudoeste de Minas
+3162302;4530;Sul/Sudoeste de Minas
+3162302;4711;Sul/Sudoeste de Minas
+3162302;0111;Sul/Sudoeste de Minas
+3162302;0115;Sul/Sudoeste de Minas
+3162401;4520;Norte de Minas
+3162401;4530;Norte de Minas
+3162401;4711;Norte de Minas
+3162401;0111;Norte de Minas
+3162401;0115;Norte de Minas
+3162450;4520;Norte de Minas
+3162450;4530;Norte de Minas
+3162450;4711;Norte de Minas
+3162450;0111;Norte de Minas
+3162450;0115;Norte de Minas
+3162500;4520;Campo das Vertentes
+3162500;4530;Campo das Vertentes
+3162500;4711;Campo das Vertentes
+3162500;0111;Campo das Vertentes
+3162500;0115;Campo das Vertentes
+3162559;4520;Zona da Mata
+3162559;4530;Zona da Mata
+3162559;4711;Zona da Mata
+3162559;0111;Zona da Mata
+3162559;0115;Zona da Mata
+3162575;4520;Vale do Rio Doce
+3162575;4530;Vale do Rio Doce
+3162575;4711;Vale do Rio Doce
+3162575;0111;Vale do Rio Doce
+3162575;0115;Vale do Rio Doce
+3162609;4520;Vale do Rio Doce
+3162609;4530;Vale do Rio Doce
+3162609;4711;Vale do Rio Doce
+3162609;0111;Vale do Rio Doce
+3162609;0115;Vale do Rio Doce
+3162658;4520;Norte de Minas
+3162658;4530;Norte de Minas
+3162658;4711;Norte de Minas
+3162658;0111;Norte de Minas
+3162658;0115;Norte de Minas
+3162708;4520;Norte de Minas
+3162708;4530;Norte de Minas
+3162708;4711;Norte de Minas
+3162708;0111;Norte de Minas
+3162708;0115;Norte de Minas
+3162807;4520;Vale do Rio Doce
+3162807;4530;Vale do Rio Doce
+3162807;4711;Vale do Rio Doce
+3162807;0111;Vale do Rio Doce
+3162807;0115;Vale do Rio Doce
+3162906;4520;Zona da Mata
+3162906;4530;Zona da Mata
+3162906;4711;Zona da Mata
+3162906;0111;Zona da Mata
+3162906;0115;Zona da Mata
+3162922;4520;Metropolitana de Belo Horizonte
+3162922;4530;Metropolitana de Belo Horizonte
+3162922;4711;Metropolitana de Belo Horizonte
+3162922;0111;Metropolitana de Belo Horizonte
+3162922;0115;Metropolitana de Belo Horizonte
+3162948;4520;Sul/Sudoeste de Minas
+3162948;4530;Sul/Sudoeste de Minas
+3162948;4711;Sul/Sudoeste de Minas
+3162948;0111;Sul/Sudoeste de Minas
+3162948;0115;Sul/Sudoeste de Minas
+3162955;4520;Metropolitana de Belo Horizonte
+3162955;4530;Metropolitana de Belo Horizonte
+3162955;4711;Metropolitana de Belo Horizonte
+3162955;0111;Metropolitana de Belo Horizonte
+3162955;0115;Metropolitana de Belo Horizonte
+3163003;4520;Vale do Rio Doce
+3163003;4530;Vale do Rio Doce
+3163003;4711;Vale do Rio Doce
+3163003;0111;Vale do Rio Doce
+3163003;0115;Vale do Rio Doce
+3163102;4520;Metropolitana de Belo Horizonte
+3163102;4530;Metropolitana de Belo Horizonte
+3163102;4711;Metropolitana de Belo Horizonte
+3163102;0111;Metropolitana de Belo Horizonte
+3163102;0115;Metropolitana de Belo Horizonte
+3163201;4520;Sul/Sudoeste de Minas
+3163201;4530;Sul/Sudoeste de Minas
+3163201;4711;Sul/Sudoeste de Minas
+3163201;0111;Sul/Sudoeste de Minas
+3163201;0115;Sul/Sudoeste de Minas
+3163300;4520;Vale do Rio Doce
+3163300;4530;Vale do Rio Doce
+3163300;4711;Vale do Rio Doce
+3163300;0111;Vale do Rio Doce
+3163300;0115;Vale do Rio Doce
+3163409;4520;Metropolitana de Belo Horizonte
+3163409;4530;Metropolitana de Belo Horizonte
+3163409;4711;Metropolitana de Belo Horizonte
+3163409;0111;Metropolitana de Belo Horizonte
+3163409;0115;Metropolitana de Belo Horizonte
+3163508;4520;Vale do Rio Doce
+3163508;4530;Vale do Rio Doce
+3163508;4711;Vale do Rio Doce
+3163508;0111;Vale do Rio Doce
+3163508;0115;Vale do Rio Doce
+3163607;4520;Zona da Mata
+3163607;4530;Zona da Mata
+3163607;4711;Zona da Mata
+3163607;0111;Zona da Mata
+3163607;0115;Zona da Mata
+3163706;4520;Sul/Sudoeste de Minas
+3163706;4530;Sul/Sudoeste de Minas
+3163706;4711;Sul/Sudoeste de Minas
+3163706;0111;Sul/Sudoeste de Minas
+3163706;0115;Sul/Sudoeste de Minas
+3163805;4520;Zona da Mata
+3163805;4530;Zona da Mata
+3163805;4711;Zona da Mata
+3163805;0111;Zona da Mata
+3163805;0115;Zona da Mata
+3163904;4520;Sul/Sudoeste de Minas
+3163904;4530;Sul/Sudoeste de Minas
+3163904;4711;Sul/Sudoeste de Minas
+3163904;0111;Sul/Sudoeste de Minas
+3163904;0115;Sul/Sudoeste de Minas
+3164001;4520;Zona da Mata
+3164001;4530;Zona da Mata
+3164001;4711;Zona da Mata
+3164001;0111;Zona da Mata
+3164001;0115;Zona da Mata
+3164100;4520;Vale do Rio Doce
+3164100;4530;Vale do Rio Doce
+3164100;4711;Vale do Rio Doce
+3164100;0111;Vale do Rio Doce
+3164100;0115;Vale do Rio Doce
+3164209;4520;Norte de Minas
+3164209;4530;Norte de Minas
+3164209;4711;Norte de Minas
+3164209;0111;Norte de Minas
+3164209;0115;Norte de Minas
+3164308;4520;Oeste de Minas
+3164308;4530;Oeste de Minas
+3164308;4711;Oeste de Minas
+3164308;0111;Oeste de Minas
+3164308;0115;Oeste de Minas
+3164407;4520;Sul/Sudoeste de Minas
+3164407;4530;Sul/Sudoeste de Minas
+3164407;4711;Sul/Sudoeste de Minas
+3164407;0111;Sul/Sudoeste de Minas
+3164407;0115;Sul/Sudoeste de Minas
+3164431;4520;Zona da Mata
+3164431;4530;Zona da Mata
+3164431;4711;Zona da Mata
+3164431;0111;Zona da Mata
+3164431;0115;Zona da Mata
+3164472;4520;Vale do Rio Doce
+3164472;4530;Vale do Rio Doce
+3164472;4711;Vale do Rio Doce
+3164472;0111;Vale do Rio Doce
+3164472;0115;Vale do Rio Doce
+3164506;4520;Vale do Rio Doce
+3164506;4530;Vale do Rio Doce
+3164506;4711;Vale do Rio Doce
+3164506;0111;Vale do Rio Doce
+3164506;0115;Vale do Rio Doce
+3164605;4520;Oeste de Minas
+3164605;4530;Oeste de Minas
+3164605;4711;Oeste de Minas
+3164605;0111;Oeste de Minas
+3164605;0115;Oeste de Minas
+3164704;4520;Sul/Sudoeste de Minas
+3164704;4530;Sul/Sudoeste de Minas
+3164704;4711;Sul/Sudoeste de Minas
+3164704;0111;Sul/Sudoeste de Minas
+3164704;0115;Sul/Sudoeste de Minas
+3164803;4520;Metropolitana de Belo Horizonte
+3164803;4530;Metropolitana de Belo Horizonte
+3164803;4711;Metropolitana de Belo Horizonte
+3164803;0111;Metropolitana de Belo Horizonte
+3164803;0115;Metropolitana de Belo Horizonte
+3164902;4520;Sul/Sudoeste de Minas
+3164902;4530;Sul/Sudoeste de Minas
+3164902;4711;Sul/Sudoeste de Minas
+3164902;0111;Sul/Sudoeste de Minas
+3164902;0115;Sul/Sudoeste de Minas
+3165008;4520;Campo das Vertentes
+3165008;4530;Campo das Vertentes
+3165008;4711;Campo das Vertentes
+3165008;0111;Campo das Vertentes
+3165008;0115;Campo das Vertentes
+3165107;4520;Sul/Sudoeste de Minas
+3165107;4530;Sul/Sudoeste de Minas
+3165107;4711;Sul/Sudoeste de Minas
+3165107;0111;Sul/Sudoeste de Minas
+3165107;0115;Sul/Sudoeste de Minas
+3165206;4520;Sul/Sudoeste de Minas
+3165206;4530;Sul/Sudoeste de Minas
+3165206;4711;Sul/Sudoeste de Minas
+3165206;0111;Sul/Sudoeste de Minas
+3165206;0115;Sul/Sudoeste de Minas
+3165305;4520;Sul/Sudoeste de Minas
+3165305;4530;Sul/Sudoeste de Minas
+3165305;4711;Sul/Sudoeste de Minas
+3165305;0111;Sul/Sudoeste de Minas
+3165305;0115;Sul/Sudoeste de Minas
+3165404;4520;Sul/Sudoeste de Minas
+3165404;4530;Sul/Sudoeste de Minas
+3165404;4711;Sul/Sudoeste de Minas
+3165404;0111;Sul/Sudoeste de Minas
+3165404;0115;Sul/Sudoeste de Minas
+3165503;4520;Vale do Rio Doce
+3165503;4530;Vale do Rio Doce
+3165503;4711;Vale do Rio Doce
+3165503;0111;Vale do Rio Doce
+3165503;0115;Vale do Rio Doce
+3165537;4520;Metropolitana de Belo Horizonte
+3165537;4530;Metropolitana de Belo Horizonte
+3165537;4711;Metropolitana de Belo Horizonte
+3165537;0111;Metropolitana de Belo Horizonte
+3165537;0115;Metropolitana de Belo Horizonte
+3165552;4520;Vale do Mucuri
+3165552;4530;Vale do Mucuri
+3165552;4711;Vale do Mucuri
+3165552;0111;Vale do Mucuri
+3165552;0115;Vale do Mucuri
+3165560;4520;Zona da Mata
+3165560;4530;Zona da Mata
+3165560;4711;Zona da Mata
+3165560;0111;Zona da Mata
+3165560;0115;Zona da Mata
+3165578;4520;Sul/Sudoeste de Minas
+3165578;4530;Sul/Sudoeste de Minas
+3165578;4711;Sul/Sudoeste de Minas
+3165578;0111;Sul/Sudoeste de Minas
+3165578;0115;Sul/Sudoeste de Minas
+3165602;4520;Zona da Mata
+3165602;4530;Zona da Mata
+3165602;4711;Zona da Mata
+3165602;0111;Zona da Mata
+3165602;0115;Zona da Mata
+3165701;4520;Zona da Mata
+3165701;4530;Zona da Mata
+3165701;4711;Zona da Mata
+3165701;0111;Zona da Mata
+3165701;0115;Zona da Mata
+3165800;4520;Sul/Sudoeste de Minas
+3165800;4530;Sul/Sudoeste de Minas
+3165800;4711;Sul/Sudoeste de Minas
+3165800;0111;Sul/Sudoeste de Minas
+3165800;0115;Sul/Sudoeste de Minas
+3165909;4520;Jequitinhonha
+3165909;4530;Jequitinhonha
+3165909;4711;Jequitinhonha
+3165909;0111;Jequitinhonha
+3165909;0115;Jequitinhonha
+3166006;4520;Zona da Mata
+3166006;4530;Zona da Mata
+3166006;4711;Zona da Mata
+3166006;0111;Zona da Mata
+3166006;0115;Zona da Mata
+3166105;4520;Vale do Rio Doce
+3166105;4530;Vale do Rio Doce
+3166105;4711;Vale do Rio Doce
+3166105;0111;Vale do Rio Doce
+3166105;0115;Vale do Rio Doce
+3166204;4520;Campo das Vertentes
+3166204;4530;Campo das Vertentes
+3166204;4711;Campo das Vertentes
+3166204;0111;Campo das Vertentes
+3166204;0115;Campo das Vertentes
+3166303;4520;Zona da Mata
+3166303;4530;Zona da Mata
+3166303;4711;Zona da Mata
+3166303;0111;Zona da Mata
+3166303;0115;Zona da Mata
+3166402;4520;Sul/Sudoeste de Minas
+3166402;4530;Sul/Sudoeste de Minas
+3166402;4711;Sul/Sudoeste de Minas
+3166402;0111;Sul/Sudoeste de Minas
+3166402;0115;Sul/Sudoeste de Minas
+3166501;4520;Metropolitana de Belo Horizonte
+3166501;4530;Metropolitana de Belo Horizonte
+3166501;4711;Metropolitana de Belo Horizonte
+3166501;0111;Metropolitana de Belo Horizonte
+3166501;0115;Metropolitana de Belo Horizonte
+3166600;4520;Central Mineira
+3166600;4530;Central Mineira
+3166600;4711;Central Mineira
+3166600;0111;Central Mineira
+3166600;0115;Central Mineira
+3166709;4520;Vale do Mucuri
+3166709;4530;Vale do Mucuri
+3166709;4711;Vale do Mucuri
+3166709;0111;Vale do Mucuri
+3166709;0115;Vale do Mucuri
+3166808;4520;Triângulo Mineiro/Alto Paranaíba
+3166808;4530;Triângulo Mineiro/Alto Paranaíba
+3166808;4711;Triângulo Mineiro/Alto Paranaíba
+3166808;0111;Triângulo Mineiro/Alto Paranaíba
+3166808;0115;Triângulo Mineiro/Alto Paranaíba
+3166907;4520;Sul/Sudoeste de Minas
+3166907;4530;Sul/Sudoeste de Minas
+3166907;4711;Sul/Sudoeste de Minas
+3166907;0111;Sul/Sudoeste de Minas
+3166907;0115;Sul/Sudoeste de Minas
+3166956;4520;Norte de Minas
+3166956;4530;Norte de Minas
+3166956;4711;Norte de Minas
+3166956;0111;Norte de Minas
+3166956;0115;Norte de Minas
+3167004;4520;Sul/Sudoeste de Minas
+3167004;4530;Sul/Sudoeste de Minas
+3167004;4711;Sul/Sudoeste de Minas
+3167004;0111;Sul/Sudoeste de Minas
+3167004;0115;Sul/Sudoeste de Minas
+3167103;4520;Metropolitana de Belo Horizonte
+3167103;4530;Metropolitana de Belo Horizonte
+3167103;4711;Metropolitana de Belo Horizonte
+3167103;0111;Metropolitana de Belo Horizonte
+3167103;0115;Metropolitana de Belo Horizonte
+3167202;4520;Metropolitana de Belo Horizonte
+3167202;4530;Metropolitana de Belo Horizonte
+3167202;4711;Metropolitana de Belo Horizonte
+3167202;0111;Metropolitana de Belo Horizonte
+3167202;0115;Metropolitana de Belo Horizonte
+3167301;4520;Zona da Mata
+3167301;4530;Zona da Mata
+3167301;4711;Zona da Mata
+3167301;0111;Zona da Mata
+3167301;0115;Zona da Mata
+3167400;4520;Sul/Sudoeste de Minas
+3167400;4530;Sul/Sudoeste de Minas
+3167400;4711;Sul/Sudoeste de Minas
+3167400;0111;Sul/Sudoeste de Minas
+3167400;0115;Sul/Sudoeste de Minas
+3167509;4520;Zona da Mata
+3167509;4530;Zona da Mata
+3167509;4711;Zona da Mata
+3167509;0111;Zona da Mata
+3167509;0115;Zona da Mata
+3167608;4520;Zona da Mata
+3167608;4530;Zona da Mata
+3167608;4711;Zona da Mata
+3167608;0111;Zona da Mata
+3167608;0115;Zona da Mata
+3167707;4520;Vale do Rio Doce
+3167707;4530;Vale do Rio Doce
+3167707;4711;Vale do Rio Doce
+3167707;0111;Vale do Rio Doce
+3167707;0115;Vale do Rio Doce
+3167806;4520;Sul/Sudoeste de Minas
+3167806;4530;Sul/Sudoeste de Minas
+3167806;4711;Sul/Sudoeste de Minas
+3167806;0111;Sul/Sudoeste de Minas
+3167806;0115;Sul/Sudoeste de Minas
+3167905;4520;Zona da Mata
+3167905;4530;Zona da Mata
+3167905;4711;Zona da Mata
+3167905;0111;Zona da Mata
+3167905;0115;Zona da Mata
+3168002;4520;Norte de Minas
+3168002;4530;Norte de Minas
+3168002;4711;Norte de Minas
+3168002;0111;Norte de Minas
+3168002;0115;Norte de Minas
+3168051;4520;Vale do Rio Doce
+3168051;4530;Vale do Rio Doce
+3168051;4711;Vale do Rio Doce
+3168051;0111;Vale do Rio Doce
+3168051;0115;Vale do Rio Doce
+3168101;4520;Triângulo Mineiro/Alto Paranaíba
+3168101;4530;Triângulo Mineiro/Alto Paranaíba
+3168101;4711;Triângulo Mineiro/Alto Paranaíba
+3168101;0111;Triângulo Mineiro/Alto Paranaíba
+3168101;0115;Triângulo Mineiro/Alto Paranaíba
+3168200;4520;Oeste de Minas
+3168200;4530;Oeste de Minas
+3168200;4711;Oeste de Minas
+3168200;0111;Oeste de Minas
+3168200;0115;Oeste de Minas
+3168309;4520;Metropolitana de Belo Horizonte
+3168309;4530;Metropolitana de Belo Horizonte
+3168309;4711;Metropolitana de Belo Horizonte
+3168309;0111;Metropolitana de Belo Horizonte
+3168309;0115;Metropolitana de Belo Horizonte
+3168408;4520;Vale do Rio Doce
+3168408;4530;Vale do Rio Doce
+3168408;4711;Vale do Rio Doce
+3168408;0111;Vale do Rio Doce
+3168408;0115;Vale do Rio Doce
+3168507;4520;Zona da Mata
+3168507;4530;Zona da Mata
+3168507;4711;Zona da Mata
+3168507;0111;Zona da Mata
+3168507;0115;Zona da Mata
+3168606;4520;Vale do Mucuri
+3168606;4530;Vale do Mucuri
+3168606;4711;Vale do Mucuri
+3168606;0111;Vale do Mucuri
+3168606;0115;Vale do Mucuri
+3168705;4520;Vale do Rio Doce
+3168705;4530;Vale do Rio Doce
+3168705;4711;Vale do Rio Doce
+3168705;0111;Vale do Rio Doce
+3168705;0115;Vale do Rio Doce
+3168804;4520;Campo das Vertentes
+3168804;4530;Campo das Vertentes
+3168804;4711;Campo das Vertentes
+3168804;0111;Campo das Vertentes
+3168804;0115;Campo das Vertentes
+3168903;4520;Triângulo Mineiro/Alto Paranaíba
+3168903;4530;Triângulo Mineiro/Alto Paranaíba
+3168903;4711;Triângulo Mineiro/Alto Paranaíba
+3168903;0111;Triângulo Mineiro/Alto Paranaíba
+3168903;0115;Triângulo Mineiro/Alto Paranaíba
+3169000;4520;Zona da Mata
+3169000;4530;Zona da Mata
+3169000;4711;Zona da Mata
+3169000;0111;Zona da Mata
+3169000;0115;Zona da Mata
+3169059;4520;Sul/Sudoeste de Minas
+3169059;4530;Sul/Sudoeste de Minas
+3169059;4711;Sul/Sudoeste de Minas
+3169059;0111;Sul/Sudoeste de Minas
+3169059;0115;Sul/Sudoeste de Minas
+3169109;4520;Sul/Sudoeste de Minas
+3169109;4530;Sul/Sudoeste de Minas
+3169109;4711;Sul/Sudoeste de Minas
+3169109;0111;Sul/Sudoeste de Minas
+3169109;0115;Sul/Sudoeste de Minas
+3169208;4520;Zona da Mata
+3169208;4530;Zona da Mata
+3169208;4711;Zona da Mata
+3169208;0111;Zona da Mata
+3169208;0115;Zona da Mata
+3169307;4520;Sul/Sudoeste de Minas
+3169307;4530;Sul/Sudoeste de Minas
+3169307;4711;Sul/Sudoeste de Minas
+3169307;0111;Sul/Sudoeste de Minas
+3169307;0115;Sul/Sudoeste de Minas
+3169356;4520;Central Mineira
+3169356;4530;Central Mineira
+3169356;4711;Central Mineira
+3169356;0111;Central Mineira
+3169356;0115;Central Mineira
+3169406;4520;Sul/Sudoeste de Minas
+3169406;4530;Sul/Sudoeste de Minas
+3169406;4711;Sul/Sudoeste de Minas
+3169406;0111;Sul/Sudoeste de Minas
+3169406;0115;Sul/Sudoeste de Minas
+3169505;4520;Vale do Rio Doce
+3169505;4530;Vale do Rio Doce
+3169505;4711;Vale do Rio Doce
+3169505;0111;Vale do Rio Doce
+3169505;0115;Vale do Rio Doce
+3169604;4520;Triângulo Mineiro/Alto Paranaíba
+3169604;4530;Triângulo Mineiro/Alto Paranaíba
+3169604;4711;Triângulo Mineiro/Alto Paranaíba
+3169604;0111;Triângulo Mineiro/Alto Paranaíba
+3169604;0115;Triângulo Mineiro/Alto Paranaíba
+3169703;4520;Jequitinhonha
+3169703;4530;Jequitinhonha
+3169703;4711;Jequitinhonha
+3169703;0111;Jequitinhonha
+3169703;0115;Jequitinhonha
+3169802;4520;Sul/Sudoeste de Minas
+3169802;4530;Sul/Sudoeste de Minas
+3169802;4711;Sul/Sudoeste de Minas
+3169802;0111;Sul/Sudoeste de Minas
+3169802;0115;Sul/Sudoeste de Minas
+3169901;4520;Zona da Mata
+3169901;4530;Zona da Mata
+3169901;4711;Zona da Mata
+3169901;0111;Zona da Mata
+3169901;0115;Zona da Mata
+3170008;4520;Norte de Minas
+3170008;4530;Norte de Minas
+3170008;4711;Norte de Minas
+3170008;0111;Norte de Minas
+3170008;0115;Norte de Minas
+3170057;4520;Vale do Rio Doce
+3170057;4530;Vale do Rio Doce
+3170057;4711;Vale do Rio Doce
+3170057;0111;Vale do Rio Doce
+3170057;0115;Vale do Rio Doce
+3170107;4520;Triângulo Mineiro/Alto Paranaíba
+3170107;4530;Triângulo Mineiro/Alto Paranaíba
+3170107;4711;Triângulo Mineiro/Alto Paranaíba
+3170107;0111;Triângulo Mineiro/Alto Paranaíba
+3170107;0115;Triângulo Mineiro/Alto Paranaíba
+3170206;4520;Triângulo Mineiro/Alto Paranaíba
+3170206;4530;Triângulo Mineiro/Alto Paranaíba
+3170206;4711;Triângulo Mineiro/Alto Paranaíba
+3170206;0111;Triângulo Mineiro/Alto Paranaíba
+3170206;0115;Triângulo Mineiro/Alto Paranaíba
+3170305;4520;Vale do Mucuri
+3170305;4530;Vale do Mucuri
+3170305;4711;Vale do Mucuri
+3170305;0111;Vale do Mucuri
+3170305;0115;Vale do Mucuri
+3170404;4520;Noroeste de Minas
+3170404;4530;Noroeste de Minas
+3170404;4711;Noroeste de Minas
+3170404;0111;Noroeste de Minas
+3170404;0115;Noroeste de Minas
+3170438;4520;Triângulo Mineiro/Alto Paranaíba
+3170438;4530;Triângulo Mineiro/Alto Paranaíba
+3170438;4711;Triângulo Mineiro/Alto Paranaíba
+3170438;0111;Triângulo Mineiro/Alto Paranaíba
+3170438;0115;Triângulo Mineiro/Alto Paranaíba
+3170479;4520;Noroeste de Minas
+3170479;4530;Noroeste de Minas
+3170479;4711;Noroeste de Minas
+3170479;0111;Noroeste de Minas
+3170479;0115;Noroeste de Minas
+3170503;4520;Zona da Mata
+3170503;4530;Zona da Mata
+3170503;4711;Zona da Mata
+3170503;0111;Zona da Mata
+3170503;0115;Zona da Mata
+3170529;4520;Norte de Minas
+3170529;4530;Norte de Minas
+3170529;4711;Norte de Minas
+3170529;0111;Norte de Minas
+3170529;0115;Norte de Minas
+3170578;4520;Vale do Rio Doce
+3170578;4530;Vale do Rio Doce
+3170578;4711;Vale do Rio Doce
+3170578;0111;Vale do Rio Doce
+3170578;0115;Vale do Rio Doce
+3170602;4520;Oeste de Minas
+3170602;4530;Oeste de Minas
+3170602;4711;Oeste de Minas
+3170602;0111;Oeste de Minas
+3170602;0115;Oeste de Minas
+3170651;4520;Norte de Minas
+3170651;4530;Norte de Minas
+3170651;4711;Norte de Minas
+3170651;0111;Norte de Minas
+3170651;0115;Norte de Minas
+3170701;4520;Sul/Sudoeste de Minas
+3170701;4530;Sul/Sudoeste de Minas
+3170701;4711;Sul/Sudoeste de Minas
+3170701;0111;Sul/Sudoeste de Minas
+3170701;0115;Sul/Sudoeste de Minas
+3170750;4520;Noroeste de Minas
+3170750;4530;Noroeste de Minas
+3170750;4711;Noroeste de Minas
+3170750;0111;Noroeste de Minas
+3170750;0115;Noroeste de Minas
+3170800;4520;Norte de Minas
+3170800;4530;Norte de Minas
+3170800;4711;Norte de Minas
+3170800;0111;Norte de Minas
+3170800;0115;Norte de Minas
+3170909;4520;Norte de Minas
+3170909;4530;Norte de Minas
+3170909;4711;Norte de Minas
+3170909;0111;Norte de Minas
+3170909;0115;Norte de Minas
+3171006;4520;Noroeste de Minas
+3171006;4530;Noroeste de Minas
+3171006;4711;Noroeste de Minas
+3171006;0111;Noroeste de Minas
+3171006;0115;Noroeste de Minas
+3171030;4520;Norte de Minas
+3171030;4530;Norte de Minas
+3171030;4711;Norte de Minas
+3171030;0111;Norte de Minas
+3171030;0115;Norte de Minas
+3171071;4520;Jequitinhonha
+3171071;4530;Jequitinhonha
+3171071;4711;Jequitinhonha
+3171071;0111;Jequitinhonha
+3171071;0115;Jequitinhonha
+3171105;4520;Triângulo Mineiro/Alto Paranaíba
+3171105;4530;Triângulo Mineiro/Alto Paranaíba
+3171105;4711;Triângulo Mineiro/Alto Paranaíba
+3171105;0111;Triângulo Mineiro/Alto Paranaíba
+3171105;0115;Triângulo Mineiro/Alto Paranaíba
+3171154;4520;Zona da Mata
+3171154;4530;Zona da Mata
+3171154;4711;Zona da Mata
+3171154;0111;Zona da Mata
+3171154;0115;Zona da Mata
+3171204;4520;Metropolitana de Belo Horizonte
+3171204;4530;Metropolitana de Belo Horizonte
+3171204;4711;Metropolitana de Belo Horizonte
+3171204;0111;Metropolitana de Belo Horizonte
+3171204;0115;Metropolitana de Belo Horizonte
+3171303;4520;Zona da Mata
+3171303;4530;Zona da Mata
+3171303;4711;Zona da Mata
+3171303;0111;Zona da Mata
+3171303;0115;Zona da Mata
+3171402;4520;Zona da Mata
+3171402;4530;Zona da Mata
+3171402;4711;Zona da Mata
+3171402;0111;Zona da Mata
+3171402;0115;Zona da Mata
+3171501;4520;Vale do Rio Doce
+3171501;4530;Vale do Rio Doce
+3171501;4711;Vale do Rio Doce
+3171501;0111;Vale do Rio Doce
+3171501;0115;Vale do Rio Doce
+3171600;4520;Jequitinhonha
+3171600;4530;Jequitinhonha
+3171600;4711;Jequitinhonha
+3171600;0111;Jequitinhonha
+3171600;0115;Jequitinhonha
+3171709;4520;Sul/Sudoeste de Minas
+3171709;4530;Sul/Sudoeste de Minas
+3171709;4711;Sul/Sudoeste de Minas
+3171709;0111;Sul/Sudoeste de Minas
+3171709;0115;Sul/Sudoeste de Minas
+3171808;4520;Vale do Rio Doce
+3171808;4530;Vale do Rio Doce
+3171808;4711;Vale do Rio Doce
+3171808;0111;Vale do Rio Doce
+3171808;0115;Vale do Rio Doce
+3171907;4520;Vale do Rio Doce
+3171907;4530;Vale do Rio Doce
+3171907;4711;Vale do Rio Doce
+3171907;0111;Vale do Rio Doce
+3171907;0115;Vale do Rio Doce
+3172004;4520;Zona da Mata
+3172004;4530;Zona da Mata
+3172004;4711;Zona da Mata
+3172004;0111;Zona da Mata
+3172004;0115;Zona da Mata
+3172103;4520;Zona da Mata
+3172103;4530;Zona da Mata
+3172103;4711;Zona da Mata
+3172103;0111;Zona da Mata
+3172103;0115;Zona da Mata
+3172202;4520;Sul/Sudoeste de Minas
+3172202;4530;Sul/Sudoeste de Minas
+3172202;4711;Sul/Sudoeste de Minas
+3172202;0111;Sul/Sudoeste de Minas
+3172202;0115;Sul/Sudoeste de Minas
+3200102;4520;Central Espírito-santense
+3200102;4530;Central Espírito-santense
+3200102;4711;Central Espírito-santense
+3200102;0111;Central Espírito-santense
+3200102;0115;Central Espírito-santense
+3200136;4520;Noroeste Espírito-santense
+3200136;4530;Noroeste Espírito-santense
+3200136;4711;Noroeste Espírito-santense
+3200136;0111;Noroeste Espírito-santense
+3200136;0115;Noroeste Espírito-santense
+3200169;4520;Noroeste Espírito-santense
+3200169;4530;Noroeste Espírito-santense
+3200169;4711;Noroeste Espírito-santense
+3200169;0111;Noroeste Espírito-santense
+3200169;0115;Noroeste Espírito-santense
+3200201;4520;Sul Espírito-santense
+3200201;4530;Sul Espírito-santense
+3200201;4711;Sul Espírito-santense
+3200201;0111;Sul Espírito-santense
+3200201;0115;Sul Espírito-santense
+3200300;4520;Central Espírito-santense
+3200300;4530;Central Espírito-santense
+3200300;4711;Central Espírito-santense
+3200300;0111;Central Espírito-santense
+3200300;0115;Central Espírito-santense
+3200359;4520;Noroeste Espírito-santense
+3200359;4530;Noroeste Espírito-santense
+3200359;4711;Noroeste Espírito-santense
+3200359;0111;Noroeste Espírito-santense
+3200359;0115;Noroeste Espírito-santense
+3200409;4520;Central Espírito-santense
+3200409;4530;Central Espírito-santense
+3200409;4711;Central Espírito-santense
+3200409;0111;Central Espírito-santense
+3200409;0115;Central Espírito-santense
+3200508;4520;Sul Espírito-santense
+3200508;4530;Sul Espírito-santense
+3200508;4711;Sul Espírito-santense
+3200508;0111;Sul Espírito-santense
+3200508;0115;Sul Espírito-santense
+3200607;4520;Litoral Norte Espírito-santense
+3200607;4530;Litoral Norte Espírito-santense
+3200607;4711;Litoral Norte Espírito-santense
+3200607;0111;Litoral Norte Espírito-santense
+3200607;0115;Litoral Norte Espírito-santense
+3200706;4520;Sul Espírito-santense
+3200706;4530;Sul Espírito-santense
+3200706;4711;Sul Espírito-santense
+3200706;0111;Sul Espírito-santense
+3200706;0115;Sul Espírito-santense
+3200805;4520;Noroeste Espírito-santense
+3200805;4530;Noroeste Espírito-santense
+3200805;4711;Noroeste Espírito-santense
+3200805;0111;Noroeste Espírito-santense
+3200805;0115;Noroeste Espírito-santense
+3200904;4520;Noroeste Espírito-santense
+3200904;4530;Noroeste Espírito-santense
+3200904;4711;Noroeste Espírito-santense
+3200904;0111;Noroeste Espírito-santense
+3200904;0115;Noroeste Espírito-santense
+3201001;4520;Noroeste Espírito-santense
+3201001;4530;Noroeste Espírito-santense
+3201001;4711;Noroeste Espírito-santense
+3201001;0111;Noroeste Espírito-santense
+3201001;0115;Noroeste Espírito-santense
+3201100;4520;Sul Espírito-santense
+3201100;4530;Sul Espírito-santense
+3201100;4711;Sul Espírito-santense
+3201100;0111;Sul Espírito-santense
+3201100;0115;Sul Espírito-santense
+3201159;4520;Central Espírito-santense
+3201159;4530;Central Espírito-santense
+3201159;4711;Central Espírito-santense
+3201159;0111;Central Espírito-santense
+3201159;0115;Central Espírito-santense
+3201209;4520;Sul Espírito-santense
+3201209;4530;Sul Espírito-santense
+3201209;4711;Sul Espírito-santense
+3201209;0111;Sul Espírito-santense
+3201209;0115;Sul Espírito-santense
+3201308;4520;Central Espírito-santense
+3201308;4530;Central Espírito-santense
+3201308;4711;Central Espírito-santense
+3201308;0111;Central Espírito-santense
+3201308;0115;Central Espírito-santense
+3201407;4520;Sul Espírito-santense
+3201407;4530;Sul Espírito-santense
+3201407;4711;Sul Espírito-santense
+3201407;0111;Sul Espírito-santense
+3201407;0115;Sul Espírito-santense
+3201506;4520;Noroeste Espírito-santense
+3201506;4530;Noroeste Espírito-santense
+3201506;4711;Noroeste Espírito-santense
+3201506;0111;Noroeste Espírito-santense
+3201506;0115;Noroeste Espírito-santense
+3201605;4520;Litoral Norte Espírito-santense
+3201605;4530;Litoral Norte Espírito-santense
+3201605;4711;Litoral Norte Espírito-santense
+3201605;0111;Litoral Norte Espírito-santense
+3201605;0115;Litoral Norte Espírito-santense
+3201704;4520;Central Espírito-santense
+3201704;4530;Central Espírito-santense
+3201704;4711;Central Espírito-santense
+3201704;0111;Central Espírito-santense
+3201704;0115;Central Espírito-santense
+3201803;4520;Sul Espírito-santense
+3201803;4530;Sul Espírito-santense
+3201803;4711;Sul Espírito-santense
+3201803;0111;Sul Espírito-santense
+3201803;0115;Sul Espírito-santense
+3201902;4520;Central Espírito-santense
+3201902;4530;Central Espírito-santense
+3201902;4711;Central Espírito-santense
+3201902;0111;Central Espírito-santense
+3201902;0115;Central Espírito-santense
+3202009;4520;Sul Espírito-santense
+3202009;4530;Sul Espírito-santense
+3202009;4711;Sul Espírito-santense
+3202009;0111;Sul Espírito-santense
+3202009;0115;Sul Espírito-santense
+3202108;4520;Noroeste Espírito-santense
+3202108;4530;Noroeste Espírito-santense
+3202108;4711;Noroeste Espírito-santense
+3202108;0111;Noroeste Espírito-santense
+3202108;0115;Noroeste Espírito-santense
+3202207;4520;Litoral Norte Espírito-santense
+3202207;4530;Litoral Norte Espírito-santense
+3202207;4711;Litoral Norte Espírito-santense
+3202207;0111;Litoral Norte Espírito-santense
+3202207;0115;Litoral Norte Espírito-santense
+3202256;4520;Noroeste Espírito-santense
+3202256;4530;Noroeste Espírito-santense
+3202256;4711;Noroeste Espírito-santense
+3202256;0111;Noroeste Espírito-santense
+3202256;0115;Noroeste Espírito-santense
+3202306;4520;Sul Espírito-santense
+3202306;4530;Sul Espírito-santense
+3202306;4711;Sul Espírito-santense
+3202306;0111;Sul Espírito-santense
+3202306;0115;Sul Espírito-santense
+3202405;4520;Central Espírito-santense
+3202405;4530;Central Espírito-santense
+3202405;4711;Central Espírito-santense
+3202405;0111;Central Espírito-santense
+3202405;0115;Central Espírito-santense
+3202454;4520;Sul Espírito-santense
+3202454;4530;Sul Espírito-santense
+3202454;4711;Sul Espírito-santense
+3202454;0111;Sul Espírito-santense
+3202454;0115;Sul Espírito-santense
+3202504;4520;Litoral Norte Espírito-santense
+3202504;4530;Litoral Norte Espírito-santense
+3202504;4711;Litoral Norte Espírito-santense
+3202504;0111;Litoral Norte Espírito-santense
+3202504;0115;Litoral Norte Espírito-santense
+3202553;4520;Sul Espírito-santense
+3202553;4530;Sul Espírito-santense
+3202553;4711;Sul Espírito-santense
+3202553;0111;Sul Espírito-santense
+3202553;0115;Sul Espírito-santense
+3202603;4520;Central Espírito-santense
+3202603;4530;Central Espírito-santense
+3202603;4711;Central Espírito-santense
+3202603;0111;Central Espírito-santense
+3202603;0115;Central Espírito-santense
+3202652;4520;Sul Espírito-santense
+3202652;4530;Sul Espírito-santense
+3202652;4711;Sul Espírito-santense
+3202652;0111;Sul Espírito-santense
+3202652;0115;Sul Espírito-santense
+3202702;4520;Central Espírito-santense
+3202702;4530;Central Espírito-santense
+3202702;4711;Central Espírito-santense
+3202702;0111;Central Espírito-santense
+3202702;0115;Central Espírito-santense
+3202801;4520;Sul Espírito-santense
+3202801;4530;Sul Espírito-santense
+3202801;4711;Sul Espírito-santense
+3202801;0111;Sul Espírito-santense
+3202801;0115;Sul Espírito-santense
+3202900;4520;Central Espírito-santense
+3202900;4530;Central Espírito-santense
+3202900;4711;Central Espírito-santense
+3202900;0111;Central Espírito-santense
+3202900;0115;Central Espírito-santense
+3203007;4520;Sul Espírito-santense
+3203007;4530;Sul Espírito-santense
+3203007;4711;Sul Espírito-santense
+3203007;0111;Sul Espírito-santense
+3203007;0115;Sul Espírito-santense
+3203056;4520;Litoral Norte Espírito-santense
+3203056;4530;Litoral Norte Espírito-santense
+3203056;4711;Litoral Norte Espírito-santense
+3203056;0111;Litoral Norte Espírito-santense
+3203056;0115;Litoral Norte Espírito-santense
+3203106;4520;Sul Espírito-santense
+3203106;4530;Sul Espírito-santense
+3203106;4711;Sul Espírito-santense
+3203106;0111;Sul Espírito-santense
+3203106;0115;Sul Espírito-santense
+3203130;4520;Litoral Norte Espírito-santense
+3203130;4530;Litoral Norte Espírito-santense
+3203130;4711;Litoral Norte Espírito-santense
+3203130;0111;Litoral Norte Espírito-santense
+3203130;0115;Litoral Norte Espírito-santense
+3203163;4520;Central Espírito-santense
+3203163;4530;Central Espírito-santense
+3203163;4711;Central Espírito-santense
+3203163;0111;Central Espírito-santense
+3203163;0115;Central Espírito-santense
+3203205;4520;Litoral Norte Espírito-santense
+3203205;4530;Litoral Norte Espírito-santense
+3203205;4711;Litoral Norte Espírito-santense
+3203205;0111;Litoral Norte Espírito-santense
+3203205;0115;Litoral Norte Espírito-santense
+3203304;4520;Noroeste Espírito-santense
+3203304;4530;Noroeste Espírito-santense
+3203304;4711;Noroeste Espírito-santense
+3203304;0111;Noroeste Espírito-santense
+3203304;0115;Noroeste Espírito-santense
+3203320;4520;Sul Espírito-santense
+3203320;4530;Sul Espírito-santense
+3203320;4711;Sul Espírito-santense
+3203320;0111;Sul Espírito-santense
+3203320;0115;Sul Espírito-santense
+3203346;4520;Central Espírito-santense
+3203346;4530;Central Espírito-santense
+3203346;4711;Central Espírito-santense
+3203346;0111;Central Espírito-santense
+3203346;0115;Central Espírito-santense
+3203353;4520;Noroeste Espírito-santense
+3203353;4530;Noroeste Espírito-santense
+3203353;4711;Noroeste Espírito-santense
+3203353;0111;Noroeste Espírito-santense
+3203353;0115;Noroeste Espírito-santense
+3203403;4520;Sul Espírito-santense
+3203403;4530;Sul Espírito-santense
+3203403;4711;Sul Espírito-santense
+3203403;0111;Sul Espírito-santense
+3203403;0115;Sul Espírito-santense
+3203502;4520;Litoral Norte Espírito-santense
+3203502;4530;Litoral Norte Espírito-santense
+3203502;4711;Litoral Norte Espírito-santense
+3203502;0111;Litoral Norte Espírito-santense
+3203502;0115;Litoral Norte Espírito-santense
+3203601;4520;Litoral Norte Espírito-santense
+3203601;4530;Litoral Norte Espírito-santense
+3203601;4711;Litoral Norte Espírito-santense
+3203601;0111;Litoral Norte Espírito-santense
+3203601;0115;Litoral Norte Espírito-santense
+3203700;4520;Sul Espírito-santense
+3203700;4530;Sul Espírito-santense
+3203700;4711;Sul Espírito-santense
+3203700;0111;Sul Espírito-santense
+3203700;0115;Sul Espírito-santense
+3203809;4520;Sul Espírito-santense
+3203809;4530;Sul Espírito-santense
+3203809;4711;Sul Espírito-santense
+3203809;0111;Sul Espírito-santense
+3203809;0115;Sul Espírito-santense
+3203908;4520;Noroeste Espírito-santense
+3203908;4530;Noroeste Espírito-santense
+3203908;4711;Noroeste Espírito-santense
+3203908;0111;Noroeste Espírito-santense
+3203908;0115;Noroeste Espírito-santense
+3204005;4520;Noroeste Espírito-santense
+3204005;4530;Noroeste Espírito-santense
+3204005;4711;Noroeste Espírito-santense
+3204005;0111;Noroeste Espírito-santense
+3204005;0115;Noroeste Espírito-santense
+3204054;4520;Litoral Norte Espírito-santense
+3204054;4530;Litoral Norte Espírito-santense
+3204054;4711;Litoral Norte Espírito-santense
+3204054;0111;Litoral Norte Espírito-santense
+3204054;0115;Litoral Norte Espírito-santense
+3204104;4520;Litoral Norte Espírito-santense
+3204104;4530;Litoral Norte Espírito-santense
+3204104;4711;Litoral Norte Espírito-santense
+3204104;0111;Litoral Norte Espírito-santense
+3204104;0115;Litoral Norte Espírito-santense
+3204203;4520;Central Espírito-santense
+3204203;4530;Central Espírito-santense
+3204203;4711;Central Espírito-santense
+3204203;0111;Central Espírito-santense
+3204203;0115;Central Espírito-santense
+3204252;4520;Litoral Norte Espírito-santense
+3204252;4530;Litoral Norte Espírito-santense
+3204252;4711;Litoral Norte Espírito-santense
+3204252;0111;Litoral Norte Espírito-santense
+3204252;0115;Litoral Norte Espírito-santense
+3204302;4520;Sul Espírito-santense
+3204302;4530;Sul Espírito-santense
+3204302;4711;Sul Espírito-santense
+3204302;0111;Sul Espírito-santense
+3204302;0115;Sul Espírito-santense
+3204351;4520;Litoral Norte Espírito-santense
+3204351;4530;Litoral Norte Espírito-santense
+3204351;4711;Litoral Norte Espírito-santense
+3204351;0111;Litoral Norte Espírito-santense
+3204351;0115;Litoral Norte Espírito-santense
+3204401;4520;Central Espírito-santense
+3204401;4530;Central Espírito-santense
+3204401;4711;Central Espírito-santense
+3204401;0111;Central Espírito-santense
+3204401;0115;Central Espírito-santense
+3204500;4520;Central Espírito-santense
+3204500;4530;Central Espírito-santense
+3204500;4711;Central Espírito-santense
+3204500;0111;Central Espírito-santense
+3204500;0115;Central Espírito-santense
+3204559;4520;Central Espírito-santense
+3204559;4530;Central Espírito-santense
+3204559;4711;Central Espírito-santense
+3204559;0111;Central Espírito-santense
+3204559;0115;Central Espírito-santense
+3204609;4520;Central Espírito-santense
+3204609;4530;Central Espírito-santense
+3204609;4711;Central Espírito-santense
+3204609;0111;Central Espírito-santense
+3204609;0115;Central Espírito-santense
+3204658;4520;Noroeste Espírito-santense
+3204658;4530;Noroeste Espírito-santense
+3204658;4711;Noroeste Espírito-santense
+3204658;0111;Noroeste Espírito-santense
+3204658;0115;Noroeste Espírito-santense
+3204708;4520;Noroeste Espírito-santense
+3204708;4530;Noroeste Espírito-santense
+3204708;4711;Noroeste Espírito-santense
+3204708;0111;Noroeste Espírito-santense
+3204708;0115;Noroeste Espírito-santense
+3204807;4520;Sul Espírito-santense
+3204807;4530;Sul Espírito-santense
+3204807;4711;Sul Espírito-santense
+3204807;0111;Sul Espírito-santense
+3204807;0115;Sul Espírito-santense
+3204906;4520;Litoral Norte Espírito-santense
+3204906;4530;Litoral Norte Espírito-santense
+3204906;4711;Litoral Norte Espírito-santense
+3204906;0111;Litoral Norte Espírito-santense
+3204906;0115;Litoral Norte Espírito-santense
+3204955;4520;Central Espírito-santense
+3204955;4530;Central Espírito-santense
+3204955;4711;Central Espírito-santense
+3204955;0111;Central Espírito-santense
+3204955;0115;Central Espírito-santense
+3205002;4520;Central Espírito-santense
+3205002;4530;Central Espírito-santense
+3205002;4711;Central Espírito-santense
+3205002;0111;Central Espírito-santense
+3205002;0115;Central Espírito-santense
+3205010;4520;Litoral Norte Espírito-santense
+3205010;4530;Litoral Norte Espírito-santense
+3205010;4711;Litoral Norte Espírito-santense
+3205010;0111;Litoral Norte Espírito-santense
+3205010;0115;Litoral Norte Espírito-santense
+3205036;4520;Sul Espírito-santense
+3205036;4530;Sul Espírito-santense
+3205036;4711;Sul Espírito-santense
+3205036;0111;Sul Espírito-santense
+3205036;0115;Sul Espírito-santense
+3205069;4520;Central Espírito-santense
+3205069;4530;Central Espírito-santense
+3205069;4711;Central Espírito-santense
+3205069;0111;Central Espírito-santense
+3205069;0115;Central Espírito-santense
+3205101;4520;Central Espírito-santense
+3205101;4530;Central Espírito-santense
+3205101;4711;Central Espírito-santense
+3205101;0111;Central Espírito-santense
+3205101;0115;Central Espírito-santense
+3205150;4520;Noroeste Espírito-santense
+3205150;4530;Noroeste Espírito-santense
+3205150;4711;Noroeste Espírito-santense
+3205150;0111;Noroeste Espírito-santense
+3205150;0115;Noroeste Espírito-santense
+3205176;4520;Noroeste Espírito-santense
+3205176;4530;Noroeste Espírito-santense
+3205176;4711;Noroeste Espírito-santense
+3205176;0111;Noroeste Espírito-santense
+3205176;0115;Noroeste Espírito-santense
+3205200;4520;Central Espírito-santense
+3205200;4530;Central Espírito-santense
+3205200;4711;Central Espírito-santense
+3205200;0111;Central Espírito-santense
+3205200;0115;Central Espírito-santense
+3205309;4520;Central Espírito-santense
+3205309;4530;Central Espírito-santense
+3205309;4711;Central Espírito-santense
+3205309;0111;Central Espírito-santense
+3205309;0115;Central Espírito-santense
+5200050;4520;Centro Goiano
+5200050;4530;Centro Goiano
+5200050;4711;Centro Goiano
+5200050;0111;Centro Goiano
+5200050;0115;Centro Goiano
+5200100;4520;Leste Goiano
+5200100;4530;Leste Goiano
+5200100;4711;Leste Goiano
+5200100;0111;Leste Goiano
+5200100;0115;Leste Goiano
+5200134;4520;Sul Goiano
+5200134;4530;Sul Goiano
+5200134;4711;Sul Goiano
+5200134;0111;Sul Goiano
+5200134;0115;Sul Goiano
+5200159;4520;Centro Goiano
+5200159;4530;Centro Goiano
+5200159;4711;Centro Goiano
+5200159;0111;Centro Goiano
+5200159;0115;Centro Goiano
+5200175;4520;Leste Goiano
+5200175;4530;Leste Goiano
+5200175;4711;Leste Goiano
+5200175;0111;Leste Goiano
+5200175;0115;Leste Goiano
+5200209;4520;Sul Goiano
+5200209;4530;Sul Goiano
+5200209;4711;Sul Goiano
+5200209;0111;Sul Goiano
+5200209;0115;Sul Goiano
+5200258;4520;Leste Goiano
+5200258;4530;Leste Goiano
+5200258;4711;Leste Goiano
+5200258;0111;Leste Goiano
+5200258;0115;Leste Goiano
+5200308;4520;Leste Goiano
+5200308;4530;Leste Goiano
+5200308;4711;Leste Goiano
+5200308;0111;Leste Goiano
+5200308;0115;Leste Goiano
+5200506;4520;Sul Goiano
+5200506;4530;Sul Goiano
+5200506;4711;Sul Goiano
+5200506;0111;Sul Goiano
+5200506;0115;Sul Goiano
+5200555;4520;Norte Goiano
+5200555;4530;Norte Goiano
+5200555;4711;Norte Goiano
+5200555;0111;Norte Goiano
+5200555;0115;Norte Goiano
+5200605;4520;Norte Goiano
+5200605;4530;Norte Goiano
+5200605;4711;Norte Goiano
+5200605;0111;Norte Goiano
+5200605;0115;Norte Goiano
+5200803;4520;Leste Goiano
+5200803;4530;Leste Goiano
+5200803;4711;Leste Goiano
+5200803;0111;Leste Goiano
+5200803;0115;Leste Goiano
+5200829;4520;Norte Goiano
+5200829;4530;Norte Goiano
+5200829;4711;Norte Goiano
+5200829;0111;Norte Goiano
+5200829;0115;Norte Goiano
+5200852;4520;Centro Goiano
+5200852;4530;Centro Goiano
+5200852;4711;Centro Goiano
+5200852;0111;Centro Goiano
+5200852;0115;Centro Goiano
+5200902;4520;Centro Goiano
+5200902;4530;Centro Goiano
+5200902;4711;Centro Goiano
+5200902;0111;Centro Goiano
+5200902;0115;Centro Goiano
+5201108;4520;Centro Goiano
+5201108;4530;Centro Goiano
+5201108;4711;Centro Goiano
+5201108;0111;Centro Goiano
+5201108;0115;Centro Goiano
+5201207;4520;Sul Goiano
+5201207;4530;Sul Goiano
+5201207;4711;Sul Goiano
+5201207;0111;Sul Goiano
+5201207;0115;Sul Goiano
+5201306;4520;Centro Goiano
+5201306;4530;Centro Goiano
+5201306;4711;Centro Goiano
+5201306;0111;Centro Goiano
+5201306;0115;Centro Goiano
+5201405;4520;Centro Goiano
+5201405;4530;Centro Goiano
+5201405;4711;Centro Goiano
+5201405;0111;Centro Goiano
+5201405;0115;Centro Goiano
+5201454;4520;Sul Goiano
+5201454;4530;Sul Goiano
+5201454;4711;Sul Goiano
+5201454;0111;Sul Goiano
+5201454;0115;Sul Goiano
+5201504;4520;Sul Goiano
+5201504;4530;Sul Goiano
+5201504;4711;Sul Goiano
+5201504;0111;Sul Goiano
+5201504;0115;Sul Goiano
+5201603;4520;Centro Goiano
+5201603;4530;Centro Goiano
+5201603;4711;Centro Goiano
+5201603;0111;Centro Goiano
+5201603;0115;Centro Goiano
+5201702;4520;Noroeste Goiano
+5201702;4530;Noroeste Goiano
+5201702;4711;Noroeste Goiano
+5201702;0111;Noroeste Goiano
+5201702;0115;Noroeste Goiano
+5201801;4520;Centro Goiano
+5201801;4530;Centro Goiano
+5201801;4711;Centro Goiano
+5201801;0111;Centro Goiano
+5201801;0115;Centro Goiano
+5202155;4520;Noroeste Goiano
+5202155;4530;Noroeste Goiano
+5202155;4711;Noroeste Goiano
+5202155;0111;Noroeste Goiano
+5202155;0115;Noroeste Goiano
+5202353;4520;Noroeste Goiano
+5202353;4530;Noroeste Goiano
+5202353;4711;Noroeste Goiano
+5202353;0111;Noroeste Goiano
+5202353;0115;Noroeste Goiano
+5202502;4520;Noroeste Goiano
+5202502;4530;Noroeste Goiano
+5202502;4711;Noroeste Goiano
+5202502;0111;Noroeste Goiano
+5202502;0115;Noroeste Goiano
+5202601;4520;Centro Goiano
+5202601;4530;Centro Goiano
+5202601;4711;Centro Goiano
+5202601;0111;Centro Goiano
+5202601;0115;Centro Goiano
+5202809;4520;Centro Goiano
+5202809;4530;Centro Goiano
+5202809;4711;Centro Goiano
+5202809;0111;Centro Goiano
+5202809;0115;Centro Goiano
+5203104;4520;Noroeste Goiano
+5203104;4530;Noroeste Goiano
+5203104;4711;Noroeste Goiano
+5203104;0111;Noroeste Goiano
+5203104;0115;Noroeste Goiano
+5203203;4520;Centro Goiano
+5203203;4530;Centro Goiano
+5203203;4711;Centro Goiano
+5203203;0111;Centro Goiano
+5203203;0115;Centro Goiano
+5203302;4520;Centro Goiano
+5203302;4530;Centro Goiano
+5203302;4711;Centro Goiano
+5203302;0111;Centro Goiano
+5203302;0115;Centro Goiano
+5203401;4520;Noroeste Goiano
+5203401;4530;Noroeste Goiano
+5203401;4711;Noroeste Goiano
+5203401;0111;Noroeste Goiano
+5203401;0115;Noroeste Goiano
+5203500;4520;Sul Goiano
+5203500;4530;Sul Goiano
+5203500;4711;Sul Goiano
+5203500;0111;Sul Goiano
+5203500;0115;Sul Goiano
+5203559;4520;Centro Goiano
+5203559;4530;Centro Goiano
+5203559;4711;Centro Goiano
+5203559;0111;Centro Goiano
+5203559;0115;Centro Goiano
+5203575;4520;Norte Goiano
+5203575;4530;Norte Goiano
+5203575;4711;Norte Goiano
+5203575;0111;Norte Goiano
+5203575;0115;Norte Goiano
+5203609;4520;Centro Goiano
+5203609;4530;Centro Goiano
+5203609;4711;Centro Goiano
+5203609;0111;Centro Goiano
+5203609;0115;Centro Goiano
+5203807;4520;Noroeste Goiano
+5203807;4530;Noroeste Goiano
+5203807;4711;Noroeste Goiano
+5203807;0111;Noroeste Goiano
+5203807;0115;Noroeste Goiano
+5203906;4520;Sul Goiano
+5203906;4530;Sul Goiano
+5203906;4711;Sul Goiano
+5203906;0111;Sul Goiano
+5203906;0115;Sul Goiano
+5203939;4520;Centro Goiano
+5203939;4530;Centro Goiano
+5203939;4711;Centro Goiano
+5203939;0111;Centro Goiano
+5203939;0115;Centro Goiano
+5203962;4520;Leste Goiano
+5203962;4530;Leste Goiano
+5203962;4711;Leste Goiano
+5203962;0111;Leste Goiano
+5203962;0115;Leste Goiano
+5204003;4520;Leste Goiano
+5204003;4530;Leste Goiano
+5204003;4711;Leste Goiano
+5204003;0111;Leste Goiano
+5204003;0115;Leste Goiano
+5204102;4520;Sul Goiano
+5204102;4530;Sul Goiano
+5204102;4711;Sul Goiano
+5204102;0111;Sul Goiano
+5204102;0115;Sul Goiano
+5204201;4520;Centro Goiano
+5204201;4530;Centro Goiano
+5204201;4711;Centro Goiano
+5204201;0111;Centro Goiano
+5204201;0115;Centro Goiano
+5204250;4520;Sul Goiano
+5204250;4530;Sul Goiano
+5204250;4711;Sul Goiano
+5204250;0111;Sul Goiano
+5204250;0115;Sul Goiano
+5204300;4520;Sul Goiano
+5204300;4530;Sul Goiano
+5204300;4711;Sul Goiano
+5204300;0111;Sul Goiano
+5204300;0115;Sul Goiano
+5204409;4520;Sul Goiano
+5204409;4530;Sul Goiano
+5204409;4711;Sul Goiano
+5204409;0111;Sul Goiano
+5204409;0115;Sul Goiano
+5204508;4520;Sul Goiano
+5204508;4530;Sul Goiano
+5204508;4711;Sul Goiano
+5204508;0111;Sul Goiano
+5204508;0115;Sul Goiano
+5204557;4520;Centro Goiano
+5204557;4530;Centro Goiano
+5204557;4711;Centro Goiano
+5204557;0111;Centro Goiano
+5204557;0115;Centro Goiano
+5204607;4520;Sul Goiano
+5204607;4530;Sul Goiano
+5204607;4711;Sul Goiano
+5204607;0111;Sul Goiano
+5204607;0115;Sul Goiano
+5204656;4520;Norte Goiano
+5204656;4530;Norte Goiano
+5204656;4711;Norte Goiano
+5204656;0111;Norte Goiano
+5204656;0115;Norte Goiano
+5204706;4520;Norte Goiano
+5204706;4530;Norte Goiano
+5204706;4711;Norte Goiano
+5204706;0111;Norte Goiano
+5204706;0115;Norte Goiano
+5204805;4520;Sul Goiano
+5204805;4530;Sul Goiano
+5204805;4711;Sul Goiano
+5204805;0111;Sul Goiano
+5204805;0115;Sul Goiano
+5204854;4520;Centro Goiano
+5204854;4530;Centro Goiano
+5204854;4711;Centro Goiano
+5204854;0111;Centro Goiano
+5204854;0115;Centro Goiano
+5204904;4520;Norte Goiano
+5204904;4530;Norte Goiano
+5204904;4711;Norte Goiano
+5204904;0111;Norte Goiano
+5204904;0115;Norte Goiano
+5204953;4520;Norte Goiano
+5204953;4530;Norte Goiano
+5204953;4711;Norte Goiano
+5204953;0111;Norte Goiano
+5204953;0115;Norte Goiano
+5205000;4520;Centro Goiano
+5205000;4530;Centro Goiano
+5205000;4711;Centro Goiano
+5205000;0111;Centro Goiano
+5205000;0115;Centro Goiano
+5205059;4520;Sul Goiano
+5205059;4530;Sul Goiano
+5205059;4711;Sul Goiano
+5205059;0111;Sul Goiano
+5205059;0115;Sul Goiano
+5205109;4520;Sul Goiano
+5205109;4530;Sul Goiano
+5205109;4711;Sul Goiano
+5205109;0111;Sul Goiano
+5205109;0115;Sul Goiano
+5205208;4520;Centro Goiano
+5205208;4530;Centro Goiano
+5205208;4711;Centro Goiano
+5205208;0111;Centro Goiano
+5205208;0115;Centro Goiano
+5205307;4520;Norte Goiano
+5205307;4530;Norte Goiano
+5205307;4711;Norte Goiano
+5205307;0111;Norte Goiano
+5205307;0115;Norte Goiano
+5205406;4520;Centro Goiano
+5205406;4530;Centro Goiano
+5205406;4711;Centro Goiano
+5205406;0111;Centro Goiano
+5205406;0115;Centro Goiano
+5205455;4520;Sul Goiano
+5205455;4530;Sul Goiano
+5205455;4711;Sul Goiano
+5205455;0111;Sul Goiano
+5205455;0115;Sul Goiano
+5205471;4520;Sul Goiano
+5205471;4530;Sul Goiano
+5205471;4711;Sul Goiano
+5205471;0111;Sul Goiano
+5205471;0115;Sul Goiano
+5205497;4520;Leste Goiano
+5205497;4530;Leste Goiano
+5205497;4711;Leste Goiano
+5205497;0111;Leste Goiano
+5205497;0115;Leste Goiano
+5205513;4520;Leste Goiano
+5205513;4530;Leste Goiano
+5205513;4711;Leste Goiano
+5205513;0111;Leste Goiano
+5205513;0115;Leste Goiano
+5205521;4520;Norte Goiano
+5205521;4530;Norte Goiano
+5205521;4711;Norte Goiano
+5205521;0111;Norte Goiano
+5205521;0115;Norte Goiano
+5205703;4520;Centro Goiano
+5205703;4530;Centro Goiano
+5205703;4711;Centro Goiano
+5205703;0111;Centro Goiano
+5205703;0115;Centro Goiano
+5205802;4520;Leste Goiano
+5205802;4530;Leste Goiano
+5205802;4711;Leste Goiano
+5205802;0111;Leste Goiano
+5205802;0115;Leste Goiano
+5205901;4520;Sul Goiano
+5205901;4530;Sul Goiano
+5205901;4711;Sul Goiano
+5205901;0111;Sul Goiano
+5205901;0115;Sul Goiano
+5206206;4520;Leste Goiano
+5206206;4530;Leste Goiano
+5206206;4711;Leste Goiano
+5206206;0111;Leste Goiano
+5206206;0115;Leste Goiano
+5206305;4520;Sul Goiano
+5206305;4530;Sul Goiano
+5206305;4711;Sul Goiano
+5206305;0111;Sul Goiano
+5206305;0115;Sul Goiano
+5206404;4520;Noroeste Goiano
+5206404;4530;Noroeste Goiano
+5206404;4711;Noroeste Goiano
+5206404;0111;Noroeste Goiano
+5206404;0115;Noroeste Goiano
+5206503;4520;Sul Goiano
+5206503;4530;Sul Goiano
+5206503;4711;Sul Goiano
+5206503;0111;Sul Goiano
+5206503;0115;Sul Goiano
+5206602;4520;Sul Goiano
+5206602;4530;Sul Goiano
+5206602;4711;Sul Goiano
+5206602;0111;Sul Goiano
+5206602;0115;Sul Goiano
+5206701;4520;Leste Goiano
+5206701;4530;Leste Goiano
+5206701;4711;Leste Goiano
+5206701;0111;Leste Goiano
+5206701;0115;Leste Goiano
+5206800;4520;Centro Goiano
+5206800;4530;Centro Goiano
+5206800;4711;Centro Goiano
+5206800;0111;Centro Goiano
+5206800;0115;Centro Goiano
+5206909;4520;Sul Goiano
+5206909;4530;Sul Goiano
+5206909;4711;Sul Goiano
+5206909;0111;Sul Goiano
+5206909;0115;Sul Goiano
+5207105;4520;Noroeste Goiano
+5207105;4530;Noroeste Goiano
+5207105;4711;Noroeste Goiano
+5207105;0111;Noroeste Goiano
+5207105;0115;Noroeste Goiano
+5207253;4520;Sul Goiano
+5207253;4530;Sul Goiano
+5207253;4711;Sul Goiano
+5207253;0111;Sul Goiano
+5207253;0115;Sul Goiano
+5207352;4520;Sul Goiano
+5207352;4530;Sul Goiano
+5207352;4711;Sul Goiano
+5207352;0111;Sul Goiano
+5207352;0115;Sul Goiano
+5207402;4520;Sul Goiano
+5207402;4530;Sul Goiano
+5207402;4711;Sul Goiano
+5207402;0111;Sul Goiano
+5207402;0115;Sul Goiano
+5207501;4520;Norte Goiano
+5207501;4530;Norte Goiano
+5207501;4711;Norte Goiano
+5207501;0111;Norte Goiano
+5207501;0115;Norte Goiano
+5207535;4520;Noroeste Goiano
+5207535;4530;Noroeste Goiano
+5207535;4711;Noroeste Goiano
+5207535;0111;Noroeste Goiano
+5207535;0115;Noroeste Goiano
+5207600;4520;Centro Goiano
+5207600;4530;Centro Goiano
+5207600;4711;Centro Goiano
+5207600;0111;Centro Goiano
+5207600;0115;Centro Goiano
+5207808;4520;Centro Goiano
+5207808;4530;Centro Goiano
+5207808;4711;Centro Goiano
+5207808;0111;Centro Goiano
+5207808;0115;Centro Goiano
+5207907;4520;Leste Goiano
+5207907;4530;Leste Goiano
+5207907;4711;Leste Goiano
+5207907;0111;Leste Goiano
+5207907;0115;Leste Goiano
+5208004;4520;Leste Goiano
+5208004;4530;Leste Goiano
+5208004;4711;Leste Goiano
+5208004;0111;Leste Goiano
+5208004;0115;Leste Goiano
+5208103;4520;Norte Goiano
+5208103;4530;Norte Goiano
+5208103;4711;Norte Goiano
+5208103;0111;Norte Goiano
+5208103;0115;Norte Goiano
+5208152;4520;Sul Goiano
+5208152;4530;Sul Goiano
+5208152;4711;Sul Goiano
+5208152;0111;Sul Goiano
+5208152;0115;Sul Goiano
+5208301;4520;Leste Goiano
+5208301;4530;Leste Goiano
+5208301;4711;Leste Goiano
+5208301;0111;Leste Goiano
+5208301;0115;Leste Goiano
+5208400;4520;Centro Goiano
+5208400;4530;Centro Goiano
+5208400;4711;Centro Goiano
+5208400;0111;Centro Goiano
+5208400;0115;Centro Goiano
+5208509;4520;Sul Goiano
+5208509;4530;Sul Goiano
+5208509;4711;Sul Goiano
+5208509;0111;Sul Goiano
+5208509;0115;Sul Goiano
+5208608;4520;Centro Goiano
+5208608;4530;Centro Goiano
+5208608;4711;Centro Goiano
+5208608;0111;Centro Goiano
+5208608;0115;Centro Goiano
+5208707;4520;Centro Goiano
+5208707;4530;Centro Goiano
+5208707;4711;Centro Goiano
+5208707;0111;Centro Goiano
+5208707;0115;Centro Goiano
+5208806;4520;Centro Goiano
+5208806;4530;Centro Goiano
+5208806;4711;Centro Goiano
+5208806;0111;Centro Goiano
+5208806;0115;Centro Goiano
+5208905;4520;Noroeste Goiano
+5208905;4530;Noroeste Goiano
+5208905;4711;Noroeste Goiano
+5208905;0111;Noroeste Goiano
+5208905;0115;Noroeste Goiano
+5209101;4520;Sul Goiano
+5209101;4530;Sul Goiano
+5209101;4711;Sul Goiano
+5209101;0111;Sul Goiano
+5209101;0115;Sul Goiano
+5209150;4520;Sul Goiano
+5209150;4530;Sul Goiano
+5209150;4711;Sul Goiano
+5209150;0111;Sul Goiano
+5209150;0115;Sul Goiano
+5209200;4520;Centro Goiano
+5209200;4530;Centro Goiano
+5209200;4711;Centro Goiano
+5209200;0111;Centro Goiano
+5209200;0115;Centro Goiano
+5209291;4520;Centro Goiano
+5209291;4530;Centro Goiano
+5209291;4711;Centro Goiano
+5209291;0111;Centro Goiano
+5209291;0115;Centro Goiano
+5209408;4520;Leste Goiano
+5209408;4530;Leste Goiano
+5209408;4711;Leste Goiano
+5209408;0111;Leste Goiano
+5209408;0115;Leste Goiano
+5209457;4520;Centro Goiano
+5209457;4530;Centro Goiano
+5209457;4711;Centro Goiano
+5209457;0111;Centro Goiano
+5209457;0115;Centro Goiano
+5209606;4520;Centro Goiano
+5209606;4530;Centro Goiano
+5209606;4711;Centro Goiano
+5209606;0111;Centro Goiano
+5209606;0115;Centro Goiano
+5209705;4520;Centro Goiano
+5209705;4530;Centro Goiano
+5209705;4711;Centro Goiano
+5209705;0111;Centro Goiano
+5209705;0115;Centro Goiano
+5209804;4520;Centro Goiano
+5209804;4530;Centro Goiano
+5209804;4711;Centro Goiano
+5209804;0111;Centro Goiano
+5209804;0115;Centro Goiano
+5209903;4520;Leste Goiano
+5209903;4530;Leste Goiano
+5209903;4711;Leste Goiano
+5209903;0111;Leste Goiano
+5209903;0115;Leste Goiano
+5209937;4520;Sul Goiano
+5209937;4530;Sul Goiano
+5209937;4711;Sul Goiano
+5209937;0111;Sul Goiano
+5209937;0115;Sul Goiano
+5209952;4520;Sul Goiano
+5209952;4530;Sul Goiano
+5209952;4711;Sul Goiano
+5209952;0111;Sul Goiano
+5209952;0115;Sul Goiano
+5210000;4520;Centro Goiano
+5210000;4530;Centro Goiano
+5210000;4711;Centro Goiano
+5210000;0111;Centro Goiano
+5210000;0115;Centro Goiano
+5210109;4520;Sul Goiano
+5210109;4530;Sul Goiano
+5210109;4711;Sul Goiano
+5210109;0111;Sul Goiano
+5210109;0115;Sul Goiano
+5210158;4520;Centro Goiano
+5210158;4530;Centro Goiano
+5210158;4711;Centro Goiano
+5210158;0111;Centro Goiano
+5210158;0115;Centro Goiano
+5210208;4520;Centro Goiano
+5210208;4530;Centro Goiano
+5210208;4711;Centro Goiano
+5210208;0111;Centro Goiano
+5210208;0115;Centro Goiano
+5210307;4520;Centro Goiano
+5210307;4530;Centro Goiano
+5210307;4711;Centro Goiano
+5210307;0111;Centro Goiano
+5210307;0115;Centro Goiano
+5210406;4520;Centro Goiano
+5210406;4530;Centro Goiano
+5210406;4711;Centro Goiano
+5210406;0111;Centro Goiano
+5210406;0115;Centro Goiano
+5210562;4520;Centro Goiano
+5210562;4530;Centro Goiano
+5210562;4711;Centro Goiano
+5210562;0111;Centro Goiano
+5210562;0115;Centro Goiano
+5210604;4520;Centro Goiano
+5210604;4530;Centro Goiano
+5210604;4711;Centro Goiano
+5210604;0111;Centro Goiano
+5210604;0115;Centro Goiano
+5210802;4520;Sul Goiano
+5210802;4530;Sul Goiano
+5210802;4711;Sul Goiano
+5210802;0111;Sul Goiano
+5210802;0115;Sul Goiano
+5210901;4520;Centro Goiano
+5210901;4530;Centro Goiano
+5210901;4711;Centro Goiano
+5210901;0111;Centro Goiano
+5210901;0115;Centro Goiano
+5211008;4520;Noroeste Goiano
+5211008;4530;Noroeste Goiano
+5211008;4711;Noroeste Goiano
+5211008;0111;Noroeste Goiano
+5211008;0115;Noroeste Goiano
+5211206;4520;Centro Goiano
+5211206;4530;Centro Goiano
+5211206;4711;Centro Goiano
+5211206;0111;Centro Goiano
+5211206;0115;Centro Goiano
+5211305;4520;Sul Goiano
+5211305;4530;Sul Goiano
+5211305;4711;Sul Goiano
+5211305;0111;Sul Goiano
+5211305;0115;Sul Goiano
+5211404;4520;Centro Goiano
+5211404;4530;Centro Goiano
+5211404;4711;Centro Goiano
+5211404;0111;Centro Goiano
+5211404;0115;Centro Goiano
+5211503;4520;Sul Goiano
+5211503;4530;Sul Goiano
+5211503;4711;Sul Goiano
+5211503;0111;Sul Goiano
+5211503;0115;Sul Goiano
+5211602;4520;Centro Goiano
+5211602;4530;Centro Goiano
+5211602;4711;Centro Goiano
+5211602;0111;Centro Goiano
+5211602;0115;Centro Goiano
+5211701;4520;Sul Goiano
+5211701;4530;Sul Goiano
+5211701;4711;Sul Goiano
+5211701;0111;Sul Goiano
+5211701;0115;Sul Goiano
+5211800;4520;Centro Goiano
+5211800;4530;Centro Goiano
+5211800;4711;Centro Goiano
+5211800;0111;Centro Goiano
+5211800;0115;Centro Goiano
+5211909;4520;Sul Goiano
+5211909;4530;Sul Goiano
+5211909;4711;Sul Goiano
+5211909;0111;Sul Goiano
+5211909;0115;Sul Goiano
+5212006;4520;Centro Goiano
+5212006;4530;Centro Goiano
+5212006;4711;Centro Goiano
+5212006;0111;Centro Goiano
+5212006;0115;Centro Goiano
+5212055;4520;Centro Goiano
+5212055;4530;Centro Goiano
+5212055;4711;Centro Goiano
+5212055;0111;Centro Goiano
+5212055;0115;Centro Goiano
+5212105;4520;Sul Goiano
+5212105;4530;Sul Goiano
+5212105;4711;Sul Goiano
+5212105;0111;Sul Goiano
+5212105;0115;Sul Goiano
+5212204;4520;Noroeste Goiano
+5212204;4530;Noroeste Goiano
+5212204;4711;Noroeste Goiano
+5212204;0111;Noroeste Goiano
+5212204;0115;Noroeste Goiano
+5212253;4520;Sul Goiano
+5212253;4530;Sul Goiano
+5212253;4711;Sul Goiano
+5212253;0111;Sul Goiano
+5212253;0115;Sul Goiano
+5212303;4520;Centro Goiano
+5212303;4530;Centro Goiano
+5212303;4711;Centro Goiano
+5212303;0111;Centro Goiano
+5212303;0115;Centro Goiano
+5212501;4520;Leste Goiano
+5212501;4530;Leste Goiano
+5212501;4711;Leste Goiano
+5212501;0111;Leste Goiano
+5212501;0115;Leste Goiano
+5212600;4520;Sul Goiano
+5212600;4530;Sul Goiano
+5212600;4711;Sul Goiano
+5212600;0111;Sul Goiano
+5212600;0115;Sul Goiano
+5212709;4520;Leste Goiano
+5212709;4530;Leste Goiano
+5212709;4711;Leste Goiano
+5212709;0111;Leste Goiano
+5212709;0115;Leste Goiano
+5212808;4520;Norte Goiano
+5212808;4530;Norte Goiano
+5212808;4711;Norte Goiano
+5212808;0111;Norte Goiano
+5212808;0115;Norte Goiano
+5212907;4520;Sul Goiano
+5212907;4530;Sul Goiano
+5212907;4711;Sul Goiano
+5212907;0111;Sul Goiano
+5212907;0115;Sul Goiano
+5212956;4520;Noroeste Goiano
+5212956;4530;Noroeste Goiano
+5212956;4711;Noroeste Goiano
+5212956;0111;Noroeste Goiano
+5212956;0115;Noroeste Goiano
+5213004;4520;Sul Goiano
+5213004;4530;Sul Goiano
+5213004;4711;Sul Goiano
+5213004;0111;Sul Goiano
+5213004;0115;Sul Goiano
+5213053;4520;Leste Goiano
+5213053;4530;Leste Goiano
+5213053;4711;Leste Goiano
+5213053;0111;Leste Goiano
+5213053;0115;Leste Goiano
+5213087;4520;Norte Goiano
+5213087;4530;Norte Goiano
+5213087;4711;Norte Goiano
+5213087;0111;Norte Goiano
+5213087;0115;Norte Goiano
+5213103;4520;Sul Goiano
+5213103;4530;Sul Goiano
+5213103;4711;Sul Goiano
+5213103;0111;Sul Goiano
+5213103;0115;Sul Goiano
+5213400;4520;Centro Goiano
+5213400;4530;Centro Goiano
+5213400;4711;Centro Goiano
+5213400;0111;Centro Goiano
+5213400;0115;Centro Goiano
+5213509;4520;Norte Goiano
+5213509;4530;Norte Goiano
+5213509;4711;Norte Goiano
+5213509;0111;Norte Goiano
+5213509;0115;Norte Goiano
+5213707;4520;Noroeste Goiano
+5213707;4530;Noroeste Goiano
+5213707;4711;Noroeste Goiano
+5213707;0111;Noroeste Goiano
+5213707;0115;Noroeste Goiano
+5213756;4520;Sul Goiano
+5213756;4530;Sul Goiano
+5213756;4711;Sul Goiano
+5213756;0111;Sul Goiano
+5213756;0115;Sul Goiano
+5213772;4520;Norte Goiano
+5213772;4530;Norte Goiano
+5213772;4711;Norte Goiano
+5213772;0111;Norte Goiano
+5213772;0115;Norte Goiano
+5213806;4520;Sul Goiano
+5213806;4530;Sul Goiano
+5213806;4711;Sul Goiano
+5213806;0111;Sul Goiano
+5213806;0115;Sul Goiano
+5213855;4520;Centro Goiano
+5213855;4530;Centro Goiano
+5213855;4711;Centro Goiano
+5213855;0111;Centro Goiano
+5213855;0115;Centro Goiano
+5213905;4520;Centro Goiano
+5213905;4530;Centro Goiano
+5213905;4711;Centro Goiano
+5213905;0111;Centro Goiano
+5213905;0115;Centro Goiano
+5214002;4520;Noroeste Goiano
+5214002;4530;Noroeste Goiano
+5214002;4711;Noroeste Goiano
+5214002;0111;Noroeste Goiano
+5214002;0115;Noroeste Goiano
+5214051;4520;Noroeste Goiano
+5214051;4530;Noroeste Goiano
+5214051;4711;Noroeste Goiano
+5214051;0111;Noroeste Goiano
+5214051;0115;Noroeste Goiano
+5214101;4520;Norte Goiano
+5214101;4530;Norte Goiano
+5214101;4711;Norte Goiano
+5214101;0111;Norte Goiano
+5214101;0115;Norte Goiano
+5214408;4520;Centro Goiano
+5214408;4530;Centro Goiano
+5214408;4711;Centro Goiano
+5214408;0111;Centro Goiano
+5214408;0115;Centro Goiano
+5214507;4520;Centro Goiano
+5214507;4530;Centro Goiano
+5214507;4711;Centro Goiano
+5214507;0111;Centro Goiano
+5214507;0115;Centro Goiano
+5214606;4520;Norte Goiano
+5214606;4530;Norte Goiano
+5214606;4711;Norte Goiano
+5214606;0111;Norte Goiano
+5214606;0115;Norte Goiano
+5214705;4520;Centro Goiano
+5214705;4530;Centro Goiano
+5214705;4711;Centro Goiano
+5214705;0111;Centro Goiano
+5214705;0115;Centro Goiano
+5214804;4520;Sul Goiano
+5214804;4530;Sul Goiano
+5214804;4711;Sul Goiano
+5214804;0111;Sul Goiano
+5214804;0115;Sul Goiano
+5214838;4520;Noroeste Goiano
+5214838;4530;Noroeste Goiano
+5214838;4711;Noroeste Goiano
+5214838;0111;Noroeste Goiano
+5214838;0115;Noroeste Goiano
+5214861;4520;Centro Goiano
+5214861;4530;Centro Goiano
+5214861;4711;Centro Goiano
+5214861;0111;Centro Goiano
+5214861;0115;Centro Goiano
+5214879;4520;Norte Goiano
+5214879;4530;Norte Goiano
+5214879;4711;Norte Goiano
+5214879;0111;Norte Goiano
+5214879;0115;Norte Goiano
+5214903;4520;Norte Goiano
+5214903;4530;Norte Goiano
+5214903;4711;Norte Goiano
+5214903;0111;Norte Goiano
+5214903;0115;Norte Goiano
+5215009;4520;Centro Goiano
+5215009;4530;Centro Goiano
+5215009;4711;Centro Goiano
+5215009;0111;Centro Goiano
+5215009;0115;Centro Goiano
+5215207;4520;Centro Goiano
+5215207;4530;Centro Goiano
+5215207;4711;Centro Goiano
+5215207;0111;Centro Goiano
+5215207;0115;Centro Goiano
+5215231;4520;Leste Goiano
+5215231;4530;Leste Goiano
+5215231;4711;Leste Goiano
+5215231;0111;Leste Goiano
+5215231;0115;Leste Goiano
+5215256;4520;Noroeste Goiano
+5215256;4530;Noroeste Goiano
+5215256;4711;Noroeste Goiano
+5215256;0111;Noroeste Goiano
+5215256;0115;Noroeste Goiano
+5215306;4520;Sul Goiano
+5215306;4530;Sul Goiano
+5215306;4711;Sul Goiano
+5215306;0111;Sul Goiano
+5215306;0115;Sul Goiano
+5215405;4520;Centro Goiano
+5215405;4530;Centro Goiano
+5215405;4711;Centro Goiano
+5215405;0111;Centro Goiano
+5215405;0115;Centro Goiano
+5215504;4520;Sul Goiano
+5215504;4530;Sul Goiano
+5215504;4711;Sul Goiano
+5215504;0111;Sul Goiano
+5215504;0115;Sul Goiano
+5215603;4520;Leste Goiano
+5215603;4530;Leste Goiano
+5215603;4711;Leste Goiano
+5215603;0111;Leste Goiano
+5215603;0115;Leste Goiano
+5215652;4520;Sul Goiano
+5215652;4530;Sul Goiano
+5215652;4711;Sul Goiano
+5215652;0111;Sul Goiano
+5215652;0115;Sul Goiano
+5215702;4520;Sul Goiano
+5215702;4530;Sul Goiano
+5215702;4711;Sul Goiano
+5215702;0111;Sul Goiano
+5215702;0115;Sul Goiano
+5215801;4520;Sul Goiano
+5215801;4530;Sul Goiano
+5215801;4711;Sul Goiano
+5215801;0111;Sul Goiano
+5215801;0115;Sul Goiano
+5215900;4520;Sul Goiano
+5215900;4530;Sul Goiano
+5215900;4711;Sul Goiano
+5215900;0111;Sul Goiano
+5215900;0115;Sul Goiano
+5216007;4520;Sul Goiano
+5216007;4530;Sul Goiano
+5216007;4711;Sul Goiano
+5216007;0111;Sul Goiano
+5216007;0115;Sul Goiano
+5216304;4520;Sul Goiano
+5216304;4530;Sul Goiano
+5216304;4711;Sul Goiano
+5216304;0111;Sul Goiano
+5216304;0115;Sul Goiano
+5216403;4520;Sul Goiano
+5216403;4530;Sul Goiano
+5216403;4711;Sul Goiano
+5216403;0111;Sul Goiano
+5216403;0115;Sul Goiano
+5216452;4520;Sul Goiano
+5216452;4530;Sul Goiano
+5216452;4711;Sul Goiano
+5216452;0111;Sul Goiano
+5216452;0115;Sul Goiano
+5216809;4520;Centro Goiano
+5216809;4530;Centro Goiano
+5216809;4711;Centro Goiano
+5216809;0111;Centro Goiano
+5216809;0115;Centro Goiano
+5216908;4520;Centro Goiano
+5216908;4530;Centro Goiano
+5216908;4711;Centro Goiano
+5216908;0111;Centro Goiano
+5216908;0115;Centro Goiano
+5217104;4520;Sul Goiano
+5217104;4530;Sul Goiano
+5217104;4711;Sul Goiano
+5217104;0111;Sul Goiano
+5217104;0115;Sul Goiano
+5217203;4520;Noroeste Goiano
+5217203;4530;Noroeste Goiano
+5217203;4711;Noroeste Goiano
+5217203;0111;Noroeste Goiano
+5217203;0115;Noroeste Goiano
+5217302;4520;Leste Goiano
+5217302;4530;Leste Goiano
+5217302;4711;Leste Goiano
+5217302;0111;Leste Goiano
+5217302;0115;Leste Goiano
+5217401;4520;Sul Goiano
+5217401;4530;Sul Goiano
+5217401;4711;Sul Goiano
+5217401;0111;Sul Goiano
+5217401;0115;Sul Goiano
+5217609;4520;Leste Goiano
+5217609;4530;Leste Goiano
+5217609;4711;Leste Goiano
+5217609;0111;Leste Goiano
+5217609;0115;Leste Goiano
+5217708;4520;Sul Goiano
+5217708;4530;Sul Goiano
+5217708;4711;Sul Goiano
+5217708;0111;Sul Goiano
+5217708;0115;Sul Goiano
+5218003;4520;Norte Goiano
+5218003;4530;Norte Goiano
+5218003;4711;Norte Goiano
+5218003;0111;Norte Goiano
+5218003;0115;Norte Goiano
+5218052;4520;Sul Goiano
+5218052;4530;Sul Goiano
+5218052;4711;Sul Goiano
+5218052;0111;Sul Goiano
+5218052;0115;Sul Goiano
+5218102;4520;Sul Goiano
+5218102;4530;Sul Goiano
+5218102;4711;Sul Goiano
+5218102;0111;Sul Goiano
+5218102;0115;Sul Goiano
+5218300;4520;Leste Goiano
+5218300;4530;Leste Goiano
+5218300;4711;Leste Goiano
+5218300;0111;Leste Goiano
+5218300;0115;Leste Goiano
+5218391;4520;Sul Goiano
+5218391;4530;Sul Goiano
+5218391;4711;Sul Goiano
+5218391;0111;Sul Goiano
+5218391;0115;Sul Goiano
+5218508;4520;Sul Goiano
+5218508;4530;Sul Goiano
+5218508;4711;Sul Goiano
+5218508;0111;Sul Goiano
+5218508;0115;Sul Goiano
+5218607;4520;Centro Goiano
+5218607;4530;Centro Goiano
+5218607;4711;Centro Goiano
+5218607;0111;Centro Goiano
+5218607;0115;Centro Goiano
+5218706;4520;Centro Goiano
+5218706;4530;Centro Goiano
+5218706;4711;Centro Goiano
+5218706;0111;Centro Goiano
+5218706;0115;Centro Goiano
+5218789;4520;Sul Goiano
+5218789;4530;Sul Goiano
+5218789;4711;Sul Goiano
+5218789;0111;Sul Goiano
+5218789;0115;Sul Goiano
+5218805;4520;Sul Goiano
+5218805;4530;Sul Goiano
+5218805;4711;Sul Goiano
+5218805;0111;Sul Goiano
+5218805;0115;Sul Goiano
+5218904;4520;Centro Goiano
+5218904;4530;Centro Goiano
+5218904;4711;Centro Goiano
+5218904;0111;Centro Goiano
+5218904;0115;Centro Goiano
+5219001;4520;Centro Goiano
+5219001;4530;Centro Goiano
+5219001;4711;Centro Goiano
+5219001;0111;Centro Goiano
+5219001;0115;Centro Goiano
+5219100;4520;Centro Goiano
+5219100;4530;Centro Goiano
+5219100;4711;Centro Goiano
+5219100;0111;Centro Goiano
+5219100;0115;Centro Goiano
+5219209;4520;Sul Goiano
+5219209;4530;Sul Goiano
+5219209;4711;Sul Goiano
+5219209;0111;Sul Goiano
+5219209;0115;Sul Goiano
+5219258;4520;Noroeste Goiano
+5219258;4530;Noroeste Goiano
+5219258;4711;Noroeste Goiano
+5219258;0111;Noroeste Goiano
+5219258;0115;Noroeste Goiano
+5219308;4520;Sul Goiano
+5219308;4530;Sul Goiano
+5219308;4711;Sul Goiano
+5219308;0111;Sul Goiano
+5219308;0115;Sul Goiano
+5219357;4520;Centro Goiano
+5219357;4530;Centro Goiano
+5219357;4711;Centro Goiano
+5219357;0111;Centro Goiano
+5219357;0115;Centro Goiano
+5219407;4520;Sul Goiano
+5219407;4530;Sul Goiano
+5219407;4711;Sul Goiano
+5219407;0111;Sul Goiano
+5219407;0115;Sul Goiano
+5219456;4520;Centro Goiano
+5219456;4530;Centro Goiano
+5219456;4711;Centro Goiano
+5219456;0111;Centro Goiano
+5219456;0115;Centro Goiano
+5219506;4520;Centro Goiano
+5219506;4530;Centro Goiano
+5219506;4711;Centro Goiano
+5219506;0111;Centro Goiano
+5219506;0115;Centro Goiano
+5219605;4520;Norte Goiano
+5219605;4530;Norte Goiano
+5219605;4711;Norte Goiano
+5219605;0111;Norte Goiano
+5219605;0115;Norte Goiano
+5219704;4520;Norte Goiano
+5219704;4530;Norte Goiano
+5219704;4711;Norte Goiano
+5219704;0111;Norte Goiano
+5219704;0115;Norte Goiano
+5219712;4520;Sul Goiano
+5219712;4530;Sul Goiano
+5219712;4711;Sul Goiano
+5219712;0111;Sul Goiano
+5219712;0115;Sul Goiano
+5219738;4520;Centro Goiano
+5219738;4530;Centro Goiano
+5219738;4711;Centro Goiano
+5219738;0111;Centro Goiano
+5219738;0115;Centro Goiano
+5219753;4520;Leste Goiano
+5219753;4530;Leste Goiano
+5219753;4711;Leste Goiano
+5219753;0111;Leste Goiano
+5219753;0115;Leste Goiano
+5219803;4520;Leste Goiano
+5219803;4530;Leste Goiano
+5219803;4711;Leste Goiano
+5219803;0111;Leste Goiano
+5219803;0115;Leste Goiano
+5219902;4520;Centro Goiano
+5219902;4530;Centro Goiano
+5219902;4711;Centro Goiano
+5219902;0111;Centro Goiano
+5219902;0115;Centro Goiano
+5220009;4520;Norte Goiano
+5220009;4530;Norte Goiano
+5220009;4711;Norte Goiano
+5220009;0111;Norte Goiano
+5220009;0115;Norte Goiano
+5220058;4520;Sul Goiano
+5220058;4530;Sul Goiano
+5220058;4711;Sul Goiano
+5220058;0111;Sul Goiano
+5220058;0115;Sul Goiano
+5220108;4520;Centro Goiano
+5220108;4530;Centro Goiano
+5220108;4711;Centro Goiano
+5220108;0111;Centro Goiano
+5220108;0115;Centro Goiano
+5220157;4520;Centro Goiano
+5220157;4530;Centro Goiano
+5220157;4711;Centro Goiano
+5220157;0111;Centro Goiano
+5220157;0115;Centro Goiano
+5220207;4520;Noroeste Goiano
+5220207;4530;Noroeste Goiano
+5220207;4711;Noroeste Goiano
+5220207;0111;Noroeste Goiano
+5220207;0115;Noroeste Goiano
+5220264;4520;Sul Goiano
+5220264;4530;Sul Goiano
+5220264;4711;Sul Goiano
+5220264;0111;Sul Goiano
+5220264;0115;Sul Goiano
+5220280;4520;Centro Goiano
+5220280;4530;Centro Goiano
+5220280;4711;Centro Goiano
+5220280;0111;Centro Goiano
+5220280;0115;Centro Goiano
+5220405;4520;Sul Goiano
+5220405;4530;Sul Goiano
+5220405;4711;Sul Goiano
+5220405;0111;Sul Goiano
+5220405;0115;Sul Goiano
+5220454;4520;Centro Goiano
+5220454;4530;Centro Goiano
+5220454;4711;Centro Goiano
+5220454;0111;Centro Goiano
+5220454;0115;Centro Goiano
+5220504;4520;Sul Goiano
+5220504;4530;Sul Goiano
+5220504;4711;Sul Goiano
+5220504;0111;Sul Goiano
+5220504;0115;Sul Goiano
+5220603;4520;Sul Goiano
+5220603;4530;Sul Goiano
+5220603;4711;Sul Goiano
+5220603;0111;Sul Goiano
+5220603;0115;Sul Goiano
+5220686;4520;Leste Goiano
+5220686;4530;Leste Goiano
+5220686;4711;Leste Goiano
+5220686;0111;Leste Goiano
+5220686;0115;Leste Goiano
+5220702;4520;Leste Goiano
+5220702;4530;Leste Goiano
+5220702;4711;Leste Goiano
+5220702;0111;Leste Goiano
+5220702;0115;Leste Goiano
+5221007;4520;Centro Goiano
+5221007;4530;Centro Goiano
+5221007;4711;Centro Goiano
+5221007;0111;Centro Goiano
+5221007;0115;Centro Goiano
+5221080;4520;Norte Goiano
+5221080;4530;Norte Goiano
+5221080;4711;Norte Goiano
+5221080;0111;Norte Goiano
+5221080;0115;Norte Goiano
+5221197;4520;Centro Goiano
+5221197;4530;Centro Goiano
+5221197;4711;Centro Goiano
+5221197;0111;Centro Goiano
+5221197;0115;Centro Goiano
+5221304;4520;Sul Goiano
+5221304;4530;Sul Goiano
+5221304;4711;Sul Goiano
+5221304;0111;Sul Goiano
+5221304;0115;Sul Goiano
+5221403;4520;Centro Goiano
+5221403;4530;Centro Goiano
+5221403;4711;Centro Goiano
+5221403;0111;Centro Goiano
+5221403;0115;Centro Goiano
+5221452;4520;Norte Goiano
+5221452;4530;Norte Goiano
+5221452;4711;Norte Goiano
+5221452;0111;Norte Goiano
+5221452;0115;Norte Goiano
+5221502;4520;Centro Goiano
+5221502;4530;Centro Goiano
+5221502;4711;Centro Goiano
+5221502;0111;Centro Goiano
+5221502;0115;Centro Goiano
+5221551;4520;Sul Goiano
+5221551;4530;Sul Goiano
+5221551;4711;Sul Goiano
+5221551;0111;Sul Goiano
+5221551;0115;Sul Goiano
+5221577;4520;Noroeste Goiano
+5221577;4530;Noroeste Goiano
+5221577;4711;Noroeste Goiano
+5221577;0111;Noroeste Goiano
+5221577;0115;Noroeste Goiano
+5221601;4520;Norte Goiano
+5221601;4530;Norte Goiano
+5221601;4711;Norte Goiano
+5221601;0111;Norte Goiano
+5221601;0115;Norte Goiano
+5221700;4520;Centro Goiano
+5221700;4530;Centro Goiano
+5221700;4711;Centro Goiano
+5221700;0111;Centro Goiano
+5221700;0115;Centro Goiano
+5221809;4520;Sul Goiano
+5221809;4530;Sul Goiano
+5221809;4711;Sul Goiano
+5221809;0111;Sul Goiano
+5221809;0115;Sul Goiano
+5221858;4520;Leste Goiano
+5221858;4530;Leste Goiano
+5221858;4711;Leste Goiano
+5221858;0111;Leste Goiano
+5221858;0115;Leste Goiano
+5221908;4520;Sul Goiano
+5221908;4530;Sul Goiano
+5221908;4711;Sul Goiano
+5221908;0111;Sul Goiano
+5221908;0115;Sul Goiano
+5222005;4520;Sul Goiano
+5222005;4530;Sul Goiano
+5222005;4711;Sul Goiano
+5222005;0111;Sul Goiano
+5222005;0115;Sul Goiano
+5222054;4520;Sul Goiano
+5222054;4530;Sul Goiano
+5222054;4711;Sul Goiano
+5222054;0111;Sul Goiano
+5222054;0115;Sul Goiano
+5222203;4520;Leste Goiano
+5222203;4530;Leste Goiano
+5222203;4711;Leste Goiano
+5222203;0111;Leste Goiano
+5222203;0115;Leste Goiano
+5222302;4520;Leste Goiano
+5222302;4530;Leste Goiano
+5222302;4711;Leste Goiano
+5222302;0111;Leste Goiano
+5222302;0115;Leste Goiano

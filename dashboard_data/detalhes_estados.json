@@ -1,0 +1,26 @@
+{
+  "MG": {
+    "populacao_raw": 20539989,
+    "populacao": "20.539.989",
+    "pib_raw": 351123417.732,
+    "pib": "R$ 351,12 bi"
+  },
+  "ES": {
+    "populacao_raw": 3833712,
+    "populacao": "3.833.712",
+    "pib_raw": 85310284.545,
+    "pib": "R$ 85,31 bi"
+  },
+  "GO": {
+    "populacao_raw": 7056495,
+    "populacao": "7.056.495",
+    "pib_raw": 106770109.478,
+    "pib": "R$ 106,77 bi"
+  },
+  "DF": {
+    "populacao_raw": 2817381,
+    "populacao": "2.817.381",
+    "pib_raw": 144174101.595,
+    "pib": "R$ 144,17 bi"
+  }
+}
